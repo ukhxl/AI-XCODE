@@ -272,7 +272,7 @@ reward_settings:
   # If true, a donate button will be displayed in every article by default.
   enable: true
   animation: false
-  Comment:"遇到的问题，要么通过量变去改变，要么通过质变去改变，问题总是可解的，欢迎赞助！"
+  comment: "遇到的问题，要么通过量变改变，要么通过质变改变，问题总是可解的，欢迎赞助！"
 
 reward:
   wechatpay: /images/wechatpay.png
