@@ -55,8 +55,8 @@ jobs:
 
       - name: Deploy blog
         run: |
-          echo '>_ Enter repo: ${{GIT_USER}}/${{DEPLOY_REPO}} ...'
-          cd ${{DEPLOY_REPO}}
+          echo '>_ Enter repo: ukhxl/ukhxl.github.io ...'
+          cd ukhxl.github.io
           echo '>_ Pwd current dir ...'
           pwd
           echo '>_ Show files ...'
@@ -64,10 +64,10 @@ jobs:
           echo '>_ Set remote git ...'
           rm -rf .git
           git init
-          git remote add origin https://${{secrets.DEPLOY_TOKEN}}@github.com/${{GITHUB_USER}}/${{DEPLOY_REPO}}.git
-          git branch -M ${{DEPLOY_BRANCH}}
+          git remote add origin https://${{secrets.DEPLOY_TOKEN}}@github.com/ukhxl/ukhxl.github.io.git
+          git branch -M master
           git add .
           echo '>_ Start Commit ...'
           git commit --allow-empty -m "Github Action Automated Deployment $(date +'%Y-%m-%d %H:%M:%S')"
           echo '>_ Start Push ...'
-          git push -u origin ${{DEPLOY_BRANCH}} --force
+          git push -u origin master --force
