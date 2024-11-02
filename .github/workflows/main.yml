@@ -49,13 +49,13 @@ jobs:
       
       - name: Pull blog repo && Copy files
         run: |
-          git clone https://github.com/${{GITHUB_USER}}/${{DEPLOY_REPO}}.git
+          git clone https://github.com/${{GIT_USER}}/${{DEPLOY_REPO}}.git
           rm -rf ${{DEPLOY_REPO}}/*
           cp -r ./public/* ./${{DEPLOY_REPO}}
 
       - name: Deploy blog
         run: |
-          echo '>_ Enter repo: ${{GITHUB_USER}}/${{DEPLOY_REPO}} ...'
+          echo '>_ Enter repo: ${{GIT_USER}}/${{DEPLOY_REPO}} ...'
           cd ${{DEPLOY_REPO}}
           echo '>_ Pwd current dir ...'
           pwd
