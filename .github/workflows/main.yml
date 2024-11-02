@@ -12,7 +12,7 @@ jobs:
       # GitHub Pages仓库 即博客部署需要用到的仓库
       DEPLOY_REPO: ukhxl.github.io
       DEPLOY_BRANCH: master
-      GITHUB_EMAIL: lihengxu.uk@gmail.com
+      #GITHUB_EMAIL: lihengxu.uk@gmail.com
     steps:
       - name: Checkout
         uses: actions/checkout@v3
@@ -43,8 +43,8 @@ jobs:
       
       - name: Git config
         run: |
-          git config --global user.name "${{GITHUB_USER}}"
-          git config --global user.email "${{GITHUB_EMAIL}}"
+          git config --global user.name "ukhxl"
+          git config --global user.email "lihengxu.uk@gmail.com"
       
       - name: Pull blog repo && Copy files
         run: |
