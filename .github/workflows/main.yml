@@ -44,8 +44,8 @@ jobs:
       
       - name: Git config
         run: |
-          git config --global user.name "${{GIT_USER}}"
-          git config --global user.email "${{GIT_EMAIL}}"
+          git config --global user.name "ukhxl"
+          git config --global user.email "lihengxu.uk@gmail.com"
       
       - name: Pull blog repo && Copy files
         run: |
