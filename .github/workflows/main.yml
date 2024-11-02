@@ -7,9 +7,13 @@ on:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    #env:
+    env:
+      GITHUB_USER: ukhxl
       # GitHub Pages仓库 即博客部署需要用到的仓库
-    
+      DEPLOY_REPO: ukhxl.github.io
+      DEPLOY_BRANCH: master
+      GIT_USER: "ukhxl"
+      GIT_EMAIL: "lihengxu.uk@gmail.com"
     steps:
       - name: Checkout
         uses: actions/checkout@v3
@@ -40,19 +44,19 @@ jobs:
       
       - name: Git config
         run: |
-          git config --global user.name "${{secrets.GIT_USER}}"
-          git config --global user.email "${{secrets.GIT_EMAIL}}"
+          git config --global user.name "${{GIT_USER}}"
+          git config --global user.email "${{GIT_EMAIL}}"
       
       - name: Pull blog repo && Copy files
         run: |
-          git clone https://github.com/${{secrets.GIT_USER}}/${{secrets.DEPLOY_REPO}}.git
-          rm -rf ${{secrets.DEPLOY_REPO}}/*
-          cp -r ./public/* ./${{secrets.DEPLOY_REPO}}
+          git clone https://github.com/${{GITHUB_USER}}/${{DEPLOY_REPO}}.git
+          rm -rf ${{DEPLOY_REPO}}/*
+          cp -r ./public/* ./${{DEPLOY_REPO}}
 
       - name: Deploy blog
         run: |
-          echo '>_ Enter repo: ${{secrets.GIT_USER}}/${{secrets.DEPLOY_REPO}} ...'
-          cd ${{secrets.DEPLOY_REPO}}
+          echo '>_ Enter repo: ${{GITHUB_USER}}/${{DEPLOY_REPO}} ...'
+          cd ${{DEPLOY_REPO}}
           echo '>_ Pwd current dir ...'
           pwd
           echo '>_ Show files ...'
@@ -60,10 +64,10 @@ jobs:
           echo '>_ Set remote git ...'
           rm -rf .git
           git init
-          git remote add origin https://${{secrets.DEPLOY_TOKEN}}@github.com/${{secrets.GIT_USER}}/${{secrets.DEPLOY_REPO}}.git
-          git branch -M ${{secrets.DEPLOY_BRANCH}}
+          git remote add origin https://${{secrets.DEPLOY_TOKEN}}@github.com/${{GITHUB_USER}}/${{DEPLOY_REPO}}.git
+          git branch -M ${{DEPLOY_BRANCH}}
           git add .
           echo '>_ Start Commit ...'
           git commit --allow-empty -m "Github Action Automated Deployment $(date +'%Y-%m-%d %H:%M:%S')"
           echo '>_ Start Push ...'
-          git push -u origin ${{secrets.DEPLOY_BRANCH}} --force
+          git push -u origin ${{DEPLOY_BRANCH}} --force
