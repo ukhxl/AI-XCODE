@@ -49,9 +49,9 @@ jobs:
       
       - name: Pull blog repo && Copy files
         run: |
-          git clone https://github.com/${{secrets.GIT_USER}}/${{secrets.DEPLOY_REPO}}.git
-          rm -rf ${{DEPLOY_REPO}}/*
-          cp -r ./public/* ./${{DEPLOY_REPO}}
+          git clone git@github.com:ukhxl/ukhxl.github.io.git
+          rm -rf ukhxl.github.io/*
+          cp -r ./public/* ./ukhxl.github.io
 
       - name: Deploy blog
         run: |
