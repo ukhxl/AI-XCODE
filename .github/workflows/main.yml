@@ -49,7 +49,7 @@ jobs:
       
       - name: Pull blog repo && Copy files
         run: |
-          git clone https://github.com/${{secret.GIT_USER}}/${{secret.DEPLOY_REPO}}.git
+          git clone https://github.com/${{secrets.GIT_USER}}/${{secrets.DEPLOY_REPO}}.git
           rm -rf ${{DEPLOY_REPO}}/*
           cp -r ./public/* ./${{DEPLOY_REPO}}
 
