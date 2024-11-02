@@ -9,8 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # GitHub Pages仓库 即博客部署需要用到的仓库
-      DEPLOY_REPO: ukhxl.github.io
-      DEPLOY_BRANCH: master      
+    
     steps:
       - name: Checkout
         uses: actions/checkout@v3
