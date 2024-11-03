@@ -96,7 +96,7 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-theme: butterfly
+theme: next
 ##landscape
 
 # Deployment
@@ -121,7 +121,7 @@ symbols_count_time:
   wpm: 275
   suffix: "mins."
 feed:
-  enable: true  ##源类型。
+  enable: false  ##源类型。
   type: atom   ##启用或禁用此插件。默认启用。
   path: atom.xml  ## 源路径。
   limit: false ##默认20   ##源中的最大帖子数（使用 或 显示所有帖子）0 false
@@ -139,7 +139,7 @@ sitemap:
 
   # hexo-hide-posts
 hide_posts:
-  enable: true
+  enable: flase
   # 可以改成其他你喜欢的名字
   filter: hidden
   # 指定你想要传递隐藏文章的 generator，比如让所有隐藏文章在存档页面可见
