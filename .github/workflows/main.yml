@@ -41,6 +41,8 @@ jobs:
           npm install -g hexo-cli hexo
           npm install
           npm install hexo-renderer-pug hexo-renderer-stylus --save
+          npm install hexo-generator-searchdb
+          npm install hexo-generator-search --save
           hexo clean && hexo g
       
       - name: Git config
