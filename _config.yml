@@ -133,3 +133,6 @@ feed:
   icon: fa-solid fa-rss ##icon.png   ##（可选）自定义源图标。默认为主配置中指定的电子邮件头像。
   autodiscovery: true
   template:
+  # 站点地图
+sitemap:
+  path: sitemap.xml
