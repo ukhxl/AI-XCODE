@@ -109,8 +109,8 @@ deploy:
 search:
   path: search.xml
   field: post
-  content: true
-  template: ./search.xml
+  format: html
+  limit: 10
 symbols_count_time:
   symbols: true
   time: true
