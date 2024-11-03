@@ -41,7 +41,6 @@ jobs:
           npm install -g hexo-cli hexo
           npm install
           npm install hexo-renderer-pug hexo-renderer-stylus --save
-          npm install hexo-butterfly-swiper --save
           hexo clean && hexo g
       
       - name: Git config
