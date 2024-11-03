@@ -41,28 +41,14 @@ jobs:
           npm install -g hexo-cli hexo
           npm install
           npm install hexo-renderer-pug hexo-renderer-stylus --save
-<<<<<<< HEAD
-          #npm install hexo-generator-searchdb
-          #npm install hexo-generator-search --save
-          #npm uninstall hexo-generator-feed --save
-          #npm ininstall hexo-generator-sitemap --save
-          #npm install hexo-generator-index --save
-          #npm uninstall hexo-generator-index-pin-top --save
-          #npm uninstall hexo-hide-posts --save
-=======
+          npm install hexo-generator-index-pin-top --save
+          npm install hexo-hide-posts --save
           npm install hexo-generator-searchdb
           npm install hexo-generator-search --save
-<<<<<<< HEAD
->>>>>>> parent of bd9e3b2 (rss)
-=======
           npm install hexo-generator-feed --save
-<<<<<<< HEAD
->>>>>>> parent of 4579053 (sitemap)
-=======
           npm install hexo-generator-sitemap --save
           npm uninstall hexo-generator-index --save
           npm install hexo-generator-index-pin-top --save
->>>>>>> parent of 499719a (hide)
           hexo clean && hexo g
       
       - name: Git config
