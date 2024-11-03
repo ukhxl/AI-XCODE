@@ -120,3 +120,16 @@ symbols_count_time:
   awl: 2	
   wpm: 275
   suffix: "mins."
+feed:
+  enable: true  ##源类型。
+  type: atom   ##启用或禁用此插件。默认启用。
+  path: atom.xml  ## 源路径。
+  limit: false ##默认20   ##源中的最大帖子数（使用 或 显示所有帖子）0 false
+  hub:     ##PubSubHubbub hubs 的 URL（如果不使用它，请将其留空）
+  content: true ##默认留空    ##（可选）设置为“true”以在 Feed 中包含整个帖子的内容。
+  content_limit: 150  ##可选）摘要中使用的帖子内容的默认长度。
+  content_limit_delim: ' '  ##可选）如果使用content_limit来缩短帖子内容，则仅在达到字符限制之前最后一次出现此分隔符时进行剪切。默认情况下不使用。
+  order_by: -date
+  icon: fa-solid fa-rss ##icon.png   ##（可选）自定义源图标。默认为主配置中指定的电子邮件头像。
+  autodiscovery: true
+  template:

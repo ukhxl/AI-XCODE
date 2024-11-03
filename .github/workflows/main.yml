@@ -43,6 +43,7 @@ jobs:
           npm install hexo-renderer-pug hexo-renderer-stylus --save
           npm install hexo-generator-searchdb
           npm install hexo-generator-search --save
+          npm install hexo-generator-feed --save
           hexo clean && hexo g
       
       - name: Git config
