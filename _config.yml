@@ -121,7 +121,7 @@ symbols_count_time:
   wpm: 275
   suffix: "mins."
 feed:
-  enable: true  ##源类型。
+  enable: false  ##源类型。
   type: atom   ##启用或禁用此插件。默认启用。
   path: atom.xml  ## 源路径。
   limit: false ##默认20   ##源中的最大帖子数（使用 或 显示所有帖子）0 false
