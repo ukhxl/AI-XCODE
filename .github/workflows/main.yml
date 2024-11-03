@@ -45,6 +45,8 @@ jobs:
           npm install hexo-generator-search --save
           npm install hexo-generator-feed --save
           npm install hexo-generator-sitemap --save
+          npm uninstall hexo-generator-index --save
+          npm install hexo-generator-index-pin-top --save
           hexo clean && hexo g
       
       - name: Git config
