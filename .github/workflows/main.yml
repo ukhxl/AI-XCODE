@@ -47,6 +47,7 @@ jobs:
           npm install hexo-generator-sitemap --save
           npm uninstall hexo-generator-index --save
           npm install hexo-generator-index-pin-top --save
+          npm install hexo-hide-posts --save
           hexo clean && hexo g
       
       - name: Git config
