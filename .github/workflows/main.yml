@@ -44,7 +44,7 @@ jobs:
           npm install hexo-generator-searchdb
           npm install hexo-generator-search --save
           npm uninstall hexo-generator-feed --save
-          npm install hexo-generator-sitemap --save
+          npm ininstall hexo-generator-sitemap --save
           npm install hexo-generator-index --save
           npm uninstall hexo-generator-index-pin-top --save
           npm uninstall hexo-hide-posts --save
