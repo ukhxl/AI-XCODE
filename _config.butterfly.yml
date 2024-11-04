@@ -105,7 +105,7 @@ footer_img: false
 
 # Website Background
 # Can set it to color or image url
-background:
+background: /img/background.jpg
 
 cover:
   # Disable the cover or not
