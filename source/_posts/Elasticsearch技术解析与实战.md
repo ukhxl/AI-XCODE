@@ -1,4 +1,5 @@
 ---
+title: Elasticsearch技术解析与实践学习
 doc_type: weread-highlights-reviews
 bookId: "851554"
 reviewCount: 0
