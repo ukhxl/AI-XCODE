@@ -11,4 +11,4 @@ title: 234567
 
 
 # 34
-![felix](./hujiko/felix.JPG)
+![felix](hujiko/felix.jpg)
