@@ -42,12 +42,22 @@ menu:
 
 code_blocks:
   # Code block theme: darker / pale night / light / ocean / false
-  theme: light
-  macStyle: false
+  #theme: light
+  #macStyle: false
   # Code block height limit (unit: px)
-  height_limit: false
-  word_wrap: false
-
+  #height_limit: false
+  #word_wrap: false
+  # Code Blocks (代码块相关)
+  # --------------------------------------
+  highlight_theme: darker # darker / pale night / light / ocean / false
+  highlight_height_limit: false # 单位：像素
+  code_word_wrap: true
+  # 高亮工具栏
+  highlight_theme_macStyle: true # 使用 Mac 风格
+  highlight_copy: true # 复制按钮
+  highlight_lang: true # 显示代码语言
+  highlight_shrink: false # true: 收缩代码块 / false: 展开代码块 | none: 展开代码块并隐藏按钮
+  highlight_fullpage: true # true: 添加切换全屏的按钮
   # Toolbar
   copy: true
   language: true
@@ -308,7 +318,7 @@ aside:
       link: https://github.com/xxxxxx
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: This is my Blog 关注成长和拓展
   card_recent_post:
     enable: true
     # If set 0 will show all
