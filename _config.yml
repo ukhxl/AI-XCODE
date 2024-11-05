@@ -110,7 +110,8 @@ ignore:
 
 # Extensions
 ## Plugins: https://hexo.io/plugins/
-plugins: hexo-asset-img
+plugins: 
+  - hexo-asset-img
 ## Themes: https://hexo.io/themes/
 theme: butterfly
 ##landscape
