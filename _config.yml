@@ -24,7 +24,7 @@ abbrlink:
   drafts: false   #(true)Process draft,(false)Do not process draft. false(default) 
   # Generate categories from directory-tree
   # depth: the max_depth of directory-tree you want to generate, should > 0
-  auto_category:
+  auto_category: false
   enable: true  #true(default)
   depth:        #3(default)
   over_write: false 
