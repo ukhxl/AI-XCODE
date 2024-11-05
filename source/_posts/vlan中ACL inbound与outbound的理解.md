@@ -11,7 +11,7 @@ title: ACL中inbound和outbound的理解
 解析：
 
 站在PC侧（站在哪里看很重要）看交换机，PC的数据包是要进入交换机，那么ACL就要应用到交换机物理端口Gig0/0/1的inbound方向上。​ACL配置如下：
-```
+``` bash
 acl name test​​
     rule 5 deny tcp d​estination-port eq 443
     rule 10 deny tcp destination-porteq www
@@ -31,7 +31,7 @@ acl name test​​
 ### 第一种方法：ACL应用于vlanA的in方向​。
 
 ACL配置如下，应用于VlanA的inbound方向：
-```
+``` bash
 Permit ip destination 10.10.10.89 0    //允许访问内网中的此IP，下面三条是禁止访问内网IP
  
 Deny ip destination 10.0.0.0 0.255.255.255
@@ -45,7 +45,7 @@ Permit ip destination any​​    //允许访问外网
 ### 第二种方法：应用到vlanB的out方向。
 
 报文已经进入了交换机，我们控制的是出来的报文。因为正常通信的建立需要对方回包，相当于小偷已经进到客厅了，但我们不让它从后门出去。
-```
+``` bash
 Permit source 10.10.10.89 0    //允许源地址为此IP的包出去
  
 Deny source 10.0.0.0 0.255.255.255
