@@ -4,37 +4,22 @@
 
 # Site
 title: AI Brings X Possibilities
-subtitle: AI带来无限可能！
-description: AI带来无限可能！
+subtitle: 'AI带来无限可能！'
+description: 'AI带来无限可能！'
 keywords:
-author: AI-X
+author: 
 language: zh-CN
-timezone: 'Asia/Shanghai'
+timezone: ''
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
 url: http://www.ai-x.co.uk
-## permalink: :year/:month/:day/:title/
-permalink: posts/:abbrlink.html  ## 此处可以自己设置 
-## permalink: :year/:month/:day/:title/
+permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
   trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
   trailing_html: true # Set to false to remove trailing '.html' from permalinks
-## abbrlink config
-abbrlink:
-  alg: crc32      #support crc16(default) and crc32 进制
-  rep: hex        #support dec(default) and hex  算法
-  drafts: false   #(true)Process draft,(false)Do not process draft. false(default) 
-  ## Generate categories from directory-tree
-  ## depth: the max_depth of directory-tree you want to generate, should > 0
-  auto_category:
-    enable: true  #true(default)
-    depth:        #3(default)
-    over_write: false 
-  auto_title: true #enable auto title, it can auto fill the title by path
-  auto_date: false #enable auto date, it can auto fill the date by time today
-  force: false #enable force mode,in this mode, the plugin will ignore the cache, and calc the abbrlink for every post even it already had abbrlink.
+
 # Directory
 source_dir: source
 public_dir: public
@@ -110,10 +95,13 @@ ignore:
 
 # Extensions
 ## Plugins: https://hexo.io/plugins/
+<<<<<<< Updated upstream
 plugins: 
   - hexo-asset-img
+=======
+>>>>>>> Stashed changes
 ## Themes: https://hexo.io/themes/
-theme: butterfly
+theme: next
 ##landscape
 
 # Deployment
@@ -137,30 +125,3 @@ symbols_count_time:
   awl: 2	
   wpm: 275
   suffix: "mins."
-feed:
-  enable: false  ##源类型。
-  type: atom   ##启用或禁用此插件。默认启用。
-  path: atom.xml  ## 源路径。
-  limit: false ##默认20   ##源中的最大帖子数（使用 或 显示所有帖子）0 false
-  hub:     ##PubSubHubbub hubs 的 URL（如果不使用它，请将其留空）
-  content: true ##默认留空    ##（可选）设置为“true”以在 Feed 中包含整个帖子的内容。
-  content_limit: 150  ##可选）摘要中使用的帖子内容的默认长度。
-  content_limit_delim: ' '  ##可选）如果使用content_limit来缩短帖子内容，则仅在达到字符限制之前最后一次出现此分隔符时进行剪切。默认情况下不使用。
-  order_by: -date
-  icon: fa-solid fa-rss ##icon.png   ##（可选）自定义源图标。默认为主配置中指定的电子邮件头像。
-  autodiscovery: true
-  template:
-  # 站点地图
-sitemap:
-  path: sitemap.xml
-
-  # hexo-hide-posts
-hide_posts:
-  enable: flase
-  # 可以改成其他你喜欢的名字
-  filter: hidden
-  # 指定你想要传递隐藏文章的 generator，比如让所有隐藏文章在存档页面可见
-  # 常见的 generators 有：index, tag, category, archive, sitemap, feed, etc.
-  public_generators: []
-  # 为隐藏的文章添加 noindex meta 标签，阻止搜索引擎收录
-  noindex: true
