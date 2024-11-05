@@ -95,11 +95,7 @@ ignore:
 
 # Extensions
 ## Plugins: https://hexo.io/plugins/
-<<<<<<< Updated upstream
-plugins: 
-  - hexo-asset-img
-=======
->>>>>>> Stashed changes
+
 ## Themes: https://hexo.io/themes/
 theme: next
 ##landscape
