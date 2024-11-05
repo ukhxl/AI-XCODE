@@ -25,5 +25,8 @@
     "hexo-server": "^3.0.0",
     "hexo-symbols-count-time": "^0.7.1",
     "hexo-theme-landscape": "^1.0.0"
+    "hexo-asset-image"
+    "hexo-abbrlink"
+
   }
 }
