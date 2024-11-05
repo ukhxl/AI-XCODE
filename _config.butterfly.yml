@@ -24,16 +24,16 @@ nav:
 menu:
   主页: / || fas fa-home
   博文 || fa fa-graduation-cap:
-    分类: /categories/ || fa fa-archive
-    标签: /tags/ || fa fa-tags
-    归档: /archives/ || fa fa-folder-open
+    分类: /categories/ || fas fa-archive
+    标签: /tags/ || fas fa-tags
+    归档: /archives/ || fas fa-folder-open
   生活 || fas fa-list:
-    相册: /photos/ || fa fa-camera-retro
-    音乐: /music/ || fa fa-music
+    相册: /photos/ || fas fa-camera-retro
+    音乐: /music/ || fas fa-music
     影视: /movies/ || fas fa-video
     分享: /shuoshuo/ || fas fa-comments-o
-    友链: /links/ || fa fa-link
-  留言板: /comment/ || fa fa-paper-plane
+    友链: /links/ || fas fa-link
+  留言板: /comment/ || fas fa-paper-plane
   #留言板: /messageboard/ || fa fa-paper-plane
   关于笔者: /about/ || fas fa-heart
 # --------------------------------------
@@ -54,6 +54,8 @@ code_blocks:
   # true: shrink the code blocks | false: expand the code blocks | none: expand code blocks and hide the button
   shrink: false
   fullpage: false
+
+
 
 # Social media links
 # Formal:
@@ -160,23 +162,28 @@ index_site_info_top:
 index_top_img_height:
 
 # The subtitle on homepage
+# 首页副标题
 subtitle:
-  enable: false
-  # Typewriter Effect
+  # 是否开启：true：开启，false：不开启
+  enable: true
+  # 打字效果
   effect: true
-  # Customize typed.js
+  # 定制 typed.js
   # https://github.com/mattboldt/typed.js/#customization
   typed_option:
-  # Source - Call the third-party service API (Chinese only)
-  # It will show the source first, then show the content of sub
-  # Choose: false/1/2/3
-  # false - disable the function
-  # 1 - hitokoto.cn
-  # 2 - yijuzhan.com
-  # 3 - jinrishici.com
+  # source 调用第三方服务
+  # source: false 关闭调用
+  # source: 1  调用一言网的一句话（简体） https://hitokoto.cn/
+  # source: 2  调用一句网（简体） https://yijuzhan.com/
+  # source: 3  调用今日诗词（简体） https://www.jinrishici.com/
+  # subtitle 会先显示 source , 再显示 sub 的内容
   source: false
-  # If you close the typewriter effect, the subtitle will only show the first line of sub
+  # 如果关闭打字效果，subtitle 只会显示 sub 的第一行文字
   sub:
+    - 你在抱怨什么呢
+    - 为明天到来的事，说人生像是没有意义
+    - 没有选择会是唯一的路
+    - 这不是你自己的问题，人终归要好好去生活
 
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
