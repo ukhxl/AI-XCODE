@@ -1,11 +1,12 @@
 ---
-title: {{ title }}
-date: {{ date }}
+title: 华为路由器IPSecVPN配置
 tags:
  - IPSec VPN
  - VPN
 description: " "
-categories:
+categories: 
+ - 网络安全
+ - VPN
 ---
 # IPSec VPN配置流程
 ![华为路由器IPSecVPN配置](华为路由器IPSecVPN配置/IPSEC%20VPN配置流程.png)
