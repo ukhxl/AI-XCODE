@@ -8,7 +8,7 @@ title: Hexo图片插件与Hexo-abbrlink插件解决图片显示的问题
 
 ## Hexo-asset-img也是用来显示图片的插件
 
-## 标签调用方式：{% +"asset_img"+ 图片名称.jpg %} 
+## 标签调用方式：asset_img
 
 
 ## Hexo-asset-abbrlink是全自动生成唯一的不带中文的博客链接
