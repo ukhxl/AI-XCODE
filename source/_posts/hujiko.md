@@ -3,7 +3,7 @@ title: Hexo图片插件与Hexo-abbrlink插件解决图片显示的问题
 ---
 # Hexo-asset-image是用来显示图片的插件
 
-## 调用图片方式：![图片描述](图片来源及名称)
+## 调用图片方式：!+[图片描述]+(图片来源及名称)
 
 
 # Hexo-asset-img也是用来显示图片的插件
@@ -30,8 +30,8 @@ title: Hexo图片插件与Hexo-abbrlink插件解决图片显示的问题
     3、Hexo c && hexo g 验证生效
 
     4、附图测试
-    ![测试图片](hujiko/felix.jpg)
-
+  
+![测试图片](hujiko/felix.jpg)
 
 参考链接：
 
