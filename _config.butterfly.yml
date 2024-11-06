@@ -218,7 +218,6 @@ index_post_content:
 # --------------------------------------
 # Post Settings
 # --------------------------------------
-post_asset_folder: true
 toc:
   post: true
   page: false
