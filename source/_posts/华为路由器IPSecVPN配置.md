@@ -1,0 +1,22 @@
+---
+title: {{ title }}
+date: {{ date }}
+tags:
+ - IPSec VPN
+ - VPN
+description: " "
+categories:
+---
+# IPSec VPN配置流程
+![华为路由器IPSecVPN配置](华为路由器IPSecVPN配置/IPSEC%20VPN配置流程.png)
+图：IPSec VPN配置流程图
+
+
+### 先配置IKE安全提议
+### 配置IKE对等体，调用IKE提议
+### 配置需要保护的感兴趣流
+### 配置IPSec 的安全提议
+### 配置IPSec策略
+### 在接口调用IPSec策略
+
+# IPSEC VPN各场景配置示例(后续)
