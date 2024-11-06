@@ -1,17 +1,17 @@
 ---
 title: Hexo图片插件与Hexo-abbrlink插件解决图片显示的问题
 ---
-# Hexo-asset-image是用来显示图片的插件
+## Hexo-asset-image是用来显示图片的插件
 
 ## 调用图片方式：!+[图片描述]+(图片来源及名称)
 
 
-# Hexo-asset-img也是用来显示图片的插件
+## Hexo-asset-img也是用来显示图片的插件
 
-## 标签调用方式：{% asset_img 图片名称.jpg %} 
+## 标签调用方式：{% +"asset_img"+ 图片名称.jpg %} 
 
 
-# Hexo-asset-abbrlink是全自动生成唯一的不带中文的博客链接
+## Hexo-asset-abbrlink是全自动生成唯一的不带中文的博客链接
 
 配置Hexo-asset-abbrlink插件后，博文及博文的图片链接发生改变，博文中的图片内容往往会显示不正常。
 
