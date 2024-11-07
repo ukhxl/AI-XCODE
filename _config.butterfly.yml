@@ -122,10 +122,6 @@ background: /img/background.jpg
 # Footer Background
 footer_bg: transparent
 
-# Add mask to header or footer (为 header 或 footer 添加黑色半透遮罩)
-mask:
-  header: false
-
 
 cover:
   # Disable the cover or not
