@@ -113,7 +113,7 @@ category_img:
 category_per_img:
 
 # The background image of footer
-footer_img: /img/touming.png
+footer_img: 
 
 # Website Background
 # Can set it to color or image url
