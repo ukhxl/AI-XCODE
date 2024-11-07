@@ -62,7 +62,7 @@
 }
 
 .btn-xz-box:hover .btn-xz {
-    background-color: #6f42c1;
+    background-color: rgba(0, 0, 0, .00);
 }
 
 .t-top .t-t-r {
