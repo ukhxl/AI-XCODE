@@ -1067,7 +1067,7 @@ css_prefix: true
 inject:
   head:
     # - <link rel="stylesheet" href="/xxx.css">
-    - <link rel="stylesheet" href="/css/custom.css">
+    #- <link rel="stylesheet" href="/css/custom.css">
     - <link rel="stylesheet" href="/css/modify.css">
   bottom:
     # - <script src="xxxx"></script>
