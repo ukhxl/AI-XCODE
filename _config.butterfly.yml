@@ -91,7 +91,7 @@ disable_top_img: flase
 default_top_img: /img/touming.png
 
 # The banner image of index page
-index_img: /img/background.jpg
+index_img: transparent
 
 # The banner image of archive page
 archive_img:
@@ -118,6 +118,14 @@ footer_img:
 # Website Background
 # Can set it to color or image url
 background: /img/background.jpg
+
+# Footer Background
+footer_bg: transparent
+
+# Add mask to header or footer (为 header 或 footer 添加黑色半透遮罩)
+mask:
+  header: false
+
 
 cover:
   # Disable the cover or not
@@ -1064,6 +1072,7 @@ inject:
   head:
     # - <link rel="stylesheet" href="/xxx.css">
     - <link rel="stylesheet" href="/css/custom.css">
+    - <link rel="stylesheet" href="/css/modify.css">
   bottom:
     # - <script src="xxxx"></script>
 
