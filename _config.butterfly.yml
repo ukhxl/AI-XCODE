@@ -1069,8 +1069,11 @@ inject:
     # - <link rel="stylesheet" href="/xxx.css">
 <<<<<<< HEAD
 <<<<<<< HEAD
-    #- <link rel="stylesheet" href="/css/custom.css">
+<<<<<<< HEAD
+    # - <link rel="stylesheet" href="/css/custom.css">
     - <link rel="stylesheet" href="/css/modify.css">
+=======
+>>>>>>> parent of 609267f (custom footer and custom css)
 =======
 >>>>>>> parent of 609267f (custom footer and custom css)
 =======
