@@ -88,7 +88,7 @@ avatar:
 disable_top_img: flase
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img:/img/touming.png
+default_top_img: /img/touming.png
 
 # The banner image of index page
 index_img: /img/background.jpg
