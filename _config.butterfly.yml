@@ -71,8 +71,8 @@ code_blocks:
 # Formal:
 #   icon: link || the description || color
 social:
-  # fab fa-github: https://github.com/xxxxx || Github || '#24292e'
-  # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
+   fab fa-github: https://github.com/ukhxl || Github || '#24292e'
+   fas fa-envelope: mailto:lihengxu.uk@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
 # Image Settings
@@ -82,13 +82,13 @@ favicon: /img/favicon.png
 
 avatar:
   img: /img/butterfly-icon.png
-  effect: false
+  effect: true
 
 # Disable all banner images
-disable_top_img: false
+disable_top_img: flase
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img:
+default_top_img:/img/touming.png
 
 # The banner image of index page
 index_img: /img/background.jpg
@@ -113,7 +113,7 @@ category_img:
 category_per_img:
 
 # The background image of footer
-footer_img: false
+footer_img: /img/touming.png
 
 # Website Background
 # Can set it to color or image url
@@ -804,7 +804,7 @@ mask:
 
 # Loading Animation
 preloader:
-  enable: false
+  enable: true
   # source
   # 1. fullpage-loading
   # 2. pace (progress bar)
