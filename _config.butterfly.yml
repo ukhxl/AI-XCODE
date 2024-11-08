@@ -88,10 +88,10 @@ avatar:
 disable_top_img: flase
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: 
+default_top_img: /img/background.jpg
 
 # The banner image of index page
-index_img: transparent
+index_img: 
 
 # The banner image of archive page
 archive_img:
@@ -117,7 +117,7 @@ footer_img:
 
 # Website Background
 # Can set it to color or image url
-background: /img/background.jpg
+background: 
 
 # Footer Background
 footer_bg: transparent
