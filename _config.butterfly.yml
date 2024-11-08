@@ -590,11 +590,11 @@ livere:
 # Gitalk
 # https://github.com/gitalk/gitalk
 gitalk:
-  client_id:
-  client_secret:
-  repo:
-  owner:
-  admin:
+  client_id: Ov23liprvf5xSJScRbrM
+  client_secret: 5485e79c27b610b54188d21598eeed4bce81eba4
+  repo: ukhxl.github.io
+  owner: ukhxl
+  admin: ukhxl
   option:
 
 # Valine
