@@ -1,5 +1,12 @@
 ---
 title: Hexo图片插件与Hexo-abbrlink插件解决图片显示的问题
+abbrlink: 293412d2
+categories:
+ - Hexo建站
+tags:
+ - Hexo
+ - Blog
+ - 博客
 ---
 ## Hexo-asset-image是用来显示图片的插件
 
