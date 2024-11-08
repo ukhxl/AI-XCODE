@@ -120,7 +120,7 @@ footer_img:
 background: /img/background.jpg
 
 # Footer Background
-footer_bg: transparent
+footer_bg: /img/background.jpg
 
 
 cover:
