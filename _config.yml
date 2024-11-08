@@ -9,11 +9,11 @@ description: 'AI带来无限可能！'
 keywords: "K8S,容器,Hexo,证书,SSL,VPN,Python,算法,数据结构,vCenter,虚拟化"
 author: 
 language: zh-CN
-timezone: ''
+timezone: 'UTC'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://www.ai-x.co.uk
+url: https://www.ai-x.co.uk
 # 可选 permalink: abbrlink 短链接模式
 permalink: posts/:abbrlink.html # 如：http://localhost:4000/post/abaf7e89.html
 # abbrlink config
