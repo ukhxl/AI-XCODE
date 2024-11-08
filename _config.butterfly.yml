@@ -195,10 +195,11 @@ subtitle:
   source: false
   # 如果关闭打字效果，subtitle 只会显示 sub 的第一行文字
   sub:
-    - 你在抱怨什么呢
-    - 为明天到来的事，说人生像是没有意义
+    - 人生何需抱怨，努力就是
+    - 为明天到来的事说人生，像是没有意义
     - 没有选择会是唯一的路
-    - 这不是你自己的问题，人终归要好好去生活
+    - 这不是纠结的问题，人终归要好好去生活
+    - 要么在成长中积累，要么在积累中成长
 
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
@@ -241,10 +242,10 @@ post_copyright:
 
 # Sponsor/reward
 reward:
-  enable: false
+  enable: true
   text:
   QR_code:
-    # - img: /img/wechat.jpg
+     - img: /img/wechatGet.jpg
     #   link:
     #   text: wechat
     # - img: /img/alipay.jpg
@@ -322,7 +323,7 @@ aside:
       link: https://github.com/xxxxxx
   card_announcement:
     enable: true
-    content: This is my Blog 关注成长和拓展
+    content: AI-X无限: 关注成长和拓展
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -331,7 +332,7 @@ aside:
     sort: date
     sort_order:
   card_newest_comments:
-    enable: false
+    enable: true
     sort_order:
     limit: 6
     # Unit: mins, save data to localStorage
@@ -455,7 +456,7 @@ copy:
 
 # Need to install the hexo-wordcount plugin
 wordcount:
-  enable: false
+  enable: true
   # Display the word count of the article in post meta
   post_wordcount: true
   # Display the time to read the article in post meta
