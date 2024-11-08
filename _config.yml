@@ -123,12 +123,14 @@ deploy:
   type: git
   repo: git@github.com:ukhxl/ukhxl.github.io.git
   branch: master
+
 # hexo-generator-searchdb
 search:
   path: search.xml
   field: post
   format: html
   limit: 10000
+  
 symbols_count_time:
   symbols: true
   time: true
