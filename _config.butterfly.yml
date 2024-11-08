@@ -320,10 +320,10 @@ aside:
       enable: true
       icon: fab fa-github
       text: Follow Me
-      link: https://github.com/xxxxxx
+      link: https://github.com/ukhxl
   card_announcement:
     enable: true
-    content: 关注成长和拓展
+    content: AI-X无限:关注成长和拓展
   card_recent_post:
     enable: true
     # If set 0 will show all
