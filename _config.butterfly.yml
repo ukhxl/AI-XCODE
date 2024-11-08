@@ -117,7 +117,7 @@ footer_img:
 
 # Website Background
 # Can set it to color or image url
-background: 
+background: /img/background.jpg
 
 # Footer Background
 footer_bg: transparent
