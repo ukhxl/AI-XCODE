@@ -34,7 +34,7 @@ menu:
     分享: /shuoshuo/ || fas fa-comments
     友链: /links/ || fas fa-link
   留言板: /messageboard/ || fas fa-paper-plane
-  #留言板: /messageboard/ || fa fa-paper-plane
+  时间线: /schedule/ || fa fa-paper-plane
   关于笔者: /about/ || fas fa-heart
 # --------------------------------------
 # Code Blocks Settings
