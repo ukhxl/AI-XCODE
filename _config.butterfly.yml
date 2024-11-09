@@ -501,8 +501,7 @@ math:
 search:
   # Choose: algolia_search / local_search / docsearch
   # leave it empty if you don't need search
-  use:
-   - local_search
+  use: local_search
   placeholder:
 
   # Algolia Search
@@ -510,7 +509,6 @@ search:
     # Number of search results per page
     hitsPerPage: 6
 
-  # Local Search
   # Local Search
   local_search:
     enable: true
@@ -521,6 +519,7 @@ search:
     # Unescape html strings to the readable one.
     unescape: false
     CDN:
+
   # Docsearch
   # https://docsearch.algolia.com/
   docsearch:
