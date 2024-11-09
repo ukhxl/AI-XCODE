@@ -28,7 +28,7 @@ menu:
     标签: /tags/ || fas fa-tags
     归档: /archives/ || fas fa-folder-open
   生活 || fas fa-list:
-    相册: /Gallery/ || fas fa-camera-retro
+    相册: /others/ || fas fa-camera-retro
     音乐: /music/ || fas fa-music
     影视: /movies/ || fas fa-video
     分享: /shuoshuo/ || fas fa-comments
