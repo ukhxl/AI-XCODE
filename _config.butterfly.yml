@@ -323,7 +323,7 @@ aside:
       link: https://github.com/ukhxl
   card_announcement:
     enable: true
-    content: AI-X无限:关注成长和拓展
+    content: AI-X无限: 关注成长和拓展
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -451,7 +451,7 @@ copy:
   enable: true
   # Add the copyright information after copied content
   copyright:
-    enable: false
+    enable: true
     limit_count: 150
 
 # Need to install the hexo-wordcount plugin
@@ -863,7 +863,7 @@ hr_icon:
 # Typewriter Effect
 # https://github.com/disjukr/activate-power-mode
 activate_power_mode:
-  enable: false
+  enable: true
   colorful: true
   shake: true
   mobile: false
@@ -1030,7 +1030,7 @@ instantpage: false
 # Pangu - Insert a space between Chinese character and English character
 # https://github.com/vinta/pangu.js
 pangu:
-  enable: false
+  enable: true
   # Specify the field to use pangu (site or post)
   field: site
 
