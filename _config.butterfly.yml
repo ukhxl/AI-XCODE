@@ -293,7 +293,7 @@ footer:
   owner:
     enable: true
     since: 2019
-  custom_text:
+  custom_text: Hi, welcome to AI-X <a href="https://WWW.AI-X.CO.UK/">在积累中成长</a>! # 页脚自定义文本
   # Copyright of theme and framework
   copyright: true
 
