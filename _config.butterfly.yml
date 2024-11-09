@@ -891,7 +891,7 @@ canvas_fluttering_ribbon:
 # canvas_nest
 # https://github.com/hustcc/canvas-nest.js
 canvas_nest:
-  enable: false
+  enable: true
   # Color of lines, default: '0,0,0'; RGB values: (R,G,B).(note: use ',' to separate.)
   color: '0,0,255'
   # The opacity of line (0~1)
@@ -986,7 +986,7 @@ chartjs:
 
 #see https://www.npmjs.com/package/hexo-butterfly-charts
 charts:
-  enable: true
+  enable: false
   postsChart:
     title: 文章发布统计 
     interval: 1
