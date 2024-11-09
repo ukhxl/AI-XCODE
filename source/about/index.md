@@ -8,4 +8,3 @@ comments: false
 
 # 在积累中成长，在成长中积累
 
-<div id="posts-calendar" class="js-pjax"></div>
