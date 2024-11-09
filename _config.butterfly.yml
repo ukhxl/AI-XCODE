@@ -953,7 +953,8 @@ abcjs:
   enable: false
   per_page: true
 
-# Mermaid
+# Mermaid ​ 使用mermaid标签可以绘制Flowchart（流程圖）、Sequence diagram（時序圖 ）、
+# Class Diagram（類別圖）、State Diagram（狀態圖）、Gantt（甘特圖）和Pie Chart（圓形圖）
 # https://github.com/mermaid-js/mermaid
 mermaid:
   enable: false
