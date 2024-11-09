@@ -4,6 +4,7 @@ block content
   include ./includes/mixins/article-sort.pug
   #archive
     #posts-calendar
+    #posts-chart
     .article-sort-title= `${_p('page.articles')} - ${getArchiveLength()}`
     +articleSort(page.posts)
     include includes/pagination.pug
