@@ -1,4 +1,6 @@
+---
 title: MacOS下安装Hexo的图形化文章管理工具
+date: 
 ---
 
 #Hexon是针对Hexo的一款图形化界面和文章管理工具
