@@ -1,4 +1,7 @@
-# 在指定source/daily/index.md文件中外挂gallery
+---
+title: Logo展示
+date: 2024-11-01 19:03:46
+---
 {% gallery %}
-![](/img/aixlog.png)
+![](../../img/aixlog.png)
 {% endgallery %}
