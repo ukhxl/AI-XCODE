@@ -33,7 +33,7 @@ menu:
     影视: /movies/ || fas fa-video
     分享: /shuoshuo/ || fas fa-comments
     友链: /links/ || fas fa-link
-  留言板: /comment/ || fas fa-paper-plane
+  留言板: /messageboard/ || fas fa-paper-plane
   #留言板: /messageboard/ || fa fa-paper-plane
   关于笔者: /about/ || fas fa-heart
 # --------------------------------------
@@ -558,12 +558,12 @@ comments:
   # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo/Giscus/Remark42/Artalk
   # Format of two comments system : Disqus,Waline
   use:
-   - gitalk
+   - Gitalk
   # Display the comment name next to the button
   text: true
   # Lazyload: The comment system will be load when comment element enters the browser's viewport.
   # If you set it to true, the comment count will be invalid
-  lazyload: false
+  lazyload: true
   # Display comment count in post's top_img
   count: true
   # Display comment count in Home Page
@@ -1090,7 +1090,7 @@ swiper:
     type: id
     name: recent-posts
     index: 0
-  default_descr: 再怎么看我也不知道怎么描述它的啦！
+  default_descr: 
   swiper_css: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.css #swiper css依赖
   swiper_js: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.js #swiper js依赖
   custom_css: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiperstyle.css # 适配主题样式补丁
