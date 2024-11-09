@@ -29,9 +29,9 @@ menu:
     归档: /archives/ || fas fa-folder-open
   生活 || fas fa-list:
     展示: /others/ || fas fa-camera-retro
-    音乐: /music/ || fas fa-music
-    影视: /movies/ || fas fa-video
-    分享: /shuoshuo/ || fas fa-comments
+  #  音乐: /music/ || fas fa-music
+  #  影视: /movies/ || fas fa-video
+  #  分享: /shuoshuo/ || fas fa-comments
     友链: /links/ || fas fa-link
   留言板: /messageboard/ || fas fa-paper-plane
   时间线: /schedule/ || fa fa-paper-plane
@@ -986,7 +986,7 @@ chartjs:
 
 #see https://www.npmjs.com/package/hexo-butterfly-charts
 charts:
-  enable: false
+  enable: true
   postsChart:
     title: 文章发布统计 
     interval: 1
