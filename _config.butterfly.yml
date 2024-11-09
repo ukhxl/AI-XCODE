@@ -985,8 +985,10 @@ chartjs:
     dark: 'transparent'
 
 #see https://www.npmjs.com/package/hexo-butterfly-charts
-charts:
-  enable: true
+butterfly_charts:
+  enable: true        # 启用插件
+  lang: zh            # 设置语言，可以是 'zh' 或 'en'
+  theme: light        # 图表主题，支持 'light' 和 'dark'
   postsChart:
     title: 文章发布统计 
     interval: 1
