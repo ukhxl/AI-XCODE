@@ -3,17 +3,24 @@ title: 时间轴
 date: 2024-11-01 19:04:39
 type: timeline
 ---
-# AI-X 站点 重要时间节点
+# AI-X 站点 来自于头脑风暴
 
 {% timeline 2024,blue %}
+<!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
+<!-- 复制的开始点
+
+<!-- timeline  11-10 -->
+
+
+<!-- endtimeline -->
+-->
+
 
 
 <!-- timeline  11-10 -->
 关注网络安全，关注内存安全
   内存安全是代码安全的一部分，不是全部。代码安全问题是个系统工程，不是靠某种银弹就能立即解决的。培训、语言、工具等等都是解决方案的一部分。
 <!-- endtimeline -->
-
-
 <!-- timeline 11-10 -->
 配置chartS统计中，参考：https://blog.guole.fun/posts/18158/
 <!-- endtimeline -->
@@ -26,12 +33,3 @@ type: timeline
 {% endtimeline %}
 
 
-<!-- 这是可以复制的块内容，每次只需要复制增加内容即可
-
-
-<!-- timeline  11-10 -->
-
-
-<!-- endtimeline -->
-
--->
