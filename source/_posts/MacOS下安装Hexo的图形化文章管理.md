@@ -1,13 +1,5 @@
 ---
 title: MacOS下安装Hexo的图形化文章管理工具
-abbrlink: cb9742e7
-date: 2024-11-09 22:22:22
-categories:
- - Hexo建站
-tags:
- - Hexo
- - Blog
- - 博客
 ---
 
 #Hexon是针对Hexo的一款图形化界面和文章管理工具

@@ -1,11 +1,11 @@
 ---
 title: {{ title }}
-date: 
+date: {{ date }}
 tags:
  -
  -
 description: " "
 categories:
 swiper_index:
-cover: /img/aixlog.png
+cover: 
 ---

@@ -28,13 +28,13 @@ menu:
     标签: /tags/ || fas fa-tags
     归档: /archives/ || fas fa-folder-open
   生活 || fas fa-list:
-    相册: /photos/ || fas fa-camera-retro
-    音乐: /music/ || fas fa-music
-    影视: /movies/ || fas fa-video
-    分享: /shuoshuo/ || fas fa-comments
+    展示: /others/ || fas fa-camera-retro
+  #  音乐: /music/ || fas fa-music
+  #  影视: /movies/ || fas fa-video
+  #  分享: /shuoshuo/ || fas fa-comments
     友链: /links/ || fas fa-link
   留言板: /messageboard/ || fas fa-paper-plane
-  #留言板: /messageboard/ || fa fa-paper-plane
+  时间线: /schedule/ || fa fa-paper-plane
   关于笔者: /about/ || fas fa-heart
 # --------------------------------------
 # Code Blocks Settings
@@ -131,7 +131,7 @@ cover:
   archives_enable: true
   # When cover is not set, the default cover is displayed
   default_cover:
-    # - xxx.jpg
+    - /img/aixlog.png
 
 # Replace Broken Images
 error_img:
@@ -293,7 +293,7 @@ footer:
   owner:
     enable: true
     since: 2019
-  custom_text:
+  custom_text: Hi, Welcome to AI-X! <a href="https://WWW.AI-X.CO.UK/">在积累中成长</a>! # 页脚自定义文本
   # Copyright of theme and framework
   copyright: true
 
@@ -323,7 +323,7 @@ aside:
       link: https://github.com/ukhxl
   card_announcement:
     enable: true
-    content: AI-X无限:关注成长和拓展
+    content: AI-X无限,关注成长和拓展
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -410,7 +410,7 @@ readmode: true
 
 # Dark Mode
 darkmode:
-  enable: true
+  enable: false
   # Toggle Button to switch dark/light mode
   button: true
   # Switch dark/light mode automatically
@@ -451,7 +451,7 @@ copy:
   enable: true
   # Add the copyright information after copied content
   copyright:
-    enable: false
+    enable: true
     limit_count: 150
 
 # Need to install the hexo-wordcount plugin
@@ -501,7 +501,7 @@ math:
 search:
   # Choose: algolia_search / local_search / docsearch
   # leave it empty if you don't need search
-  use:
+  use: local_search
   placeholder:
 
   # Algolia Search
@@ -512,7 +512,6 @@ search:
   # Local Search
   local_search:
     enable: true
-    # trigger: auto
     # Preload the search data when the page loads.
     preload: false
     # Show top n results per article, show all results by setting to -1
@@ -864,7 +863,7 @@ hr_icon:
 # Typewriter Effect
 # https://github.com/disjukr/activate-power-mode
 activate_power_mode:
-  enable: false
+  enable: true
   colorful: true
   shake: true
   mobile: false
@@ -892,7 +891,7 @@ canvas_fluttering_ribbon:
 # canvas_nest
 # https://github.com/hustcc/canvas-nest.js
 canvas_nest:
-  enable: false
+  enable: true
   # Color of lines, default: '0,0,0'; RGB values: (R,G,B).(note: use ',' to separate.)
   color: '0,0,255'
   # The opacity of line (0~1)
@@ -954,7 +953,8 @@ abcjs:
   enable: false
   per_page: true
 
-# Mermaid
+# Mermaid ​ 使用mermaid标签可以绘制Flowchart（流程圖）、Sequence diagram（時序圖 ）、
+# Class Diagram（類別圖）、State Diagram（狀態圖）、Gantt（甘特圖）和Pie Chart（圓形圖）
 # https://github.com/mermaid-js/mermaid
 mermaid:
   enable: false
@@ -983,6 +983,21 @@ chartjs:
   scale_ticks_backdropColor:
     light: 'transparent'
     dark: 'transparent'
+
+#see https://www.npmjs.com/package/hexo-butterfly-charts
+charts:
+  enable: true        # 启用插件
+  lang: zh            # 设置语言，可以是 'zh' 或 'en'
+  theme: light        # 图表主题，支持 'light' 和 'dark'
+  postsChart:
+    title: 文章发布统计 
+    interval: 1
+  tagsChart:
+    title: Top 10 tags 
+    interval: 1 
+  postsCalendar_Title: 文章发布日历
+  categoriesChart_Title: 分类统计
+  categoriesRadar_Title: 分类雷达
 
 # Note - Bootstrap Callout
 note:
@@ -1031,7 +1046,7 @@ instantpage: false
 # Pangu - Insert a space between Chinese character and English character
 # https://github.com/vinta/pangu.js
 pangu:
-  enable: false
+  enable: true
   # Specify the field to use pangu (site or post)
   field: site
 
@@ -1075,7 +1090,7 @@ css_prefix: true
 # Insert the code to head (before '</head>' tag) and the bottom (before '</body>' tag)
 inject:
   head:
-    # - <link rel="stylesheet" href="/xxx.css">
+     - <link rel="stylesheet" href="/css/customall.css">
   bottom:
     # - <script src="xxxx"></script>
 

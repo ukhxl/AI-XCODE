@@ -125,11 +125,13 @@ deploy:
   branch: master
 
 # hexo-generator-searchdb
+# hexo-generator-searchdb
 search:
   path: search.xml
   field: post
-  content: true
-  
+  format: html
+  limit: 1000
+
 symbols_count_time:
   symbols: true
   time: true

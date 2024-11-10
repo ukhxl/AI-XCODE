@@ -1,5 +1,6 @@
 ---
 title: 华为路由器IPSecVPN配置
+date:
 tags:
  - IPSec VPN
  - VPN
@@ -7,6 +8,8 @@ description: " "
 categories: 
  - 网络安全
  - VPN
+swiper_index: 11
+cover: 
 ---
 # IPSec VPN配置流程
 ![华为路由器IPSecVPN配置](华为路由器IPSecVPN配置/IPSEC%20VPN配置流程.png)
