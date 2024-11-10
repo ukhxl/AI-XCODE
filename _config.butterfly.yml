@@ -324,6 +324,9 @@ aside:
   card_announcement:
     enable: true
     content: AI-X无限,关注成长和拓展
+  aside-count:
+    enable: true
+
   card_recent_post:
     enable: true
     # If set 0 will show all

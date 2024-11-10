@@ -1,5 +1,5 @@
 top:
-  - class_name: card-widget aside aside-count
+  - class_name: aside aside-count
     name: 人生倒计时
     icon: fas fa-hourglass-half
     order: 5
