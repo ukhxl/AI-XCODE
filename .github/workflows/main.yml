@@ -25,7 +25,7 @@ jobs:
         uses: szenius/set-timezone@v1.0
         with:
           # 设置执行环境的时区为 Linux 上海时区
-          timezoneLinux: "Asia/Shanghai"
+          timezoneLinux: "UTC"
 
       - name: Echo current time
         run: timedatectl
@@ -37,11 +37,10 @@ jobs:
 
       - name: Generate pages
         run: |
-          export TZ='Asia/Shanghai'
+          export TZ='UTC'
           npm install -g hexo-cli hexo
           npm install
           npm install hexo-renderer-pug hexo-renderer-stylus --save
-          npm install hexo-butterfly-charts --save
           hexo clean && hexo g
       
       - name: Git config
