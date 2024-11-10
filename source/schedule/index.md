@@ -1,6 +1,7 @@
 ---
 title: 时间轴
 date: 2024-11-01 19:04:39
+type: timeline
 ---
 # AI-X 站点 重要时间节点
 
