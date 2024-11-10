@@ -860,10 +860,10 @@ hr_icon:
   icon:
   icon_top:
 
-# Typewriter Effect
+# Typewriter Effect,感觉有振动效果，已关闭
 # https://github.com/disjukr/activate-power-mode
 activate_power_mode:
-  enable: true
+  enable: false
   colorful: true
   shake: true
   mobile: false
@@ -986,7 +986,7 @@ chartjs:
 
 #see https://www.npmjs.com/package/hexo-butterfly-charts
 charts:
-  enable: true        # 启用插件
+  enable: false        # 启用插件
   lang: zh            # 设置语言，可以是 'zh' 或 'en'
   theme: light        # 图表主题，支持 'light' 和 'dark'
   postsChart:
