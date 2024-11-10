@@ -145,7 +145,7 @@ symbols_count_time:
 githubcalendar:
   enable: true
   priority: 12
-  enable_page: /archives
+  enable_page: /
   user: qxdn
   layout:
     type: id
