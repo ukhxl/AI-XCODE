@@ -14,3 +14,9 @@ cover: /img/ssl-certificate.png
 # Exchange邮件服务器证书
 
 # 思科ESA邮件网关证书
+
+  注意事项：
+  
+  - 需要PKCS#12的证书格式，证书的扩展名可以是.pfx
+  - 导入证书验证时需要证书链
+  - 证书命令：openssl pkcs12 -export -out your_output_cert.pfx -inkey your_private_key.key -in your_public_key.cer **-certfile** Certificate-chain.cer
