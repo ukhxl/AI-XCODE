@@ -9,7 +9,7 @@ categories:
  - SSL证书
 swiper_index: 10
 top_img: /img/background.jpg
-cover: /img/aixlog.png
+cover: /img/ssl-certificate.png
 ---
 # Exchange邮件服务器证书
 
