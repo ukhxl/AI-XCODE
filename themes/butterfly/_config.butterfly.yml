@@ -271,7 +271,7 @@ aside:
   # Show the button to hide the aside in bottom right button
   button: true
   mobile: true
-  # Position: left / right
+  # Position: left / right 内外部一直才可以
   position: left
   display:
     archive: true

@@ -9,7 +9,8 @@ categories:
  - 网络安全
  - VPN
 swiper_index: 11
-cover: 
+top_img: /img/background.jpg
+cover: /img/VPNtypes.JPG
 ---
 # IPSec VPN配置流程
 ![华为路由器IPSecVPN配置](华为路由器IPSecVPN配置/IPSEC%20VPN配置流程.png)
