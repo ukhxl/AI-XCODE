@@ -30,9 +30,6 @@
     "hexo-abbrlink": "^2.2.1",
     "hexo-generator-search": "^2.4.3",
     "hexo-generator-searchdb": "^1.4.1",
-    "hexo-butterfly-charts": "^1.1.6",
-    "cheerio": "^1.0.0",
-    "moment": "^2.30.1",
     "hexo-butterfly-swiper": "^1.0.12"
   }
 }
