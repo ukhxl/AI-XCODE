@@ -1,0 +1,6 @@
+top:
+  - class_name: aside aside-count
+    name: 人生倒计时
+    icon: fas fa-hourglass-half
+    order: 5
+    html: <div id="life-progress" ></div> <script src="https://cdn-js.moeworld.top/gh/qxdn/life-progress@latest/autoload.min.js"></script>
