@@ -8,7 +8,7 @@ description: " "
 categories:
  - 网络安全
  - XCA证书工具
-swiper_index: 12
+swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-xca.jpg
 ---
@@ -18,5 +18,5 @@ cover: /img/cover-xca.jpg
 # 证书链的示意
 ![证书签名链](XCA密钥及证书管理工具/certchain.png)
 
-![证书内容链](XCA密钥及证书管理工具/certchain-content.png.png)
+![证书内容链](XCA密钥及证书管理工具/certchain-content.png)
 
