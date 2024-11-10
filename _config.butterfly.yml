@@ -155,8 +155,8 @@ post_meta:
     tags: false
     label: true
   post:
-    # Choose: left / center
-    position: left
+    # Choose: left / center,文章标题是居左还是居中，当前选择居中
+    position: center
     # Choose: created / updated / both
     date_type: both
     # Choose: date / relative
@@ -201,7 +201,7 @@ subtitle:
     - 这不是纠结的问题，人终归要好好去生活
     - 要么在成长中积累，要么在积累中成长
 
-# Article layout on the homepage
+# Article layout on the homepage 因为cover的设置，所以选择了cover居左的方式
 # 1: Cover on the left, info on the right
 # 2: Cover on the right, info on the left
 # 3: Cover and info alternate between left and right
@@ -209,7 +209,7 @@ subtitle:
 # 5: Info displayed on the cover
 # 6: Masonry layout - Cover on top, info on the bottom
 # 7: Masonry layout - Info displayed on the cover
-index_layout: 3
+index_layout: 1
 
 # Display the article introduction on homepage
 # 1: description
