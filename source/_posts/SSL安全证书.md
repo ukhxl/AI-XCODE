@@ -10,7 +10,7 @@ categories:
 swiper_index: 10
 top_img: /img/background.jpg
 cover: 
-minicover: /img/aixlog.png
+mini_cover: /img/aixlog.png
 ---
 # Exchange邮件服务器证书
 
