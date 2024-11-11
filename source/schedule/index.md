@@ -10,15 +10,26 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  11-11 -->
-更新了Github 日历及人生倒计时功能
+abbrlink的生成与日期格式有关联--小知识
+<!-- endtimeline -->
+
+
+
+
+<!-- timeline  11-11 -->
+abbrlink的生成与日期格式有关联--小知识
+<!-- endtimeline -->
+
+
+<!-- timeline  11-11 -->
+git reset --hard 
+git push -f
 
 <!-- endtimeline -->
--->
+
 <!-- timeline  11-11 -->
 更新了Github 日历及人生倒计时功能
-
 <!-- endtimeline -->
-
 
 <!-- timeline  11-10 -->
 关注网络安全，关注内存安全
