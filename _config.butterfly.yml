@@ -1093,9 +1093,9 @@ css_prefix: true
 inject:
   head:
      - <link rel="stylesheet" href="/css/customall.css">
+     - <script src="https://jsd.onmicrosoft.cn/gh/qxchuckle/Post-Summary-AI@6.0/chuckle-post-ai.min.js"></script>
   bottom:
-    # - <script src="xxxx"></script>
-
+     - <script src="/scripts/ai-summary.js" data-pjax defer />
 # hexo-butterfly-swiper
 # see https://akilar.top/posts/8e1264d1/
 swiper:
