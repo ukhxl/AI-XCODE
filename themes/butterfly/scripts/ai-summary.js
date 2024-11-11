@@ -13,5 +13,5 @@ new ChucklePostAI({
     name: "AI摘要", // AI名称 
     introduce:
     "我是文章辅助AI: 点击下方的按钮，让我生成本文简介、推荐相关文章等。", // 自我介绍
-    }
+    },
 })
