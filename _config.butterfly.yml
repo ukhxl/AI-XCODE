@@ -1093,9 +1093,10 @@ css_prefix: true
 inject:
   head:
      - <link rel="stylesheet" href="/css/customall.css">
-     - <script src="https://jsd.onmicrosoft.cn/gh/qxchuckle/Post-Summary-AI@6.0/chuckle-post-ai.min.js"></script>
-  bottom:
-     - <script src="/scripts/ai-summary.js" data-pjax defer />
+     - <link rel="stylesheet" href="https://cdn1.tianli0.top/gh/zhheo/Post-Abstract-AI@0.15.2/tianli_gpt.css">  
+  bottom:  
+     - <script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script> 
+     - <script src="https://cdn1.tianli0.top/gh/zhheo/Post-Abstract-AI@0.15.2/tianli_gpt.js"></script>
 # hexo-butterfly-swiper
 # see https://akilar.top/posts/8e1264d1/
 swiper:
