@@ -10,7 +10,7 @@ categories:
  - 邮件网关
 swiper_index: 10
 top_img: /img/background.jpg
-cover: /img/cover-esa.png
+cover: /img/cover-ciscoesa.png
 ---
 # 思科邮件网关收发邮件安全策略
 ![alt text](思科邮件网关ESA策略配置/cisco-esa-inbound-outbound.png)
