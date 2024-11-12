@@ -8,6 +8,7 @@ tags:
  - Hexo
  - Blog
  - 博客
+cover: /img/cover-HEXON-LOGO.png
 ---
 ## Hexo-asset-image是用来显示图片的插件
 
