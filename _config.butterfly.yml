@@ -72,6 +72,7 @@ code_blocks:
 #   icon: link || the description || color
 social:
    fab fa-github: https://github.com/ukhxl || Github || '#24292e'
+   fab fa-qq:  tencent://AddContact/?fromId=45&fromSubId=1&subcmd=all&uin=34485891&website=www.oicqzone.com || QQ
    fas fa-envelope: mailto:lihengxu.uk@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
