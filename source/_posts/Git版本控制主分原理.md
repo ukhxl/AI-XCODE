@@ -26,10 +26,10 @@ cover: /img/cover-gitversion.png
 在 Git 中提交时，会保存一个**提交（commit）对象**，该对象包含一个指向暂存内容快照的指针，包含本次提交的作者等相关附属信息，包含零个或多个指向该提交对象的父对象指针：首次提交是没有直接祖先的，普通提交有一个祖先，由两个或多个分支合并产生的提交则有多个祖先。
 
 为直观起见，我们假设在工作目录中有三个文件，准备将它们暂存后提交。暂存操作会对每一个**文件计算校验和**（即第一章中提到的 SHA-1 哈希字串），然后把当前版本的文件快照保存到 Git 仓库中（Git 使用 blob 类型的对象存储这些快照），并将校验和加入暂存区域：
-'''
+```
 $ git add README test.rb LICENSE
 $ git commit -m 'initial commit of my project'
-'''
+```
 当使用 git commit新建一个提交对象前，Git 会先计算每一个子目录（本例中就是项目根目录）的校验和，然后在 Git 仓库中将这些目录保存为树（tree）对象。之后 Git 创建的提交对象，除了包含相关提交信息以外，还包含着指向这个树对象（项目根目录）的指针，如此它就可以在将来需要的时候，重现此次快照的内容了。
 
 现在，Git 仓库中有五个对象：三个表示文件快照内容的 blob 对象；一个记录着目录树内容及其中各个文件对应 blob 对象索引的 tree 对象；以及一个包含指向 tree 对象（根目录）的索引和其他提交信息元数据的 commit 对象。概念上来说，仓库中的各个对象保存的数据和相互关系看起来如图所示：
@@ -48,9 +48,9 @@ $ git commit -m 'initial commit of my project'
 ![alt text](Git版本控制主分原理/master-branch.png)
 
 那么，Git 又是如何创建一个新的分支的呢？答案很简单，创建一个新的分支指针。比如新建一个 testing 分支，可以使用git branch命令：
-'''
+```
 $ git branch testing
-'''
+```
 这会在当前 commit 对象上新建一个分支指针
 
 **图:多个分支指向提交数据的历史**
@@ -62,34 +62,34 @@ $ git branch testing
 ![alt text](Git版本控制主分原理/checkout-master.png)
 
 要切换到其他分支，可以执行git checkout 命令。我们现在转换到新建的 testing 分支：
-'''
+```
 $ git checkout testing  
-'''
+```
 **图: HEAD 在你转换分支时指向新的分支**
 ![alt text](Git版本控制主分原理/checkout-testing.png)
 
 这样的实现方式会给我们带来什么好处呢？好吧，现在不妨再提交一次：
-'''
+```
 $ vim test.rb
 $ git commit -a -m 'made a change'
-'''
+```
 **图: 每次提交后 HEAD 随着分支一起向前移动**
 ![alt text](Git版本控制主分原理/testing-commit.png)
 
 非常有趣，现在 testing 分支向前移动了一格，而 master 分支仍然指向原先git checkout时所在的 commit 对象。现在我们回到 master 分支看看：
-'''
+```
 $ git checkout master
-'''
+```
 **图: HEAD 在一次 checkout 之后移动到了另一个分支**
 ![alt text](Git版本控制主分原理/mster-oldbranch.png)
 
 这条命令做了两件事。它把 HEAD 指针移回到 master 分支，并把工作目录中的文件换成了 master 分支所指向的快照内容。也就是说，现在开始所做的改动，将始于本项目中一个较老的版本。它的主要作用是将 testing 分支里作出的修改暂时取消，这样你就可以向另一个方向进行开发。
 
 我们作些修改后再次提交:
-'''
+```
 $ vim test.rb
 $ git commit -a -m 'made other changes'
-'''
+```
 现在我们的项目提交历史产生了分叉（如图 3-9 所示），因为刚才我们创建了一个分支，转换到其中进行了一些工作，然后又回到原来的主分支进行了另外一些工作。这些改变分别孤立在不同的分支里：我们可以在不同分支里反复切换，并在时机成熟时把它们合并到一起。而所有这些工作，仅仅需要 branch 和 checkout 这两条命令就可以完成。
 
 **图: 不同流向的分支历史**
