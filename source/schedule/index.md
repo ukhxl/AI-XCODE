@@ -10,14 +10,20 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  11-11 -->
-abbrlink的生成与日期格式有关联--小知识
+查看windows共享文件夹的权限：
+ - Get-ChildItem X:\ShareFolders\ | Get-Acl |fl > x:\output.txt
+ 
 <!-- endtimeline -->
 
 
-
+<!-- timeline  11-11 -->
+查看windows共享文件夹的权限：
+ - Get-ChildItem X:\ShareFolders\ | Get-Acl |fl > x:\output.txt
+ 
+<!-- endtimeline -->
 
 <!-- timeline  11-11 -->
-abbrlink的生成与日期格式有关联--小知识
+abbrlink的生成与日期格式有关联，所以日期格式不能出错--小知识
 <!-- endtimeline -->
 
 
