@@ -10,7 +10,7 @@ categories:
  - 版本控制
 swiper_index: 10
 top_img: /img/background.jpg
-cover: /img/cover-gitversion.webp
+cover: /img/cover-gitversion.png
 ---
 文章内容转载于git-scm. 
 
