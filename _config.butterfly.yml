@@ -72,7 +72,7 @@ code_blocks:
 #   icon: link || the description || color
 social:
    fab fa-github: https://github.com/ukhxl || Github || '#24292e'
-   fab fa-qq:  tencent://AddContact/?fromId=45&fromSubId=1&subcmd=all&uin=34485891&website=www.oicqzone.com || QQ
+   fab fa-wechat:  tencent://AddContact/?fromId=45&fromSubId=1&subcmd=all&uin=34485891&website=www.oicqzone.com || QQ
    fas fa-envelope: mailto:lihengxu.uk@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
@@ -237,7 +237,7 @@ toc:
 post_copyright:
   enable: true
   decode: false
-  author_href: AI-X
+  author_href: /about/
   license: CC BY-NC-SA 4.0
   license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
