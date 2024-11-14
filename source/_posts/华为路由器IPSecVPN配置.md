@@ -14,8 +14,10 @@ top_img: /img/background.jpg
 cover: /img/VPNtypes.JPG
 ---
 # IPSec VPN配置流程
+
 ![华为路由器IPSecVPN配置](华为路由器IPSecVPN配置/IPSEC%20VPN配置流程.png)
 <center>图：IPSec VPN配置流程图</center>
+
 ![alt text](华为路由器IPSecVPN配置/IKESA-EXCHANGE-DHKEY.png)
 <p align=center>图: IKE SA 交换DH KEY</p>
 
