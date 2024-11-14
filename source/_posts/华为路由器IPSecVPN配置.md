@@ -26,6 +26,9 @@ cover: /img/VPNtypes.JPG
 ### 配置需要保护的感兴趣流
 ### 配置IPSec 的安全提议
 ### 配置IPSec策略
-### 在接口调用IPSec策略
+### 在接口调用IPSec策略及配置
+   - NAT出策略
+   - 接口入策略
+   - IPSEC策略
 
 # IPSEC VPN各场景配置示例(后续)
