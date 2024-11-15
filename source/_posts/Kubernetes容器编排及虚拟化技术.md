@@ -1,0 +1,56 @@
+---
+title: Kubernetes容器编排及虚拟化技术
+date: 2024-11-15T06:23:40+00:00
+tags:
+ - Kebernetes
+ - K8s
+ - 容器
+ - 编排
+ - 镜像
+ - 虚拟化
+ - container
+ - vSphere
+ - vCenter
+ - ESXi
+ - NSX
+description: " "
+categories:
+ - 运维日志
+ - 容器技术
+swiper_index: 10
+top_img: /img/background.jpg
+cover: /img/cover-virtual-history.png
+---
+
+# 容器及虚拟化技术发展
+  
+  - 物理机：硬件环境，物理资源
+  - 虚拟机：硬件环境，物理资源，虚拟资源，虚拟机（共享物理资源）
+  - 集装箱：硬件环境，物理资源，虚拟资源，虚拟机，虚拟环境（共享宿主机内核）
+
+![alt text](Kubernetes容器编排及虚拟化技术/virtual-history.png)
+  
+  **注：集装箱即容器**
+
+# 容器及虚拟化技术术语
+
+  - 编排：通过编排，⽤户可以构建多个容器的应⽤服务，跨集群调度、扩展这些容器，并长期持续管理这些容器和检测健康状况 。
+  - 宿主机：
+    - 虚拟化的宿主机则是指所在的物理机
+    - 
+    - 容器的宿主机则是指所在的操作系统
+      - Linux操作系统可运行Linux容器
+      - Windows操作系统则即可运行Windows容器，也可运行Linux容器
+  - 容器镜像：一组打包的容器文件
+
+# K8S部署架构，系统架构，业务架构
+![alt text](Kubernetes容器编排及虚拟化技术/k8s-deployment-environment-comparison.png)
+![alt text](Kubernetes容器编排及虚拟化技术/kubernetes-architecture.png)
+
+
+
+
+
+
+<持续完善中>
+
