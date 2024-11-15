@@ -37,7 +37,6 @@ cover: /img/cover-virtual-history.png
   - 编排：通过编排，⽤户可以构建多个容器的应⽤服务，跨集群调度、扩展这些容器，并长期持续管理这些容器和检测健康状况 。
   - 宿主机：
     - 虚拟化的宿主机则是指所在的物理机
-    - 
     - 容器的宿主机则是指所在的操作系统
       - Linux操作系统可运行Linux容器
       - Windows操作系统则即可运行Windows容器，也可运行Linux容器
@@ -52,5 +51,5 @@ cover: /img/cover-virtual-history.png
 
 
 
-<持续完善中>
+<p align=center><持续完善中></p>
 
