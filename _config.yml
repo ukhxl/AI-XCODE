@@ -146,7 +146,7 @@ githubcalendar:
   enable: true
   priority: 12
   enable_page: /
-  user: qxdn
+  user: ukhxl
   layout:
     type: id
     name: recent-posts
