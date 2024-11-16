@@ -49,8 +49,57 @@ cover: /img/cover-virtual-history.png
 ![alt text](Kubernetes容器编排及虚拟化技术/Ingress_Nodeport_LoadBalancer_top.png)
 ![alt text](Kubernetes容器编排及虚拟化技术/Ingress_NodePort_LoadBalancer_traffic.png)
 
-
-
+# K8S服务控制器-service
+## K8S服务控制器type:ClusterIP
+![alt text](Kubernetes容器编排及虚拟化技术/kind-serivce-ClusterIP-type.jpg)
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: employee-producer-service
+spec:
+  selector:
+    app: boot-jar
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+  type: ClusterIP
+```
+## K8S服务控制器type:NodePort
+![alt text](Kubernetes容器编排及虚拟化技术/kind-serivce-NodePort-type.jpg)
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: employee-producer-service
+spec:
+  selector:
+    app: boot-jar
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+      nodePort: 30080
+  type: NodePort
+```
+## K8S服务控制器type:LoadBalancer
+![alt text](Kubernetes容器编排及虚拟化技术/kind-serivce-loadbalancer-type.jpg)
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: employee-producer-service
+spec:
+  selector:
+    app: boot-jar
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+  type: LoadBalancer
+```
+# K8S Ingress控制器
 
 
 <p align=center><持续完善中></p>
