@@ -42,12 +42,16 @@ cover: /img/cover-virtual-history.png
       - Windows操作系统则即可运行Windows容器，也可运行Linux容器
   - 容器镜像：一组打包的容器文件
 
-# K8S部署架构，系统架构，业务架构
+# K8S部署架构，系统架构
 ![alt text](Kubernetes容器编排及虚拟化技术/k8s-deployment-environment-comparison.png)
 ![alt text](Kubernetes容器编排及虚拟化技术/kubernetes-architecture.png)
+# K8S服务架构，业务架构
 ![alt text](Kubernetes容器编排及虚拟化技术/k8s-service-expose.jpg)
 ![alt text](Kubernetes容器编排及虚拟化技术/Ingress_Nodeport_LoadBalancer_top.png)
 ![alt text](Kubernetes容器编排及虚拟化技术/Ingress_NodePort_LoadBalancer_traffic.png)
+```
+此云提供商控制器监视 Kubernetes 主服务器以添加和删除服务资源，并在云提供商网络中配置第 4 层负载均衡器以代理多个 Kubernetes 节点上的 NodePort。上图业务架构中显示外部流量如何借助负载均衡器进入 Kubernetes 集群。
+```
 
 # K8S服务控制器-service
 ## K8S服务控制器type:ClusterIP
