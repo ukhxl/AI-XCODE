@@ -45,7 +45,9 @@ cover: /img/cover-virtual-history.png
 # K8S部署架构，系统架构，业务架构
 ![alt text](Kubernetes容器编排及虚拟化技术/k8s-deployment-environment-comparison.png)
 ![alt text](Kubernetes容器编排及虚拟化技术/kubernetes-architecture.png)
-
+![alt text](Kubernetes容器编排及虚拟化技术/k8s-service-expose.jpg)
+![alt text](Kubernetes容器编排及虚拟化技术/Ingress_Nodeport_LoadBalancer_top.png)
+![alt text](Kubernetes容器编排及虚拟化技术/Ingress_NodePort_LoadBalancer_traffic.png)
 
 
 
