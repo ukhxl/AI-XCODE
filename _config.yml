@@ -160,6 +160,6 @@ githubcalendar:
   #  color: "['#ebedf0', '#f1f8ff', '#dbedff', '#c8e1ff', '#79b8ff', '#2188ff', '#0366d6', '#005cc5', '#044289', '#032f62', '#05264c']" #天青色调
   api: https://calendar.qianxu.run/api
   # api: https://python-gitee-calendar-api.vercel.app/api
-  calendar_js: https://cdn-js.moeworld.top/gh/Zfour/hexo-github-calendar@1.21/hexo_githubcalendar.js
+  calendar_js: https://cdn-js.moeworld.top/gh/Zfour/hexo-github-calendar@1.16/hexo_githubcalendar.js
   #calendar_js: https://cdn-js.moeworld.top/gh/Barry-Flynn/hexo-github-calendar@1.0.1/hexo_githubcalendar.js
   plus_style: ""
