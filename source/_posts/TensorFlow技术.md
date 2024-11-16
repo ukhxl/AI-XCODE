@@ -61,7 +61,7 @@ TensorFlow 在 Python 中的使用非常广泛，因为 Python 是机器学习�
  - 控制流操作：如条件判断（tf.cond()）、循环（tf.while_loop()）等。
 操作是图计算的基本单元，TensorFlow 提供了丰富的操作库来满足各种计算需求。
 
-# 二. TensorFlow 架图构
+# 二. TensorFlow 2.0架图构
 ![alt text](TensorFlow技术/TensorFlow-2.0-Architecture.png)
 上图工作流程示例：
  - **使用tf.data加载数据。** 使用创建的输入管道读取训练数据tf.data。使用描述特征特性，例如 bucketing 和 feature crosses tf.feature_column。还支持从内存数据（例如 NumPy）方便地输入。
@@ -89,7 +89,20 @@ Keras 是 TensorFlow 中的高级 API，简化了深度学习模型的构建、�
  - 训练和评估: Keras 提供了 model.compile()、model.fit() 和 model.evaluate() 等方法，简化了模型的训练、验证和评估过程。
  - 预训练模型: 通过 tf.keras.applications，用户可以直接使用许多流行的预训练模型（如 ResNet、Inception、MobileNet 等）进行迁移学习。
 Keras 是初学者和想要快速开发深度学习模型的用户的理想选择。
-
+### keras构建示例：
+    1.建立Sequential模型
+```
+from keras.models import Sequential 
+model = Sequential()
+```
+    2.建立输入层、隐藏层
+```
+model.add(Dense(units=256,input_dim=800,kernel_initializer='normal',activation='relu'))
+```
+    3.建立输出层
+```
+model.add(Dense(units=10,kernel_initializer='normal',activation='softmax'))
+```
 ## 3. tf.data
 tf.data 是 TensorFlow 提供的一个高效的数据管道 API，旨在帮助用户处理和加载大型数据集。它可以用于从多种数据源（如内存、文件、数据库等）中读取数据，并进行预处理。tf.data 的主要功能包括：
 
@@ -109,7 +122,7 @@ tf.keras 是 TensorFlow 集成的 Keras API，它不仅提供了 Keras 的简洁
 tf.keras 是 TensorFlow 环境中构建和训练深度学习模型的首选工具，适合大多数应用场景。
 
 ## 5. TensorFlow Lite
-TensorFlow Lite 是 TensorFlow 的轻量级版本，专门用于移动设备、物联网（IoT）设备和其他资源受限的嵌入式设备。它允许用户将 TensorFlow 模型转换为轻量级格式，并在低计算资源的设备上高效运行。TensorFlow Lite 的主要功能包括：
+TensorFlow Lite 是 TensorFlow 的轻量级版本，专门用于**移动设备、物联网（IoT）设备和其他资源受限的嵌入式设备**。它允许用户将 TensorFlow 模型转换为轻量级格式，并在低计算资源的设备上高效运行。TensorFlow Lite 的主要功能包括：
 
  - 模型转换: 通过 TensorFlow Lite Converter，可以将 TensorFlow 模型转换为 .tflite 格式，减小模型大小并优化性能。
  - 模型优化: 支持量化（Quantization）、剪枝（Pruning）和集成优化（Combined Optimization）等技术，进一步降低模型的计算需求和内存占用。
@@ -118,7 +131,7 @@ TensorFlow Lite 是 TensorFlow 的轻量级版本，专门用于移动设备、�
 TensorFlow Lite 是在移动设备或嵌入式设备上部署机器学习模型的理想选择。
 
 ## 6. TensorFlow Extended (TFX)
-TensorFlow Extended (TFX) 是一个用于构建、管理和部署端到端机器学习流水线的框架。它涵盖了从数据验证、特征工程、模型训练、评估到模型部署的整个过程。TFX 主要组件包括：
+TensorFlow Extended (TFX) 是一个用于构建、管理和部署端到端**机器学习流水线的框架**。它涵盖了从数据验证、特征工程、模型训练、评估到模型部署的整个过程。TFX 主要组件包括：
 
  - ExampleGen: 负责从外部数据源提取数据并将其格式化为 TFX 可用的标准数据格式。
  - StatisticsGen: 对输入数据生成统计信息，帮助了解数据分布、检测异常值等。
@@ -130,7 +143,7 @@ TensorFlow Extended (TFX) 是一个用于构建、管理和部署端到端机器
 TFX 是构建和管理大规模机器学习流水线的企业级解决方案，适合需要完整机器学习生命周期管理的场景。
 
 ## 7. TensorFlow Serving
-TensorFlow Serving 是一个高性能的开源库，用于在生产环境中部署和服务机器学习模型。它特别优化了 TensorFlow 模型的部署和管理，主要功能包括：
+TensorFlow Serving 是一个高性能的开源库，用于在生产环境中部署和服务机器学习模型。**允许通过 HTTP/REST 或 gRPC/Protocol Buffers 提供模型。**它特别优化了 TensorFlow 模型的部署和管理，主要功能包括：
 
  - 模型版本管理: TensorFlow Serving 支持模型的版本管理和动态加载，使得模型更新和回滚更加方便。
  - 高性能推理: 提供了低延迟、高吞吐量的推理服务，适合需要实时响应的应用场景。
