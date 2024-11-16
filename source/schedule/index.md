@@ -1,5 +1,5 @@
 ---
-title: 时间轴
+title: 留痕
 date: 2024-11-01 19:04:39
 type: timeline
 ---
@@ -9,13 +9,15 @@ type: timeline
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
 
-<!-- timeline  11-11 -->
-查看windows共享文件夹的权限：
- - Get-ChildItem X:\ShareFolders\ | Get-Acl |fl > x:\output.txt
+<!-- timeline  11-16 -->
+看到了1*1的卷积核妙用
  
 <!-- endtimeline -->
 
-
+<!-- timeline  11-16 -->
+看到了1*1的卷积核妙用
+ 
+<!-- endtimeline -->
 <!-- timeline  11-11 -->
 查看windows共享文件夹的权限：
  - Get-ChildItem X:\ShareFolders\ | Get-Acl |fl > x:\output.txt
