@@ -61,7 +61,15 @@ TensorFlow 在 Python 中的使用非常广泛，因为 Python 是机器学习�
  - 控制流操作：如条件判断（tf.cond()）、循环（tf.while_loop()）等。
 操作是图计算的基本单元，TensorFlow 提供了丰富的操作库来满足各种计算需求。
 
-# 二. TensorFlow 的主要组件
+# 二. TensorFlow 架图构
+![alt text](TensorFlow技术/TensorFlow-2.0-Architecture.png)
+上图工作流程示例：
+ - **使用tf.data加载数据。** 使用创建的输入管道读取训练数据tf.data。使用描述特征特性，例如 bucketing 和 feature crosses tf.feature_column。还支持从内存数据（例如 NumPy）方便地输入。
+ - **使用tf.keras构建、训练和验证您的模型，或使用预制估算器。** Keras 与 TensorFlow 的其余部分紧密集成，因此您可以随时访问 TensorFlow 的功能。一组标准封装模型（例如，线性或逻辑回归、梯度提升树、随机森林）也可直接使用（使用tf.estimatorAPI 实现）。如果您不想从头开始训练模型，您很快就能使用迁移学习，使用TensorFlow Hub中的模块来训练 Keras 或估算器模型。
+ - **使用Eager Execution运行和调试，然后使用tf.function来获得图形的优势。** TensorFlow 2.0 默认使用 Eager Execution 运行，以便于使用和顺利调试。此外，tf.function 注释会将您的 Python 程序透明地转换为 TensorFlow 图形。此过程保留了 1.x TensorFlow 基于图形的执行的所有优势：性能优化、远程执行以及轻松序列化、导出和部署的能力，同时增加了用简单的 Python 表达程序的灵活性和易用性。
+ - **使用分布策略进行分布式训练。对于大型 ML 训练任务，分布策略 API可以轻松地在不同的硬件配置上分布和训练模型，而无需更改模型定义。** 由于 TensorFlow 支持一系列硬件加速器，如 CPU、GPU 和 TPU，因此您可以将训练工作负载分布到单节点/多加速器以及多节点/多加速器配置，包括TPU Pod。虽然此 API 支持各种集群配置，但提供了在本地或云环境中的Kubernetes 集群上部署训练的模板。
+ - **导出到 SavedModel。** TensorFlow将把 SavedModel 标准化为 TensorFlow Serving、TensorFlow Lite、TensorFlow.js、TensorFlow Hub 等的交换格式。
+# 三. TensorFlow 的主要组件
 ## 1. TensorFlow Core API
 TensorFlow Core API 是 TensorFlow 框架的基础层，提供了对计算图、张量、变量和操作的细粒度控制。它适合那些需要自定义模型结构、优化算法或希望深入了解底层实现的用户。该 API 主要包括以下内容：
 
@@ -130,7 +138,7 @@ TensorFlow Serving 是一个高性能的开源库，用于在生产环境中部�
  - 扩展性: 可以通过自定义插件扩展 TensorFlow Serving 的功能，满足特定业务需求。
 TensorFlow Serving 是部署 TensorFlow 模型到生产环境的标准工具，广泛应用于实际生产场景中。
 
-# 三. TensorFlow 的核心功能
+# 四. TensorFlow 的核心功能
 ## 1. 自动微分（Automatic Differentiation）
 自动微分是 TensorFlow 的一项关键功能，用于计算函数的梯度，这在深度学习的训练过程中至关重要，尤其是在反向传播算法中。
 
@@ -207,15 +215,15 @@ TensorFlow 通过支持多种平台和设备，提供了极大的灵活性。
  - 多平台支持: TensorFlow 可以在多种操作系统（如 Linux、Windows、macOS）上运行，并支持通过 Docker 容器部署。
  - 硬件加速: TensorFlow 支持利用 GPU、TPU 等硬件加速器进行高效的计算。
  - 跨语言支持: 除了 Python，TensorFlow 还支持 JavaScript、Java、C++、Go 等多种编程语言，适合不同开发场景。
-# 四. TensorFlow 的应用
+# 五. TensorFlow 的应用
  - 图像处理: TensorFlow 在图像分类、对象检测、图像生成等领域有广泛应用。通过 tf.keras.applications，可以直接使用预训练的模型进行迁移学习。
  - 自然语言处理（NLP）: TensorFlow 在 NLP 领域中应用广泛，支持从文本预处理、词嵌入到序列模型的构建。常见的应用包括文本分类、机器翻译、问答系统等。
  - 强化学习: TensorFlow 也用于强化学习的研究和应用，如深度 Q 网络（DQN）和策略梯度方法。
  - 生成对抗网络（GANs）: GANs 是一种用于生成新数据的模型，TensorFlow 提供了多种工具来构建和训练 GANs。
-# 五. TensorFlow 生态系统
+# 六. TensorFlow 生态系统
  - TensorFlow Extended (TFX): 一个用于端到端机器学习流水线的框架，涵盖了从数据验证、模型训练、模型评估到模型部署的全过程。
  - TensorFlow Lite: 一个轻量级的库，专为移动设备和嵌入式设备设计，支持在资源受限的环境中运行 TensorFlow 模型。
  - TensorFlow.js: 一个 JavaScript 库，用于在浏览器中或 Node.js 环境下训练和部署 TensorFlow 模型。
  - TensorFlow Hub: 一个模型库，提供了大量预训练的模型，用户可以直接下载并在自己的任务中使用。
-# 总结
+# TensorFlow总结
 TensorFlow 是一个功能强大且灵活的深度学习框架，适用于从研究到生产环境的各种任务。TensorFlow 提供了多种工具和 API，满足不同的需求。
