@@ -27,15 +27,15 @@ menu:
     分类: /categories/ || fas fa-archive
     标签: /tags/ || fas fa-tags
     归档: /archives/ || fas fa-folder-open
-  生活 || fas fa-list:
-    展示: /others/ || fas fa-camera-retro
+  #  生活 || fas fa-list:
+  展示: /others/ || fas fa-camera-retro
   #  音乐: /music/ || fas fa-music
   #  影视: /movies/ || fas fa-video
   #  分享: /shuoshuo/ || fas fa-comments
-    友链: /links/ || fas fa-link
-  留言板: /messageboard/ || fas fa-paper-plane
-  时间线: /schedule/ || fa fa-paper-plane
-  关于笔者: /about/ || fas fa-heart
+  友链: /links/ || fas fa-link
+  交流: /messageboard/ || fas fa-paper-plane
+  留痕: /schedule/ || fa fa-paper-plane
+  关于: /about/ || fas fa-heart
 # --------------------------------------
 # Code Blocks Settings
 # --------------------------------------
@@ -324,7 +324,7 @@ aside:
       link: https://github.com/ukhxl
   card_announcement:
     enable: true
-    content: AI-X无限,关注成长和拓展
+    content: AI-X,AI创造价值,关注成长和拓展
   
 
   card_recent_post:
