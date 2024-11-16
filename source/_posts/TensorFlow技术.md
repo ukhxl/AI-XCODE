@@ -86,6 +86,7 @@ Keras 是 TensorFlow 中的高级 API，简化了深度学习模型的构建、�
  - 模型构建方式:
    - Sequential API: 这是 Keras 提供的最简单的模型构建方式，适合线性堆叠的模型结构。用户可以通过 Sequential 类按顺序添加模型层。
    - Functional API: 适合构建复杂的非线性拓扑模型，如多输入多输出模型、残差网络（ResNet）等。它提供了更大的灵活性，可以定义任意结构的计算图。
+   - Model Subclassing: 模型子类化专为经验丰富的开发人员而设计，他们寻求完全控制和定制其模型、层和训练过程的功能和行为。TensorFlow 模型子类化是一种在流行的深度学习框架 TensorFlow 中创建自定义神经网络架构的高级技术。借助模型子类化，您可以通过子类化 TensorFlow 的 tf.keras.Model 类来定义自己的自定义层和模型，而不是使用 TensorFlow 高级 API（如 Keras）提供的预定义层和模型。
  - 训练和评估: Keras 提供了 model.compile()、model.fit() 和 model.evaluate() 等方法，简化了模型的训练、验证和评估过程。
  - 预训练模型: 通过 tf.keras.applications，用户可以直接使用许多流行的预训练模型（如 ResNet、Inception、MobileNet 等）进行迁移学习。
 Keras 是初学者和想要快速开发深度学习模型的用户的理想选择。
