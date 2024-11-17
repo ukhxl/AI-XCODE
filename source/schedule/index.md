@@ -10,10 +10,13 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  11-16 -->
-看到了1*1的卷积核妙用
+categories-chart 的 data-parent="true" 属性表示 有子分类 时以旭日图显示分类，其他 无子分类 或 设置为false 或 不设置该属性 或 设置为其他非true属性 情况都以饼状图显示分类。
  
 <!-- endtimeline -->
-
+<!-- timeline  11-16 -->
+categories-chart 的 data-parent="true" 属性表示 有子分类 时以旭日图显示分类，其他 无子分类 或 设置为false 或 不设置该属性 或 设置为其他非true属性 情况都以饼状图显示分类。当前设置为false
+ 
+<!-- endtimeline -->
 <!-- timeline  11-16 -->
 看到了1*1的卷积核妙用
  

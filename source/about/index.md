@@ -1,5 +1,5 @@
 ---
-title: 关于自己
+title: 关于
 date: 2024-11-01 19:04:07
 comments: false
 ---
