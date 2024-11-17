@@ -1100,7 +1100,7 @@ inject:
   bottom:  
      - <script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script> 
      - <script src="https://ai.tianli0.top/static/public/tianli_gpt.min.js"></script>
- 
+     - <script src="/js/customall.js"></script>
 
 	
 # hexo-butterfly-swiper
