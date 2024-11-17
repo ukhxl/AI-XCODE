@@ -331,8 +331,8 @@ aside:
     # If set 0 will show all original is 8
     limit: 0
     # Choose: none / true / false
-    expand: true
-    sort_order:
+    expand: false
+    sort_order: 3
 
   card_recent_post:
     enable: true
@@ -358,7 +358,7 @@ aside:
     orderby: random
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: 1
-    sort_order:
+    sort_order: 4
   card_archives:
     enable: true
     # Type: monthly / yearly
@@ -369,7 +369,7 @@ aside:
     order: -1
     # If set 0 will show all
     limit: 8
-    sort_order:
+    sort_order: 5
   card_post_series:
     enable: true
     # The title shows the series name
