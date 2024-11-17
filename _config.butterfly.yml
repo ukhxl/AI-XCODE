@@ -329,10 +329,10 @@ aside:
   card_categories:
     enable: true
     # If set 0 will show all original is 8
-    limit: 0
+    limit: 8
     # Choose: none / true / false
     expand: false
-    sort_order: 0
+    sort_order: 
 
   card_recent_post:
     enable: true
@@ -380,8 +380,9 @@ aside:
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: -1
     sort_order: 
+
   card_webinfo:
-    enable: true
+    enable: false
     post_count: true
     last_push_date: true
     sort_order: 
