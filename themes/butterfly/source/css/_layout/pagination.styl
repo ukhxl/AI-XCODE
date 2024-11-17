@@ -7,7 +7,9 @@
     justify-content: space-between
     list-style-type: none
     padding: 0
-
+    width: 100%   /* 确保容器宽度100% */
+    flex-wrap: nowrap   /* 禁止分页项换行，确保它们都在一行显示 */
+    //- 以上为增加的代码
   .page-number
     &.current
       background: $theme-paginator-color
