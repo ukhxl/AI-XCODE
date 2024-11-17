@@ -348,7 +348,7 @@ aside:
     # Unit: mins, save data to localStorage
     storage: 10
     avatar: true
-    sort_order: 
+
 
   card_tags:
     enable: true
@@ -382,7 +382,7 @@ aside:
     sort_order: 
 
   card_webinfo:
-    enable: false
+    enable: true
     post_count: true
     last_push_date: true
     sort_order: 
