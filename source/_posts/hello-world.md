@@ -2,6 +2,7 @@
 title: Hello World
 date: 2024-11-05 20:10:50
 cover: /img/cover-hello_world.png
+top_img: /img/background.jpg
 categories:
  - Hexo建站
 ---
