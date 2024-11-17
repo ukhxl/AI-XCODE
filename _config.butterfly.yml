@@ -325,7 +325,7 @@ aside:
       link: https://github.com/ukhxl
   card_announcement:
     enable: true
-    content: AI-X,AI创造价值,关注成长和拓展
+    content: AI-X，AI创造价值，关注成长和拓展。本站内若内容或图片失效，请留言反馈。 部分素材来自网络，甚至未注明出处，若不小心影响到您的利益，请联系我们删除。
  
   card_recent_post:
     enable: true
@@ -373,7 +373,7 @@ aside:
     # If set 0 will show all
     limit: 8
     sort_order: 
-    
+
   card_post_series:
     enable: true
     # The title shows the series name
