@@ -1,14 +1,13 @@
 extends includes/layout.pug
 
 block content
-  #tag
-    <div id="tags-chart" data-length="10" style="height: 300px; padding: 10px;"></div>
   if theme.tag_ui == 'index'
     include ./includes/mixins/indexPostUI.pug
     +indexPostUI
   else
     include ./includes/mixins/article-sort.pug
-
+    #tag
+      <div id="tags-chart" data-length="10" style="height: 300px; padding: 10px;"></div>
       .article-sort-title= _p('page.tag') + ' - ' + page.tag
       +articleSort(page.posts)
       include includes/pagination.pug
