@@ -11,6 +11,7 @@
       !=partial('includes/widget/card_announcement', {}, {cache: true})
       !=partial('includes/widget/card_top_self', {}, {cache: true})
       !=partial('includes/widget/card_categories', {}, {cache: true})
+      //- 此次增加了分类的内容，终于搞定
       .sticky_layout
         if showToc
           include ./card_post_toc.pug
