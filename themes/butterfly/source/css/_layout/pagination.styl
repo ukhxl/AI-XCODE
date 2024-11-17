@@ -1,15 +1,9 @@
+
 #pagination
   .pagination
     margin-top: 20px
     text-align: center
-    //- 下面的内容为新加测试
-    display: flex
-    justify-content: space-between
-    flex-wrap: nowrap
-    width: 100% /* 父容器宽度占满屏幕 */
-    max-width: 100% /* 防止超出可用宽度 */
-    overflow-x: auto /* 如果内容溢出，添加水平滚动条 */   
-    //- 以上为增加的代码
+
   .page-number
     &.current
       background: $theme-paginator-color
@@ -42,18 +36,12 @@
 .layout
   .pagination
     & > *
-    //-  display: flex
-    //-    margin: 0 6px
-    //-    width: w = 2.5em
-    //-    height: w
-    //-    line-height: w
-      display: flex
-      align-items: center
-      justify-content: center
-      padding: 0 10px /* 按钮内边距 */
-      margin: 0 5px /* 按钮间距 */
-      flex-shrink: 0 /* 防止按钮被压缩 */
-      width: auto /* 根据内容自动调整宽度 */
+      display: inline-block
+      margin: 0 6px
+      width: w = 2.5em
+      height: w
+      line-height: w
+
     & > *:not(.space)
       @extend .cardHover
 
@@ -70,7 +58,7 @@
 
 .pagination-related
   position: relative
-  display: flex
+  display: inline-block
   overflow: hidden
   background: $dark-black
   vertical-align: bottom
@@ -114,7 +102,3 @@
     .info-2
       opacity: 1
       transform: translate(0, -50%)
-@media (max-width: 768px)
-  .pagination
-    justify-content: center /* 居中对齐 */
-    overflow-x: auto /* 添加水平滚动条 */
