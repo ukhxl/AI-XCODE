@@ -10,8 +10,7 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  11-16 -->
-categories-chart 的 data-parent="true" 属性表示 有子分类 时以旭日图显示分类，其他 无子分类 或 设置为false 或 不设置该属性 或 设置为其他非true属性 情况都以饼状图显示分类。
- 
+计算机的处理过程与生活中的人类形为极其的相似，如卷积核的局部扫描和处理，卷积与相邻的时间或空间有连续性等，有助于于卷和积的理解
 <!-- endtimeline -->
 <!-- timeline  11-16 -->
 categories-chart 的 data-parent="true" 属性表示 有子分类 时以旭日图显示分类，其他 无子分类 或 设置为false 或 不设置该属性 或 设置为其他非true属性 情况都以饼状图显示分类。当前设置为false
