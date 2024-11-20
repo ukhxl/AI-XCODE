@@ -90,7 +90,7 @@ avatar:
 disable_top_img: 
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: 
+default_top_img: /img/background.jpg
 
 # The banner image of index page 首页的顶部图片
 # index_img: /img/background.jpg 此处原配置
