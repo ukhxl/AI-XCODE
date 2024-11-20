@@ -6,7 +6,13 @@ tags:
  - 攻防演练
  - DDoS
  - CC攻击
-description: " "
+description: "这篇文章介绍了 Kali Linux 的攻防技术，包括网络攻击手段和社会工程学攻击。网络攻击手段有 DDos 攻击、CC 攻击、ARP 欺骗等。社会工程学攻击工具集（setoolkit）包括钓鱼网站、二维码、钓鱼邮件、远程木马等。文章还提到了 DDoS 攻击，这是一种流量很大的攻击，可以伪造 IP 地址。而 CC 攻击则是一种流量不大，但真实的 IP 地址攻击，主要针对网页，消耗服务器的 CPU 资源。
+
+
+作者: AI-X
+链接: https://www.ai-x.co.uk/posts/828c82db.html
+来源: AI-X
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"
 categories:
  - 网络安全
  - 攻防演练
