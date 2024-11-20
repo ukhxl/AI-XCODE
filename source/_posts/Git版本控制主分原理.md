@@ -6,7 +6,7 @@ tags:
  - version control
 description: " "
 categories:
- - Hexo建站
+ - AI-X建站
  - 版本控制
 swiper_index: 10
 top_img: /img/background.jpg
