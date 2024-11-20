@@ -277,7 +277,7 @@ post_pagination: 2
 
 # Displays outdated notice for a post
 noticeOutdate:
-  enable: false
+  enable: true
   # Style: simple / flat
   style: flat
   # When will it be shown
@@ -347,7 +347,7 @@ aside:
     # If set 0 will show all original is 8
     limit: 0
     # Choose: none / true / false
-    expand: false
+    expand: true
     sort_order: 
 
   card_tags:
