@@ -3,7 +3,8 @@ title: Hexo图片插件与Hexo-abbrlink插件解决图片显示的问题
 abbrlink: 293412d2
 date: 2024-11-05 20:10:50
 categories:
- - Hexo建站
+ - AI-X建站
+ - Hexo技术
 tags:
  - Hexo
  - Blog
