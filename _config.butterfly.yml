@@ -92,9 +92,9 @@ disable_top_img:
 # If the banner of page not setting, it will show the default_top_img
 default_top_img: /img/background.jpg
 
-# The banner image of index page
-index_img: /img/background.jpg
-
+# The banner image of index page 首页的顶部图片
+# index_img: /img/background.jpg 此处原配置
+index_img: transparent
 # The banner image of archive page
 archive_img:
 
@@ -122,7 +122,8 @@ footer_img: /img/background.jpg
 background: /img/background.jpg
 
 # Footer Background
-# footer_bg: /img/background.jpg
+# footer_bg: /img/background.jpg 
+footer_bg: transparent
 
 
 cover:
@@ -1100,6 +1101,7 @@ css_prefix: true
 inject:
   head:
      - <link rel="stylesheet" href="/css/customall.css">
+     - <link rel="stylesheet" href="/css/modify.css">
      - <link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css"> 
      - <script src="https://npm.elemecdn.com/echarts@4.9.0/dist/echarts.min.js"></script>
   bottom:  
