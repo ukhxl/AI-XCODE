@@ -7,7 +7,7 @@ tags:
 description: " "
 categories:
  - 网络安全
- - XCA证书工具
+ - SSL证书安全
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-xca.jpg
