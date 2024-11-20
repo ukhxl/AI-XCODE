@@ -10,7 +10,7 @@ categories:
  - AI大模型
 swiper_index: 
 top_img: /img/background.jpg
-cover: 
+cover: /img/cover-aimodels.jpg
 ---
 
 
