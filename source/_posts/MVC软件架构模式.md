@@ -10,7 +10,7 @@ categories:
  - 编程开发
 swiper_index: 
 top_img: /img/background.jpg
-cover: 
+cover: /img/cover-mvcarch.png
 ---
 
 # MVC控制器
