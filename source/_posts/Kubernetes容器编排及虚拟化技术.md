@@ -15,7 +15,7 @@ tags:
  - NSX
 description: " "
 categories:
- - 运维日志
+ - AI-X运维
  - 容器技术
 swiper_index: 10
 top_img: /img/background.jpg

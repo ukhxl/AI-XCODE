@@ -6,7 +6,7 @@ tags:
  - 邮件网关
 description: " "
 categories:
- - 网络安全
+ - AI-X安全
  - 邮件网关
 swiper_index: 10
 top_img: /img/background.jpg

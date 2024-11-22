@@ -6,7 +6,7 @@ tags:
  - SSL证书
 description: " "
 categories:
- - 网络安全
+ - AI-X安全
  - SSL证书安全
 swiper_index: 10
 top_img: /img/background.jpg

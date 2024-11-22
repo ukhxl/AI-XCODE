@@ -6,7 +6,7 @@ tags:
  - Speech
 description: " "
 categories:
- - 运维日志
+ - AI-X运维
  - Windows
 swiper_index:
 top_img: /img/background.jpg
