@@ -1,0 +1,62 @@
+---
+title: 标点符号的英文说法
+date: 2024-11-23 20:10:50
+tags:
+  - 计算机英语
+  - Computer english
+description: " "
+categories: 
+  - AI-X拓展
+  - 英语相关
+swiper_index: 11
+top_img: /img/background.jpg
+cover: /img/background.jpg
+---
+# 示例：“/”与“\”的标点计算机英文说法区别
+
+斜杠（/）：在计算机系统中，斜杠通常用作路径分隔符（尽管在Unix和Linux系统中，斜杠是唯一的路径分隔符），也用于表示除法运算、正则表达式中的分隔符等。在英语中，斜杠读作“slash”。
+反斜杠（\）：在Windows系统中，反斜杠是路径分隔符的主要形式。在编程中，反斜杠常用于转义字符，如\n表示换行，\t表示制表符等。此外，在正则表达式中，反斜杠也用于指定特殊字符的字面意义。在英语中，反斜杠读作“backslash”。
+
+# 常用标点符号的英文表达
+
+Period (.) - 句点
+Comma (,) - 逗号
+Question Mark (?) - 问号
+Exclamation Mark (!) - 感叹号
+Colon (:) - 冒号
+Semicolon (;) - 分号
+
+Hyphen (-) - 连字符（减号）
+Dash (— or --) - 破折号
+Parenthesis (() or []) - 圆括号或方括号
+Brackets ([ ]) - 方括号（与圆括号区分）
+Curly Brackets ({ }) - 大括号（花括号）
+Quotation Marks (" " or ' ') - 双引号或单引号
+Apostrophe (') - 撇号（用于缩写、所有格等）
+Slash (/) - 斜杠
+Backslash () - 反斜杠
+Vertical Bar (|) - 竖线（或管道符）
+Asterisk (*) - 星号
+At Sign (@) - 艾特符号
+Dollar Sign ($) - 美元符号
+Percent Sign (%) - 百分号
+Caret (^) - 脱字符（或幂运算符）
+Ampersand (&) - 和号（逻辑与运算符）
+Asterisk-like Symbol (†) - 星号状符号（常用于墓碑等）
+Tilde (~) - 波浪号（常用于非标准字符或路径扩展）
+Grave Accent (`) - 反引号（或重音符）
+Circumflex Accent (^) - 尖音符（或脱字符，但在此处与第18项区分）
+Diaeresis (¨) - 分音符（或双点）
+Cedilla (¸) - 塞迪尔符号（用于字母c下方）
+Underline (_) - 下划线
+Plus Sign (+) - 加号
+Minus Sign (-) - 减号（与连字符区分）
+Equals Sign (=) - 等号
+Greater Than Sign (>) - 大于号
+Less Than Sign (<) - 小于号
+Plus-Minus Sign (±) - 正负号
+Multiplication Sign (×) - 乘号
+Division Sign (÷) - 除号
+Integral Sign (∫) - 积分号（数学中）
+Summation Sign (Σ) - 求和号（数学中）
+Infinity Sign (∞) - 无穷大符号（数学中）
