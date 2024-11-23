@@ -9,8 +9,8 @@ categories:
  -
  -
 swiper_index: 
-top_img: /img/background.jpg
-cover: 
+top_img: /img/defaultcover-top.jpeg
+cover: /img/defaultcover-top.jpeg
 ---
 
 
