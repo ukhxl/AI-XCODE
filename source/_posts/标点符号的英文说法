@@ -8,9 +8,9 @@ description: " "
 categories: 
   - AI-X拓展
   - 英语相关
-swiper_index: 11
-top_img: /img/background.jpg
-cover: /img/background.jpg
+swiper_index: 10
+top_img: /img/defaultcover-top.jpeg
+cover: /img/defaultcover-top.jpeg
 ---
 # 示例：“/”与“\”的标点计算机英文说法区别
 
