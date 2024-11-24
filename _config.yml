@@ -3,7 +3,7 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: AI-X 
+title: AI-X
 subtitle: 'AI创造价值'
 description: 'AI创造价值'
 keywords: "AI-X,ai-x,K8S容器,docker,container,Hexo,butterfly,证书,certificate,SSL,VPN,Python,算法,数据结构,vCenter,虚拟化,ESA,邮件网关,网络安全,数据安全"
@@ -18,15 +18,15 @@ url: https://www.ai-x.co.uk
 permalink: posts/:abbrlink.html # 如：http://localhost:4000/post/abaf7e89.html
 # abbrlink config
 abbrlink:
-  alg: crc32      #support crc16(default) and crc32
-  rep: hex        #support dec(default) and hex
-  drafts: false   #(true)Process draft,(false)Do not process draft. false(default) 
+  alg: crc32 #support crc16(default) and crc32
+  rep: hex #support dec(default) and hex
+  drafts: false #(true)Process draft,(false)Do not process draft. false(default) 
   # Generate categories from directory-tree
   # depth: the max_depth of directory-tree you want to generate, should > 0
-  auto_category: 
-    enable: true  #true(default)
-    depth:        #3(default)
-    over_write: false 
+  auto_category:
+    enable: true #true(default)
+    depth: #3(default)
+    over_write: false
   auto_title: false #enable auto title, it can auto fill the title by path
   auto_date: false #enable auto date, it can auto fill the date by time today
   force: false # other front variables.c(default) and hexpermalink: :year/:month/:day/:title/
@@ -138,7 +138,7 @@ symbols_count_time:
   total_symbols: true
   total_time: true
   exclude_codeblock: false
-  awl: 2	
+  awl: 2
   wpm: 275
   suffix: "mins."
 # butterfly
@@ -165,20 +165,68 @@ githubcalendar:
   plus_style: ""
 # envelope_comment  
 # see https://akilar.top/posts/e2d3c450/  
-envelope_comment:  
+envelope_comment:
   enable: true #控制开关  
-  custom_pic:        
+  custom_pic:
     cover: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/violet.jpg #信笺头部图片  
     line: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/line.png #信笺底部图片  
     beforeimg: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/before.png # 信封前半部分  
     afterimg: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/after.png # 信封后半部分  
-  message: #信笺正文，多行文本，写法如下  
-    - 有什么想问的？  
-    - 有什么想说的？  
-    - 有什么想吐槽的？   
+  message:
+  #信笺正文，多行文本，写法如下  
+  - 有什么想问的？
+  - 有什么想说的？
+  - 有什么想吐槽的？
   bottom: AI-X竭诚为您服务！ #仅支持单行文本  
   height: #1050px，信封划出的高度  
   path: /messageboard #【可选】comments 的路径名称。默认为 comments，生成的页面为 comments/index.html  
-  front_matter: #【可选】comments页面的 front_matter 配置  
-    title: 留言板  
+  front_matter:
+    #【可选】comments页面的 front_matter 配置  
+    title: 留言板
     comments: true
+
+# 自动生成front-matter字段的hexo插件
+# https://github.com/RayKr/hexo-auto-front-matter
+auto_front_matter:
+  enable: true
+  # 是否保留原来的front-matter顺序
+  # 'order'是一个列表，默认为空。在这种情况下，更新的front-matter字段将顺序保持在原始文本中。
+  # 当'order'不为空时，front-matter将按以下顺序排序，支持少于或多于原文front-matter的真实数量。
+  order:
+    # - title
+    # - date
+    # - categories
+    # - tags
+    # - cover
+    # - description
+
+  # 从文件名自动添加标题
+  auto_title:
+    enable: true
+    # 两种模式：仅当标题为空时使用“模式”控制写入，或始终覆盖。
+    # 1: 仅当标题为空自动添加（默认）
+    # 2: 始终使用文件名覆盖标题
+    mode: 1
+
+  # 如果为空，则自动添加现在的日期
+  auto_date:
+    enable: true
+
+  # 逻辑与 auto_category 相同
+  # https://github.com/xu-song/hexo-auto-category
+  auto_categories:
+    enable: true
+    multiple: false
+    depth:
+
+      # 当标签为空时自动将类别列表附加到标签
+  auto_tags:
+    enable: true
+
+  # 从"per_category"列表中自动添加封面图片路径
+  auto_cover:
+    enable: true
+    # 定义每个类别的封面图片路径
+    # 当存在嵌套类别时，它会选择最深的类别匹配。
+    per_category:
+    - Hexo: /img/defaultcover-top.jpeg
