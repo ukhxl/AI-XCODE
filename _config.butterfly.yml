@@ -15,8 +15,7 @@ nav:
   display_title: true
   # Whether to fix navigation bar
   fixed: true
-
-#menu:
+  #menu:
   # Home: / || fas fa-home
   # List||fas fa-list:
   #   Music: /music/ || fas fa-music
@@ -66,14 +65,12 @@ code_blocks:
   shrink: false
   fullpage: false
 
-
-
 # Social media links
 # Formal:
 #   icon: link || the description || color
 social:
-   fab fa-github: https://github.com/ukhxl || Github || '#24292e'
-   fas fa-envelope: mailto:lihengxu.uk@gmail.com || Email || '#4a7dbe'
+  fab fa-github: https://github.com/ukhxl || Github || '#24292e'
+  fas fa-envelope: mailto:lihengxu.uk@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
 # Image Settings
@@ -83,11 +80,11 @@ favicon: /img/favicon.png
 
 avatar:
   img: /img/aixlog.png
-# butterfly-icon.png
+  # butterfly-icon.png
   effect: true
 
 # Disable all banner images
-disable_top_img: 
+disable_top_img:
 
 # If the banner of page not setting, it will show the default_top_img
 default_top_img: /img/background.jpg
@@ -125,7 +122,6 @@ background: /img/background.jpg
 # footer_bg: /img/background.jpg 
 footer_bg: transparent
 
-
 cover:
   # Disable the cover or not
   index_enable: true
@@ -133,9 +129,8 @@ cover:
   archives_enable: true
   # When cover is not set, the default cover is displayed
   default_cover:
-    - 
-
-# Replace Broken Images
+  
+  -  # Replace Broken Images
 error_img:
   flink: /img/friend_404.gif
   post_page: /img/404.jpg
@@ -174,8 +169,8 @@ post_meta:
 # The top_img settings of home page
 # default: top img - full screen, site info - middle
 # The position of site info, eg: 300px/300em/300rem/10%
-index_site_info_top:
-# The height of top_img, eg: 300px/300em/300rem
+index_site_info_top: # The height of top_img, eg: 300px/300em/300rem
+
 index_top_img_height: 400px
 
 # The subtitle on homepage
@@ -187,8 +182,8 @@ subtitle:
   effect: true
   # 定制 typed.js
   # https://github.com/mattboldt/typed.js/#customization
-  typed_option:
-  # source 调用第三方服务
+  typed_option: # source 调用第三方服务
+
   # source: false 关闭调用
   # source: 1  调用一言网的一句话（简体） https://hitokoto.cn/
   # source: 2  调用一句网（简体） https://yijuzhan.com/
@@ -197,11 +192,11 @@ subtitle:
   source: false
   # 如果关闭打字效果，subtitle 只会显示 sub 的第一行文字
   sub:
-    - 人生何需抱怨，努力就是
-    - 为明天到来的事说人生，像是没有意义
-    - 没有选择会是唯一的路
-    - 这不是纠结的问题，人终归要好好去生活
-    - 要么在成长中积累，要么在积累中成长
+  - 人生何需抱怨，努力就是
+  - 为明天到来的事说人生，像是没有意义
+  - 没有选择会是唯一的路
+  - 这不是纠结的问题，人终归要好好去生活
+  - 要么在成长中积累，要么在积累中成长
 
 # Article layout on the homepage 因为cover的设置，所以选择了cover居左的方式
 # 1: Cover on the left, info on the right
@@ -211,7 +206,7 @@ subtitle:
 # 5: Info displayed on the cover
 # 6: Masonry layout - Cover on top, info on the bottom
 # 7: Masonry layout - Info displayed on the cover
-index_layout: 1
+index_layout: 3
 
 # Display the article introduction on homepage
 # 1: description
@@ -247,22 +242,22 @@ reward:
   enable: true
   text:
   QR_code:
-     - img: /img/wechatGet.jpg
-    #   link:
-    #   text: wechat
-    # - img: /img/alipay.jpg
-    #   link:
-    #   text: alipay
+  - img: /img/wechatGet.jpg
+  #   link:
+  #   text: wechat
+  # - img: /img/alipay.jpg
+  #   link:
+  #   text: alipay
 
-# Post edit
-# Easily browse and edit blog source code online.
+  # Post edit
+  # Easily browse and edit blog source code online.
 post_edit:
   enable: false
   # url: https://github.com/user-name/repo-name/edit/branch-name/subdirectory-name/
   # For example: https://github.com/jerryc127/butterfly.js.org/edit/main/source/
   url:
 
-# Related Articles
+    # Related Articles
 related_post:
   enable: true
   # Number of posts displayed
@@ -278,7 +273,7 @@ post_pagination: 2
 
 # Displays outdated notice for a post
 noticeOutdate:
-  enable: true
+  enable: false
   # Style: simple / flat
   style: flat
   # When will it be shown
@@ -326,14 +321,15 @@ aside:
   card_announcement:
     enable: true
     content: AI-X，AI创造价值，关注成长和拓展。本站内若内容或图片失效，请留言反馈。 部分素材来自网络，甚至未注明出处，若不小心影响到您的利益，请联系我们删除。
- 
+
   card_recent_post:
     enable: true
     # If set 0 will show all
     limit: 5
     # Sort: date / updated
     sort: date
-    sort_order: 
+    sort_order:
+
 
   card_newest_comments:
     enable: true
@@ -342,14 +338,15 @@ aside:
     # Unit: mins, save data to localStorage
     storage: 10
     avatar: true
-   
+
   card_categories:
     enable: true
     # If set 0 will show all original is 8
     limit: 0
     # Choose: none / true / false
     expand: true
-    sort_order: 
+    sort_order:
+
 
   card_tags:
     enable: true
@@ -360,7 +357,8 @@ aside:
     orderby: random
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: 1
-    sort_order: 
+    sort_order:
+
 
   card_archives:
     enable: true
@@ -372,7 +370,8 @@ aside:
     order: -1
     # If set 0 will show all
     limit: 8
-    sort_order: 
+    sort_order:
+
 
   card_post_series:
     enable: true
@@ -382,23 +381,24 @@ aside:
     orderBy: 'date'
     # Sort of order. 1, asc for ascending; -1, desc for descending
     order: -1
-    sort_order: 
+    sort_order:
+
 
   card_webinfo:
     enable: true
     post_count: true
     last_push_date: true
-    sort_order: 
-    # Time difference between publish date and now
+    sort_order: # Time difference between publish date and now
+
     # Formal: Month/Day/Year Time or Year/Month/Day Time
     # Leave it empty if you don't enable this feature
     runtime_date:
 
-# --------------------------------------
-# Bottom right button
-# --------------------------------------
+      # --------------------------------------
+      # Bottom right button
+      # --------------------------------------
 
-# The distance between the bottom right button and the bottom (default unit: px)
+      # The distance between the bottom right button and the bottom (default unit: px)
 rightside_bottom:
 
 # Conversion between Traditional and Simplified Chinese
@@ -432,7 +432,7 @@ darkmode:
   start:
   end:
 
-# Show scroll percent in scroll-to-top button
+    # Show scroll percent in scroll-to-top button
 rightside_scroll_percent: false
 
 # Don't modify the following settings unless you know how they work
@@ -441,13 +441,13 @@ rightside_scroll_percent: false
 rightside_item_order:
   enable: false
   # Default: readmode,translate,darkmode,hideAside
-  hide:
-  # Default: toc,chat,comment
+  hide: # Default: toc,chat,comment
+
   show:
 
-# --------------------------------------
-# Global Settings
-# --------------------------------------
+    # --------------------------------------
+    # Global Settings
+    # --------------------------------------
 
 anchor:
   # When you scroll, the URL will update according to header id.
@@ -530,17 +530,17 @@ search:
     unescape: false
     CDN:
 
-  # Docsearch
-  # https://docsearch.algolia.com/
+      # Docsearch
+      # https://docsearch.algolia.com/
   docsearch:
     appId:
     apiKey:
     indexName:
     option:
 
-# --------------------------------------
-# Share System
-# --------------------------------------
+      # --------------------------------------
+      # Share System
+      # --------------------------------------
 
 share:
   # Choose: sharejs / addtoany
@@ -567,7 +567,7 @@ comments:
   # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo/Giscus/Remark42/Artalk
   # Format of two comments system : Disqus,Waline
   use:
-   - Gitalk
+  - Gitalk
   # Display the comment name next to the button
   text: true
   # Lazyload: The comment system will be load when comment element enters the browser's viewport.
@@ -581,24 +581,24 @@ comments:
 # Disqus
 # https://disqus.com/
 disqus:
-  shortname:
-  # For newest comments widget
+  shortname: # For newest comments widget
+
   apikey:
 
-# Alternative Disqus - Render comments with Disqus API
-# https://github.com/SukkaW/DisqusJS
+    # Alternative Disqus - Render comments with Disqus API
+    # https://github.com/SukkaW/DisqusJS
 disqusjs:
   shortname:
   apikey:
   option:
 
-# Livere
-# https://www.livere.com/
+    # Livere
+    # https://www.livere.com/
 livere:
   uid:
 
-# Gitalk
-# https://github.com/gitalk/gitalk
+    # Gitalk
+    # https://github.com/gitalk/gitalk
 gitalk:
   client_id: Ov23liprvf5xSJScRbrM
   client_secret: 5485e79c27b610b54188d21598eeed4bce81eba4
@@ -612,7 +612,6 @@ gitalk:
   pagerDirection: last # Comment sorting direction, available values are last and first.
   createIssueManually: false # Gitalk will create a corresponding github issue for your every single page automatically
 
-
 # Valine
 # https://valine.js.org
 valine:
@@ -621,25 +620,25 @@ valine:
   avatar: monsterid
   # This configuration is suitable for domestic custom domain name users, overseas version will be automatically detected (no need to manually fill in)
   serverURLs:
-  bg:
-  # Use Valine visitor count as the page view count
+  bg: # Use Valine visitor count as the page view count
+
   visitor: false
   option:
 
-# Waline - A simple comment system with backend support fork from Valine
-# https://waline.js.org/
+    # Waline - A simple comment system with backend support fork from Valine
+    # https://waline.js.org/
 waline:
   serverURL:
-  bg:
-  # Use Waline pageview count as the page view count
+  bg: # Use Waline pageview count as the page view count
+
   pageview: false
   option:
 
-# Utterances
-# https://utteranc.es/
+    # Utterances
+    # https://utteranc.es/
 utterances:
-  repo:
-  # Issue Mapping: pathname/url/title/og:title
+  repo: # Issue Mapping: pathname/url/title/og:title
+
   issue_term: pathname
   # Theme: github-light/github-dark/github-dark-orange/icy-dark/dark-blue/photon-dark
   light_theme: github-light
@@ -647,11 +646,11 @@ utterances:
   js:
   option:
 
-# Facebook Comments Plugin
-# https://developers.facebook.com/docs/plugins/comments/
+    # Facebook Comments Plugin
+    # https://developers.facebook.com/docs/plugins/comments/
 facebook_comments:
-  app_id:
-  # optional
+  app_id: # optional
+
   user_id:
   pageSize: 10
   # Choose: social / time / reverse_time
@@ -662,13 +661,13 @@ facebook_comments:
 # https://github.com/imaegoo/twikoo
 twikoo:
   envId:
-  region:
-  # Use Twikoo visitor count as the page view count
+  region: # Use Twikoo visitor count as the page view count
+
   visitor: false
   option:
 
-# Giscus
-# https://giscus.app/
+    # Giscus
+    # https://giscus.app/
 giscus:
   repo:
   repo_id:
@@ -678,31 +677,31 @@ giscus:
   js:
   option:
 
-# Remark42
-# https://remark42.com/docs/configuration/frontend/
+    # Remark42
+    # https://remark42.com/docs/configuration/frontend/
 remark42:
   host:
   siteId:
   option:
 
-# Artalk
-# https://artalk.js.org/guide/frontend/config.html
+    # Artalk
+    # https://artalk.js.org/guide/frontend/config.html
 artalk:
   server:
-  site:
-  # Use Artalk visitor count as the page view count
+  site: # Use Artalk visitor count as the page view count
+
   visitor: false
   option:
 
-# --------------------------------------
-# Chat Services
-# --------------------------------------
+    # --------------------------------------
+    # Chat Services
+    # --------------------------------------
 
 chat:
   # Choose: chatra/tidio/crisp
   # Leave it empty if you don't need chat
-  use:
-  # Chat Button [recommend]
+  use: # Chat Button [recommend]
+
   # It will create a button in the bottom right corner of website, and hide the origin button
   rightside_button: false
   # The origin chat button is displayed when scrolling up, and the button is hidden when scrolling down
@@ -712,19 +711,19 @@ chat:
 chatra:
   id:
 
-# https://www.tidio.com/
+    # https://www.tidio.com/
 tidio:
   public_key:
 
-# https://crisp.chat/en/
+    # https://crisp.chat/en/
 crisp:
   website_id:
 
-# --------------------------------------
-# Analysis
-# --------------------------------------
+    # --------------------------------------
+    # Analysis
+    # --------------------------------------
 
-# https://tongji.baidu.com/web/welcome/login
+    # https://tongji.baidu.com/web/welcome/login
 baidu_analytics:
 
 # https://analytics.google.com/analytics/web/
@@ -750,11 +749,11 @@ umami_analytics:
     # Umami Cloud (API key) / self-hosted Umami (token)
     token:
 
-# --------------------------------------
-# Advertisement
-# --------------------------------------
+      # --------------------------------------
+      # Advertisement
+      # --------------------------------------
 
-# Google Adsense
+      # Google Adsense
 google_adsense:
   enable: false
   auto_ads: true
@@ -766,15 +765,15 @@ google_adsense:
 # Leave it empty if you don't need ads
 ad:
   # Insert ads in the index (every three posts)
-  index:
-  # Insert ads in aside
-  aside:
-  # Insert ads in the post (before pagination)
+  index: # Insert ads in aside
+
+  aside: # Insert ads in the post (before pagination)
+
   post:
 
-# --------------------------------------
-# Verification
-# --------------------------------------
+    # --------------------------------------
+    # Verification
+    # --------------------------------------
 
 site_verification:
   # - name: google-site-verification
@@ -834,7 +833,7 @@ preloader:
   # pace theme (see https://codebyzach.github.io/pace/)
   pace_css_url:
 
-# Page Transition
+    # Page Transition
 enter_transitions: true
 
 # Default display mode - light (default) / dark
@@ -846,32 +845,32 @@ beautify:
   # Specify the field to beautify (site or post)
   field: post
   # Specify the icon to be used as a prefix for the title, such as '\f0c1'
-  title_prefix_icon:
-  # Specify the color of the title prefix icon, such as '#F47466'
+  title_prefix_icon: # Specify the color of the title prefix icon, such as '#F47466'
+
   title_prefix_icon_color:
 
-# Global font settings
-# Don't modify the following settings unless you know how they work
+    # Global font settings
+    # Don't modify the following settings unless you know how they work
 font:
   global_font_size:
   code_font_size:
   font_family:
   code_font_family:
 
-# Font settings for the site title and site subtitle
+    # Font settings for the site title and site subtitle
 blog_title_font:
   font_link:
   font_family:
 
-# The setting of divider icon
+    # The setting of divider icon
 hr_icon:
   enable: true
   # The unicode value of Font Awesome icon, such as '\3423'
   icon:
   icon_top:
 
-# Typewriter Effect,感觉有振动效果，已关闭
-# https://github.com/disjukr/activate-power-mode
+    # Typewriter Effect,感觉有振动效果，已关闭
+    # https://github.com/disjukr/activate-power-mode
 activate_power_mode:
   enable: false
   colorful: true
@@ -996,15 +995,15 @@ chartjs:
 
 #see https://www.npmjs.com/package/hexo-butterfly-charts
 charts:
-  enable: false        # 启用插件
-  lang: zh            # 设置语言，可以是 'zh' 或 'en'
-  theme: light        # 图表主题，支持 'light' 和 'dark'
+  enable: false # 启用插件
+  lang: zh # 设置语言，可以是 'zh' 或 'en'
+  theme: light # 图表主题，支持 'light' 和 'dark'
   postsChart:
-    title: 文章发布统计 
+    title: 文章发布统计
     interval: 1
   tagsChart:
-    title: Top 10 tags 
-    interval: 1 
+    title: Top 10 tags
+    interval: 1
   postsCalendar_Title: 文章发布日历
   categoriesChart_Title: 分类统计
   categoriesRadar_Title: 分类雷达
@@ -1034,7 +1033,7 @@ pjax:
   exclude:
     # - /xxxxxx/
 
-# Inject the css and script (aplayer/meting)
+    # Inject the css and script (aplayer/meting)
 aplayerInject:
   enable: false
   per_page: true
@@ -1080,8 +1079,8 @@ pwa:
   favicon_16_16:
   mask_icon:
 
-# Open graph meta tags
-# https://hexo.io/docs/helpers#open-graph
+    # Open graph meta tags
+    # https://hexo.io/docs/helpers#open-graph
 Open_Graph_meta:
   enable: true
   option:
@@ -1093,23 +1092,22 @@ Open_Graph_meta:
     # fb_admins:
     # fb_app_id:
 
-# Add the vendor prefixes to ensure compatibility
+    # Add the vendor prefixes to ensure compatibility
 css_prefix: true
 
 # Inject
 # Insert the code to head (before '</head>' tag) and the bottom (before '</body>' tag)
 inject:
   head:
-     - <link rel="stylesheet" href="/css/customall.css">
-     - <link rel="stylesheet" href="/css/modify.css">
-     - <link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css"> 
-     - <script src="https://npm.elemecdn.com/echarts@4.9.0/dist/echarts.min.js"></script>
-  bottom:  
-     - <script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script> 
-     - <script src="https://ai.tianli0.top/static/public/tianli_gpt.min.js"></script>
-     - <script src="/js/customall.js"></script>
+  - <link rel="stylesheet" href="/css/customall.css">
+  - <link rel="stylesheet" href="/css/modify.css">
+  - <link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css">
+  - <script src="https://npm.elemecdn.com/echarts@4.9.0/dist/echarts.min.js"></script>
+  bottom:
+  - <script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script>
+  - <script src="https://ai.tianli0.top/static/public/tianli_gpt.min.js"></script>
+  - <script src="/js/customall.js"></script>
 
-	
 # hexo-butterfly-swiper
 # see https://akilar.top/posts/8e1264d1/
 swiper:
@@ -1117,11 +1115,12 @@ swiper:
   priority: 5 #过滤器优先权
   enable_page: all # 应用页面
   timemode: date #date/updated
-  layout: # 挂载容器类型
+  layout:
+    # 挂载容器类型
     type: id
     name: recent-posts
     index: 0
-  default_descr: 
+  default_descr:
   swiper_css: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.css #swiper css依赖
   swiper_js: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.js #swiper js依赖
   custom_css: https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiperstyle.css # 适配主题样式补丁
