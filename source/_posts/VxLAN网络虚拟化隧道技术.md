@@ -8,13 +8,13 @@ tags:
  - 隧道
  - VPN
  - MAC-in-UDP
-description: " "
+description: "这篇文章介绍了 VXLAN 网络分段虚拟化隧道技术。VXLAN 是一种网络虚拟化技术，用于解决传统 VLAN 在大规模数据中心中的扩展性问题。它通过在 L3 网络上建立 L2 隧道，将以太网帧封装在 UDP 报文中进行传输，这种封装方式被称为 MAC-in-UDP。VXLAN 隧道的起点和终点设备负责封装和解封 VXLAN 报文。此外，VXLAN 使用 24 比特的网络标识符，理论上可支持多达 16M 的 VXLAN 段。"
 categories:
  - AI-X安全
  - 隧道技术
 swiper_index: 
-top_img: /img/cover-vxlan.jpeg
-cover: /img/cover-vxlan.jpeg
+top_img: /img/cover-vxlan-new.jpeg
+cover: /img/cover-vxlan-new.jpeg
 ---
 # VXLAN ON IP NETWORK技术
 VXLAN（Virtual eXtensible Local Area Network，虚拟扩展局域网）是一种网络虚拟化技术，旨在解决传统VLAN在大规模数据中心中的扩展性问题。
