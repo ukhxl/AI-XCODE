@@ -3,6 +3,7 @@ title: VxLAN网络分段虚拟化隧道技术
 date: 2024-11-24T01:45:45+00:00
 tags:
  - VxLAN
+ - VTEP
  - 网络虚拟化
  - 隧道
  - VPN
