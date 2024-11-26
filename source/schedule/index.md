@@ -11,7 +11,9 @@ type: timeline
 <!-- timeline  11-25 -->
 程序入口——游戏入口——王国入口的思维及NPC ESG场景
 <!-- endtimeline -->
-
+<!-- timeline  11-22 -->
+所有的思考多用生活场景来辅助理解
+<!-- endtimeline -->
 
 <!-- timeline  11-21 -->
 编程协同-编程NPC  辅助理解
