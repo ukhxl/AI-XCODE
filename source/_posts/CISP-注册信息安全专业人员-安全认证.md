@@ -21,7 +21,7 @@ cover: /img/defaultcover-top.jpeg
  - CISP大家庭认证如下：
 ![alt text](CISP-注册信息安全专业人员-安全认证/related-cisp-sub.png)
 
-附：培训课程大纲
+# 附：培训课程大纲
 ![text](CISP-注册信息安全专业人员-安全认证/related-cisp-training.png) 
 
 # 参考文献或转载相关：
