@@ -17,7 +17,7 @@ cover: /img/defaultcover-top.jpeg
 信息包括分区的文件系统类型、空间大小、已用大小、可用大小、已用百分比、挂载点。
 整体有效代码连同注释共39行，除去主入口、注释行和空白行，实际有效代码仅20行而已。
 运行的结果截图：
-
+![alt text](<Python代码解析(1) - 磁盘空间信息表格输出/output-diskinfo.jpeg>)
 
 # Python完整的代码
 --- 
