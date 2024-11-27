@@ -22,8 +22,6 @@ cover: /img/defaultcover-top.jpeg
 ![alt text](CISP-注册信息安全专业人员-安全认证/related-cisp-sub.png)
 
 附：培训课程大纲
-![text](CISP-注册信息安全专业人员-安全认证/related-cisp-training-1.png) 
-![text](CISP-注册信息安全专业人员-安全认证/related-cisp-training-2.png) 
-![text](CISP-注册信息安全专业人员-安全认证/related-cisp-training-3.png) 
-![text](CISP-注册信息安全专业人员-安全认证/related-cisp-training-4.png)
+![text](CISP-注册信息安全专业人员-安全认证/related-cisp-training.png) 
+
 # 参考文献或转载相关：
