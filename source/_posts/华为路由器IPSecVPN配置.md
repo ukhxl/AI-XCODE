@@ -32,3 +32,5 @@ cover: /img/VPNtypes.JPG
    - IPSEC策略
 
 # IPSEC VPN各场景配置示例(后续)
+# IPSEC VPN之Troubleshooting示意图
+![alt text](华为路由器IPSecVPN配置/ipsec-troubleshooting.jpg)
