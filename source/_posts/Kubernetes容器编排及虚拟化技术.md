@@ -16,7 +16,7 @@ tags:
 description: " "
 categories:
  - AI-X运维
- - 容器技术
+ - 容器/虚拟化/云技术
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-virtual-history.png
