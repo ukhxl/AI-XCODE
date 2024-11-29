@@ -7,7 +7,7 @@ tags:
 description: " "
 categories:
  - AI-X开发
- - 架构技术
+ - 架构/框架技术
 swiper_index: 
 top_img: /img/background.jpg
 cover: /img/cover-mvcarch.png

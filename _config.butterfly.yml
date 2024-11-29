@@ -112,7 +112,7 @@ category_img:
 category_per_img:
 
 # The background image of footer
-footer_img: /img/defaultcover-top.jpeg
+footer_img: /img/background.jpg
 
 # Website Background
 # Can set it to color or image url
