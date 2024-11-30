@@ -2,43 +2,37 @@
 - class_name: 友情链接
   class_desc: 一些人，一些事
   link_list:
-    - name: Hexo
-      link: https://hexo.io/zh-tw/
-      avatar: https://d33wubrfki0l68.cloudfront.net/6657ba50e702d84afb32fe846bed54fba1a77add/827ae/logo.svg
-      descr: 快速、简单且强的框架网站
-    - name: 93 & 博客
-      link: https://www.93cloud.online/
-      avatar: https://s2.loli.net/2024/04/02/GWSFZcuAlgz5Lei.jpg
-      descr: 热爱生活 热爱自己
-      siteshot: https://s2.loli.net/2024/04/02/9qnw13mLtvZMuoK.png
-    - name: 唐志远
-      link: https://fe32.top/
-      avatar: https://bu.dusays.com/2022/05/02/626f92e193879.jpg
-      desc: 古今之成大事者，不惟有超世之才，亦必有坚忍不拔之志
-      screenshot: https://bu.dusays.com/2023/07/16/64b400bf8e546.jpg
-
-
-作者: 唐志远
-链接: https://fe32.top/link/#%E5%A4%B1%E8%81%94%E8%80%85
-来源: 唐志远
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+  - name: Hexo
+    link: https://hexo.io/zh-tw/
+    avatar: https://d33wubrfki0l68.cloudfront.net/6657ba50e702d84afb32fe846bed54fba1a77add/827ae/logo.svg
+    descr: 快速、简单且强的框架网站
+  - name: 93 & 博客
+    link: https://www.93cloud.online/
+    avatar: https://s2.loli.net/2024/04/02/GWSFZcuAlgz5Lei.jpg
+    descr: 热爱生活 热爱自己
+    siteshot: https://s2.loli.net/2024/04/02/9qnw13mLtvZMuoK.png
+  - name: 唐志远
+    link: https://fe32.top/
+    avatar: https://bu.dusays.com/2022/05/02/626f92e193879.jpg
+    desc: 古今之成大事者，不惟有超世之才，亦必有坚忍不拔之志
+    screenshot: https://bu.dusays.com/2023/07/16/64b400bf8e546.jpg
 
 - class_name: 网站
   class_desc: 值得推荐的网站
   link_list:
-    - name: Youtube
-      link: https://www.youtube.com/
-      avatar: https://i.loli.net/2020/05/14/9ZkGg8v3azHJfM1.png
-      descr: 全球最大的视频网站
-    - name: Weibo
-      link: https://www.weibo.com/
-      avatar: https://i.loli.net/2020/05/14/TLJBum386vcnI1P.png
-      descr: 中国最大社交分享平台
-    - name: Twitter
-      link: https://twitter.com/
-      avatar: https://i.loli.net/2020/05/14/5VyHPQqR6LWF39a.png
-      descr: 社交分享平台
-    - name: Instagram
-      link: https://instagram.com/
-      avatar: /img/instagram_ico.png
-      descr: 社交分享平台
+  - name: Youtube
+    link: https://www.youtube.com/
+    avatar: https://i.loli.net/2020/05/14/9ZkGg8v3azHJfM1.png
+    descr: 全球最大的视频网站
+  - name: Weibo
+    link: https://www.weibo.com/
+    avatar: https://i.loli.net/2020/05/14/TLJBum386vcnI1P.png
+    descr: 中国最大社交分享平台
+  - name: Twitter
+    link: https://twitter.com/
+    avatar: https://i.loli.net/2020/05/14/5VyHPQqR6LWF39a.png
+    descr: 社交分享平台
+  - name: Instagram
+    link: https://instagram.com/
+    avatar: /img/instagram_ico.png
+    descr: 社交分享平台
