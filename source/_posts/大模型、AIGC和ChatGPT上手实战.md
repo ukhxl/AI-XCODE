@@ -310,11 +310,12 @@ Embedding为什么重要，是因为大模型的先天缺陷是知识是固定�
 Agent有人翻译代理（代驾驶），有人翻译成智能体，本质都是可以自动感知、自助思考和自行行动的自动化模块。这个模式可以视为AI办公自动驾驶L4、L5，AI承担代驾驶的责任，AI本质在承担结果，人类在这类工作流里面已经被旁路。AI已经完全自动化，这也是Open AI等前沿公司发力最多的，其中Lilian关于Agent的图最广为流传的
 ![alt text](大模型、AIGC和ChatGPT上手实战/20241202411.png)
 <p align=center>来源：lilian，openai可以把Plugin视为Agent的初级形态，当前的Agent都还不够完美，无论是AutoGPT，还是 GPT engineer，还是BabyAGI，都还在飞速过程中，本文只科普思维模块、记忆模块和行动模块，便于各位对Agent有通用的认识。</p>
-![alt text](大模型、AIGC和ChatGPT上手实战/20241202412.png)  
 
-![alt text](大模型、AIGC和ChatGPT上手实战/20241202413.png)  
+![alt text](大模型、AIGC和ChatGPT上手实战/20241202412.png)
 
-![alt text](大模型、AIGC和ChatGPT上手实战/20241202414.png)  
+![alt text](大模型、AIGC和ChatGPT上手实战/20241202413.png)
+
+![alt text](大模型、AIGC和ChatGPT上手实战/20241202414.png)
 
 
 # 三、生成式AI社会价值面
