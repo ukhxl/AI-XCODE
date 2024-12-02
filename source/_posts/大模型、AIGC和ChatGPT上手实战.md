@@ -163,6 +163,7 @@ ChatGPT发布后版本不断迭代，其中3.5部分的迭代大家感知有限�
 
 ![alt text](大模型、AIGC和ChatGPT上手实战/2024120246.png)
 <p align=center>来源midjourney: prompt aigc is a ai garden</p>
+
 ### 2.1 文生文应用推荐Claude
 
 其实初学者甚至不推荐ChatGPT，Claude2的能力比ChatGPT3.5略强，略弱于GPT4，但绝大部分人办公已经绰绰有余。Claude过去注册只需要Gmail即可，据说现在还有验证短信，未来可能还会收费，所以能上车抓紧上车，所有应用都对早期用户更加友好。
@@ -175,11 +176,13 @@ Midjourney公认为是目前除了Stable Diffusion最好的商用文生图网站
 
 ### 2.3文生图免费版1 SD doodle
 
-这是SD的免费在线版，略显简陋，但画图很美，https://clipdrop.co/stable-doodle，登录就直接使用。需要先用chatGPT把prompt翻译成英文，因为SDXL不懂中文。
+这是SD的免费在线版，略显简陋，但画图很美，https://clipdrop.co/stable-doodle  
+登录就直接使用。需要先用chatGPT把prompt翻译成英文，因为SDXL不懂中文。
 
 ### 2.4文生图免费版2 Ideogram
 
-这个版本设计很像MJ，但画图质量略粗糙，但画漫画还是不错的，而且具有MJ不具备的一个魔法功能，就是可以在图片中嵌入文字，https://ideogram.ai/，网页注册直接使用。需要先用chatGPT把prompt翻译成英文，因为SDXL不懂中文。
+这个版本设计很像MJ，但画图质量略粗糙，但画漫画还是不错的，而且具有MJ不具备的一个魔法功能，就是可以在图片中嵌入文字，https://ideogram.ai/  、
+网页注册直接使用。需要先用chatGPT把prompt翻译成英文，因为SDXL不懂中文。
 
 ### 2.5文生图免费版3：new bing
 
@@ -205,7 +208,7 @@ As you continue your journey through the thriving AI garden of AIGC, you realize
 
 大模型相当于小模型，相当于工厂和作坊，基于大模型开发应用可能只需要几个小时，而基于小模型开发需要几个星期，所以本质是经济性的问题。为什么大模型有如此威力，核心是如下三个突出的能力先进性：
 
- - [1] 理解指令。
+ - **[1] 理解指令**
 
 在大模型层面上，涌现通常表现为一些难以预测和解释的新的特性和行为。
 
@@ -219,7 +222,7 @@ As you continue your journey through the thriving AI garden of AIGC, you realize
 
 虽然我们无法完全理解神经网络中每一个神经元的具体作用，但是这些神经元之间的相互作用却可以导致神经网络实现一些惊人的能力。这种涌现的特征使得深度学习模型成为了人工智能领域中最为强大和前沿的技术之一。
 
- - [2] 理解例子
+ - **[2] 理解例子**
 
 在大模型层面的涌现中，理解例子是其中一个非常重要的特征。
 
@@ -231,7 +234,7 @@ As you continue your journey through the thriving AI garden of AIGC, you realize
 
 总之，理解例子是大模型涌现中的一个重要特征。它使得大模型能够通过观察和模仿人类行为，来进行相应的任务操作。这种能力的出现，不仅展示了大模型内部强大的表达能力和泛化能力，也为AI技术的发展带来了更加广阔的应用前景。
 
- - [3] 思维链
+ - **[3] 思维链**
 
 在大模型层面的涌现中，思维链就是其中一个非常重要的特征。
 
@@ -278,11 +281,10 @@ As you continue your journey through the thriving AI garden of AIGC, you realize
 
 大模型的演进有非常多的人提到，从最开始非常抽象的提L1到L5
 ![alt text](大模型、AIGC和ChatGPT上手实战/2024120249.png)
-
 <p align=center>来源midjourney: prompt aigc is a ai garden</p>
 到现在明确指出从embedding到Agent的形态研究，也就不过半年。
-![alt text](大模型、AIGC和ChatGPT上手实战/20241202410.png)
 
+![alt text](大模型、AIGC和ChatGPT上手实战/20241202410.png)
 <p align=center>来源：硅创社</p>
 
 ## 1、Embedding，嵌入模式（有限工具服务）
