@@ -25,11 +25,11 @@ Attention的发展主要经历了两个阶段：
 # 基本原理
 从“Attention”这个名字可以读出，Attention机制主要是对注意力的捕捉。Attention的原理与大脑处理信息有一些相似。比如看到下面这张图，短时间内大脑可能只对图片中的“锦江饭店”有印象，即注意力集中在了“锦江饭店”处。短时间内，大脑可能并没有注意到锦江饭店上面有一串电话号码，下面有几个行人，后面还有“喜运来大酒家”等信息。
 
-[text](Attention注意力机制/2021-10-03-pic-1.jpeg.crdownload)
+![text](Attention注意力机制/2021-10-03-pic-1.jpeg)
 <p align=center>原始图片</p>
 所以，大脑在短时间内处理信息时，主要将图片中最吸引人注意力的部分读出来了，类似下面。
 
-[text](Attention注意力机制/2021-10-03-pic-attention.jpeg.crdownload)
+![text](Attention注意力机制/2021-10-03-pic-attention.jpeg)
 大脑注意力只关注吸引人的部分
 # Attention机制
 Attention的输入由三部分构成：Query、Key和Value。其中，(Key, Value)是具有相互关联的KV对，Query是输入的“问题”，Attention可以将Query转化为与Query最相关的向量表示。
