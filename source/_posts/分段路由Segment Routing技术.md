@@ -13,6 +13,7 @@ sticky:
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
+![alt text](<分段路由Segment Routing技术/1717137974310670.png>)
 
 传统的架构中，都是网络适配业务而发展的。但随着如今业务的种类变得越来越多，不同类型的业务对于网络的要求也不相同。仍然按照这种传统的思路，不断被动的去调整整个网络的架构和配置，无法满足当今业务的快速变化，还会使网络部署变得越来越复杂，越来越难以维护。
 
