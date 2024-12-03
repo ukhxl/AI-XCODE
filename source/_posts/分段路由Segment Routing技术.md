@@ -51,19 +51,15 @@ Segment Routing将网络的路径分成了一个一个的小段，然后为这�
 
 总之，Segment Routing是替代MPLS的隧道技术，它的应用场景也与MPLS类似，一些常见的使用MPLS隧道的业务，比如公网业务，EVPN、L2VPN和L3VPN等，都可以平滑地切换到Segment Routing隧道。
 
-
 # Segment Rouging应用场景
 
-    (1)提供快速重路由保护：SR可以独立提供FRR保护，而不需要依靠其他协议。
-
-    (2)实施流量工程（Traffic Engineering）,可以依据带宽、时延等网络参数，主流的定义基于CoS的服务策略。
-
-    (3)应用于SDN网络架构：一个可编程的开放网络，应该是易操作的、可扩展的。和LDP、RSVP等协议相比，Segment Routing在易操作和扩展性方面有明显的优势。
-
-
+(1)提供快速重路由保护：SR可以独立提供FRR保护，而不需要依靠其他协议。
+(2)实施流量工程（Traffic Engineering）,可以依据带宽、时延等网络参数，主流的定义基于CoS的服务策略。
+(3)应用于SDN网络架构：一个可编程的开放网络，应该是易操作的、可扩展的。和LDP、RSVP等协议相比，Segment Routing在易操作和扩展性方面有明显的优势。
 
 # 总结
 
 Segment Routing是近年基础网络领域重要创新之一，其意义不亚于，甚至超过20年前MPLS的出现。浪潮SDN控制器ICE4.0，以及浪潮数据中心高端交换机CN系列，已经全面支持Segment Routing技术。随着城域网，广域网甚至核心网等SDN的规模应用，SR搭载SDN毫无疑问将重塑新型网络，逐步取代传统协议工作方式。
 
 # 参考文献或转载相关：
+
