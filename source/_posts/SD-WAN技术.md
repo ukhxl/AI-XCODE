@@ -7,7 +7,7 @@ tags:
 description: " "
 categories:
  - AI-X运维
- - 软件定义技术
+ - 网络技术
 swiper_index: 
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
