@@ -1,5 +1,5 @@
 ---
-title: 看图知差异-RAG模型和HyDE模型
+title: 看图知差异-RAG模型和HyDE模型之大语言模型优化技术
 date: 2024-11-27T21:21:39+00:00
 tags:
  - RAG
