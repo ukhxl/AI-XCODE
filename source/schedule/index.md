@@ -10,16 +10,16 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  12-03 -->
- - netsh int ipv4 show dynamicport tcp查看TCP的动态端口命令
-  Protocol tcp Dynamic Port Range
-  ---------------------------------
-  Start Port      : 49152
-  Number of Ports : 16384
- - netsh int ipv4 show dynamicport udp查看UDP的动态端口命令
-  Protocol udp Dynamic Port Range
-  ---------------------------------
-  Start Port      : 49152
-  Number of Ports : 16384
+netsh int ipv4 show dynamicport tcp在windows下查看TCP的动态端口命令
+ Protocol tcp Dynamic Port Range
+ ---------------------------------
+Start Port      : 49152
+Number of Ports : 16384
+netsh int ipv4 show dynamicport udp查看UDP的动态端口命令
+Protocol udp Dynamic Port Range
+---------------------------------
+Start Port      : 49152
+Number of Ports : 16384
 <!-- endtimeline -->
 <!-- timeline  11-30 -->
  - 预期管理
