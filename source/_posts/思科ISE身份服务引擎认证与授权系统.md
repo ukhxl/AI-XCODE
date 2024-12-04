@@ -1,5 +1,5 @@
 ---
-title: 思科ISE身份服务引擎认证与授权系统
+title: 思科ISE身份服务引擎-认证与授权系统
 date: 2024-12-04T20:56:23+00:00
 tags:
  - ISE
@@ -43,8 +43,9 @@ Cisco ISE适用于各种企业网络场景，特别是那些需要高度安全�
 ## 重置底层密码
 admin(config)# username admin password hash Cisc0123 role admin
 ## 忘记底层密码：
+使用光盘引导 选择3重置底层密码
 ![alt text](思科ISE身份服务引擎认证与授权系统/ISE-RESETPASSWORD.png)
-<p align=center>使用光盘引导 选择3重置底层密码</p>
+
 ## 重置UI密码
 admin# application reset-passwd admin Cisc0123
 
