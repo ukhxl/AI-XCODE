@@ -10,19 +10,30 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  12-03 -->
+<<<<<<< HEAD
 在windows下查看动态TCP/UDP的端口范围
 ```Command
 `netsh int ipv4 show dynamicport tcp`
+=======
+netsh int ipv4 show dynamicport tcp
+>>>>>>> f4f715a49646b2dab64947439f7f4d7e6e4063be
 Protocol tcp Dynamic Port Range
 ---------------------------------
 Start Port      : 49152
 Number of Ports : 16384
+<<<<<<< HEAD
 `netsh int ipv4 show dynamicport`
+=======
+netsh int ipv4 show dynamicport udp
+>>>>>>> f4f715a49646b2dab64947439f7f4d7e6e4063be
 Protocol udp Dynamic Port Range
 ---------------------------------
 Start Port      : 49152
 Number of Ports : 16384
+<<<<<<< HEAD
 ```
+=======
+>>>>>>> f4f715a49646b2dab64947439f7f4d7e6e4063be
 <!-- endtimeline -->
 <!-- timeline  11-30 -->
  - 预期管理
