@@ -162,13 +162,13 @@ c1 = Integer.class.getSuperclass();
 而单独的T就是表示限制你传递的参数类型为T类型，也就是对象实例化的时候T表示什么类型就已经定下来了。
 
 泛型中，其他一些约定的符号，只是俗成的约定，其实用其他字母都是一样的：
-
+```
  E - Element (在集合中使用，因为集合中存放的是元素)
  T - Type（Java 类）
  K - Key（键）
  V - Value（值）
  N - Number（数值类型）
-
+```
 # 参考文献或转载相关：
 原文链接：https://blog.csdn.net/sinat_29846389/article/details/122513297
 参考文献
