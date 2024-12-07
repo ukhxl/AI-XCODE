@@ -14,11 +14,11 @@ cover: /img/cover-mvcarch.png
 ---
 # MVC、MVP、MVVM、MVVM-C和VIPER架构模式是用于构建应用程序的几种流行设计模式。
 
-- **MVC (Model-View-Controller)**：这是最古老的模式，大约有50年的历史。它将应用程序分为三个主要部分：模型（数据）、视图（用户界面）和控制器（业务逻辑）。
-- **MVP (Model-View-Presenter)**：与MVC类似，但将控制器替换为呈现器，以进一步分离视图和业务逻辑。
-- **MVVM (Model-View-ViewModel)**：特别适用于数据绑定，将视图和模型之间的逻辑封装在视图模型中，有助于提高测试性和可维护性。
-- **MVVM-C (Model-View-ViewModel-Coordinator)**：在MVVM的基础上增加了协调器，用于处理视图之间的导航和通信。
-- **VIPER (View-Interactor-Presenter-Entity-Router)**：这是一种更为复杂的模式，它将应用程序分解为五个部分，每个部分都有明确的职责，以提高模块化和可测试性。
+- **MVC (Model-View-Controller)：** 这是最古老的模式，大约有50年的历史。它将应用程序分为三个主要部分：模型（数据）、视图（用户界面）和控制器（业务逻辑）。
+- **MVP (Model-View-Presenter)：** 与MVC类似，但将控制器替换为呈现器，以进一步分离视图和业务逻辑。
+- **MVVM (Model-View-ViewModel)：** 特别适用于数据绑定，将视图和模型之间的逻辑封装在视图模型中，有助于提高测试性和可维护性。
+- **MVVM-C (Model-View-ViewModel-Coordinator)：** 在MVVM的基础上增加了协调器，用于处理视图之间的导航和通信。
+- **VIPER (View-Interactor-Presenter-Entity-Router)：** 这是一种更为复杂的模式，它将应用程序分解为五个部分，每个部分都有明确的职责，以提高模块化和可测试性。
 ![alt text](MVC软件架构模式/MVC_2931_3600.webp)
 
 # MVC控制器
