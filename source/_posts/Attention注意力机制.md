@@ -1,5 +1,5 @@
 ---
-title: Attention注意力机制
+title: Transformers之Attention注意力机制
 date: 2024-12-02T22:29:33+00:00
 tags:
  - Attention
@@ -13,16 +13,26 @@ sticky:
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
+  
+# Transformers架构的两个核心元素：自注意力机制和前馈神经网络。
+这两种机制共同作用，使得模型能够生成自然语言。自注意力机制允许模型并行处理输入序列的不同部分，而前馈神经网络则进一步处理这些信息，以生成更深层次的语义表示。
+
+- **自然语言处理（NLP）**：Transformers广泛应用于机器翻译、文本摘要、问答系统和语言生成等任务。
+- **文本生成**：在聊天机器人和内容创作工具中，Transformers能够生成流畅、连贯的文本。
+- **语言理解**：在情感分析和意图识别等应用中，Transformers帮助模型理解文本的深层含义。
+![alt text](Attention注意力机制/TRANSFORMERS_1378_1564.jpg)
+
 >Transformer、BERT等模型在NLP领域取得了突破，其模型主要依赖了注意力机制（Attention Mechanism）。注意力Attention机制被应用到越来越多的地方，那么注意力Attention机制的原理和本质到底是什么？
 
-# 发展历史
+# 自注意力机制
+## 发展历史
 Attention的发展主要经历了两个阶段：
 
 一、2017年前，Attention开始被广泛应用在各类NLP任务上。各种各样的花式Attention被提出，比如用在机器翻译上的Bahdanau Attention等。这一阶段的Attention常常和RNN、CNN结合。
 
 二、2017年之后是Transformer的时代。2017年，Transformer模型被提出，Transformer完全抛弃了RNN结构，突破了RNN无法并行化的缺点。之后BERT使用了Transformer中的Encoder部分。
 
-# 基本原理
+## 基本原理
 从“Attention”这个名字可以读出，Attention机制主要是对注意力的捕捉。Attention的原理与大脑处理信息有一些相似。比如看到下面这张图，短时间内大脑可能只对图片中的“锦江饭店”有印象，即注意力集中在了“锦江饭店”处。短时间内，大脑可能并没有注意到锦江饭店上面有一串电话号码，下面有几个行人，后面还有“喜运来大酒家”等信息。
 
 ![text](Attention注意力机制/2021-10-03-pic-1.jpeg)
@@ -31,14 +41,14 @@ Attention的发展主要经历了两个阶段：
 
 ![text](Attention注意力机制/2021-10-03-pic-attention.jpeg)
 大脑注意力只关注吸引人的部分
-# Attention机制
+## Attention机制
 Attention的输入由三部分构成：Query、Key和Value。其中，(Key, Value)是具有相互关联的KV对，Query是输入的“问题”，Attention可以将Query转化为与Query最相关的向量表示。
 
 Attention的计算主要分3步，如下图所示。
 ![alt text](Attention注意力机制/2021-10-02-attention_in_3_step.png)
 <p align=center>Attention 3步计算过程</p>
 
-Attention3步计算过程
+### Attention 三步计算过程
 
 第一步：Query和Key进行相似度计算，得到Attention Score；
 
@@ -52,7 +62,7 @@ Query、Key和Value的含义是什么呢？我们以刚才大脑读图为例。V
 
 尽管举了两个例子，但是理解起来还是有些抽象。
 
-个人理解：
+## 个人理解：
 拿传统编程来说
 输入x,y，程序z=x+y，输出的值则为Z,程序不需要理解x和y，只需要执行加法运算即可。
 针对语言模型来说
