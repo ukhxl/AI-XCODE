@@ -15,6 +15,7 @@ cover: /img/defaultcover-top.jpeg
 ---
 
 >关于API集成时需要考虑的关键问题清单，这些问题覆盖了技术、性能、安全性、支持和测试监控五个主要领域。
+
 ![alt text](<API集成与API Gateway网关技术/KB-API.webp>)
 
 1. **技术方面**：
