@@ -104,8 +104,24 @@ spec:
       targetPort: 8080
   type: LoadBalancer
 ```
-# K8S Ingress控制器
+# 关于Kubernetes的核心概念和组件的概述
 
+1. **Kubernetes (K8S)**：一个用于自动化部署、扩展和管理容器化应用程序的开源平台。
+2. **核心功能**：
+   - **负载均衡**：Kubernetes提供Ingress资源，用于实现负载均衡。
+   - **调度**：Kubernetes负责决定容器在哪个节点上运行。
+   - **资源管理**：Kubernetes管理集群资源，确保容器化应用程序高效运行。
+3. **容器运行时接口 (CRI)**：Kubernetes通过CRI与不同的容器运行时环境进行通信，如Docker、CRI-O、rkt等。
+4. **Docker Shim**：当Kubernetes与Docker通信时，需要Docker Shim这个额外的插件。
+5. **调度器**：Kubernetes的Kube Scheduler组件负责容器的调度。
+6. **容器环境**：Kubernetes支持多种类型的容器环境，包括但不限于Docker、CRI-O、rkt、MESOS、kata、LXC和OpenVZ。
+7. **复制控制器**：确保指定数量的Pod副本始终运行。
+8. **核心对象**：
+   - **Pod**：Kubernetes中的基本部署单元，可以包含一个或多个容器。
+   - **节点**：工作节点，运行容器化应用程序。
+这些核心内容概括了Kubernetes的主要功能和组件，以及它如何与容器环境进行交互。
+
+![alt text](Kubernetes容器编排及虚拟化技术/K8S-ARCHITECTURE.webp)
 
 <p align=center><持续完善中></p>
 
