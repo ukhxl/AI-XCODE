@@ -7,7 +7,7 @@ tags:
 description: " "
 categories:
  - AI-X运维
- - 数据存储技术
+ - 数据处理/存储技术
 swiper_index: 
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
