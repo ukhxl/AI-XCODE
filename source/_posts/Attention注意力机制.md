@@ -17,9 +17,9 @@ cover: /img/defaultcover-top.jpeg
 # Transformers架构的两个核心元素：自注意力机制和前馈神经网络。
 这两种机制共同作用，使得模型能够生成自然语言。自注意力机制允许模型并行处理输入序列的不同部分，而前馈神经网络则进一步处理这些信息，以生成更深层次的语义表示。
 
-- **自然语言处理（NLP）**：Transformers广泛应用于机器翻译、文本摘要、问答系统和语言生成等任务。
-- **文本生成**：在聊天机器人和内容创作工具中，Transformers能够生成流畅、连贯的文本。
-- **语言理解**：在情感分析和意图识别等应用中，Transformers帮助模型理解文本的深层含义。
+- **自然语言处理（NLP）** ：Transformers广泛应用于机器翻译、文本摘要、问答系统和语言生成等任务。
+- **文本生成** ：在聊天机器人和内容创作工具中，Transformers能够生成流畅、连贯的文本。
+- **语言理解** ：在情感分析和意图识别等应用中，Transformers帮助模型理解文本的深层含义。
 ![alt text](Attention注意力机制/TRANSFORMERS_1378_1564.jpg)
 
 >Transformer、BERT等模型在NLP领域取得了突破，其模型主要依赖了注意力机制（Attention Mechanism）。注意力Attention机制被应用到越来越多的地方，那么注意力Attention机制的原理和本质到底是什么？
