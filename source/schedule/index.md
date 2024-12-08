@@ -9,7 +9,7 @@ type: timeline
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
 
-<!-- timeline  11-30 -->
+<!-- timeline  12-08 -->
 ```hexo执行报错解决
 Run export TZ='UTC'
 npm ERR! code E404
