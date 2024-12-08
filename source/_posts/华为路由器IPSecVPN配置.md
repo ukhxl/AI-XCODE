@@ -31,6 +31,11 @@ cover: /img/VPNtypes.JPG
    - 接口入策略
    - IPSEC策略
 
+# 🎯IPsec 加密模式：传输与隧道
+   ✅传输模式（Transport Mode）：仅加密数据负载，适用于端到端安全，🔗 场景如企业内部通信。
+   ✅隧道模式（Tunnel Mode）：加密整个数据包，适合不同网络间安全传输，如VPN，🌐 场景如远程办公安全连接。
+![alt text](华为路由器IPSecVPN配置/IPSEC_1024_1024.webp)
+
 # IPSEC VPN各场景配置示例(后续)
 # IPSEC VPN之Troubleshooting示意图
 ![alt text](华为路由器IPSecVPN配置/ipsec-troubleshooting.jpg)
