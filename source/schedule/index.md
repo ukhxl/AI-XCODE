@@ -8,7 +8,14 @@ type: timeline
 {% timeline 2024,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
-
+<!-- timeline  12-08 -->
+🎯 HTTP协议的演进：从1.0到3.0的飞跃
+  📚 HTTP 1.0：每个请求都需要独立的TCP连接。
+  🔗 HTTP 1.1：引入持久连接，但存在HOL阻塞问题
+  🚀 HTTP 2.0：通过多路复用解决应用层HOL阻塞。
+  🌐 HTTP 3.0：使用QUIC协议，彻底消除HOL阻塞
+✏️HOL阻塞是网络通信中，队列中的第一个请求受阻导致后续请求无法处理的现象。
+<!-- endtimeline -->
 <!-- timeline  12-03 -->
 在windows下查看动态TCP/UDP的端口范围
 ```Command

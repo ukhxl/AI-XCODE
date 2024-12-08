@@ -58,11 +58,19 @@ cover: /img/defaultcover-top.jpeg
    - 🌐 『RESTful』：流行、易于实现的HTTP方法风格，理想用于Web服务。
    - 📚 『GraphQL』：查询语言风格，请求特定数据，减少网络开销，响应更快。
    - 🚀 『gRPC』：现代、高性能的Protocol Buffers风格，适合微服务架构。
+   🎯 gRPC：微服务架构中的远程通信利器
+   ✅gRPC是一个高性能、开源和通用的RPC框架，由Google主导开发。
+   🔸gRPC的性能通常比传统的RPC框架（如使用JSON的RESTful API）快5倍或更多。
+   🔸在资源消耗方面，由于二进制格式的紧凑性，gRPC可以减少网络带宽的使用。
+   🔸gRPC利用HTTP/2的特性，如头部压缩和多路复用，来优化网络通信。
+
+![alt text](<API集成与API Gateway网关技术/grpc_1500_1898.webp>)
+
    - 🔁 『WebSocket』：实时、双向、持久连接风格，完美适用于低延迟数据交换。
    - 📨 『Webhook』：事件驱动、HTTP回调、异步风格，事件发生时通知系统。 
 ![alt text](<API集成与API Gateway网关技术/KB-API-STYLE.webp>)
 
-7. **API版本控制和演进过程**
+1. **API版本控制和演进过程**
    - 🎯API版本控制和演进过程中要注意的事：兼容性和稳定性。
     1️⃣定义版本策略：选择URL路径、请求头或查询参数作为版本标识。
     2️⃣向后兼容：在新版本中保持对旧版本的支持。
@@ -73,7 +81,7 @@ cover: /img/defaultcover-top.jpeg
     7️⃣监控和反馈：监控API的使用情况，收集用户反馈，并根据这些信息调整版本控制策略。
 ![alt text](<API集成与API Gateway网关技术/KB-API-version.webp>)
 
-8. **构建API需考虑的因素**
+1. **构建API需考虑的因素**
    - 🈴构建API考虑的因素（不限于）
    - 🎯下面以购物车API设计为例：
     1️⃣资源命名：使用名词，如`carts`。
@@ -89,7 +97,7 @@ cover: /img/defaultcover-top.jpeg
     11 添加项目：通过POST请求添加。
     12 速率限制：设计基于条件的规则。
 ![alt text](<API集成与API Gateway网关技术/KB-API-caution.webp>)
-9. **API Gateway网关技术:软件架构中的交通枢纽**
+1. **API Gateway网关技术:软件架构中的交通枢纽**
    - ✅API Gateway的功能：
     ▫️ 访问请求：处理对API的访问请求。
     ▫️ 路由：将请求路由到正确的后端服务。
@@ -106,13 +114,13 @@ cover: /img/defaultcover-top.jpeg
     ▫️ 管理层：提供API的基本设置管理。
     ▫️ 监控层：负责监控、日志报告和策略配置管理。
 
-10. **API网关与负载均衡器设备**
+1.  **API网关与负载均衡器设备**
 
    - 🔧 负载均衡器：主要负责在多个服务器间分配流量，提高系统的可用性和扩展性。分为**网络层（NLB）和应用层（ALB）**，其中ALB根据HTTP头部或URL进行更细致的流量分配。
    - 🚪 API网关：工作在应用层面，负责API请求的路由、认证、限流、缓存等，减轻后端服务的负担，但相比ALB灵活性较低。
 ![alt text](<API集成与API Gateway网关技术/KB-API-NLB-ALB.webp>)
 
-11. **API网关应用场景**
+1.  **API网关应用场景**
    - 🎯 API网关的五大应用场景
    🔸 Caching（缓存）：🔥提升应用性能，适用于频繁请求相同数据的场景
    🔸 Aggregation（聚合）：🔧简化客户端代码，提升性能，适用于需要从多个服务获取数据的场景
@@ -121,7 +129,7 @@ cover: /img/defaultcover-top.jpeg
    🔸 Authentication and Authorization（认证和授权）：🔐保护应用免受未授权访问，验证用户凭证和权限。
 ![alt text](<API集成与API Gateway网关技术/API-GATEWAY-SCENE.gif>)
 
-12. **监控API健康状态**
+1.  **监控API健康状态**
    - 🎯API可观测性：监控你的API健康状态
     📈 Metrics（度量）：用于监控API性能，如响应时间，确保API运行迅速。
     📢 Events（事件）：追踪系统内的重要变化，如服务中断或更新。

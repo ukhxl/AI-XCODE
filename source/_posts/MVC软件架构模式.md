@@ -1,5 +1,5 @@
 ---
-title: MVC、MVP、MVVM、MVVM-C和VIPER常用软件架构模式
+title: MVC、MVP、MVVM、MVVM-C和VIPER构建应用的设计模式
 date: 2024-11-21T20:21:33+00:00
 tags:
  - MVC
