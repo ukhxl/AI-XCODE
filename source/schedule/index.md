@@ -8,6 +8,24 @@ type: timeline
 {% timeline 2024,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
+
+<!-- timeline  11-30 -->
+```hexo执行报错解决
+Run export TZ='UTC'
+npm ERR! code E404
+npm ERR! 404 Not Found - GET https://registry.npmjs.org/hexo - Not found
+npm ERR! 404 
+npm ERR! 404  'hexo@*' is not in this registry.
+npm ERR! 404 
+npm ERR! 404 Note that you can also install from a
+npm ERR! 404 tarball, folder, http url, or git url.
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/runner/.npm/_logs/2024-12-08T18_52_36_190Z-debug-0.log
+Error: Process completed with exit code 1.
+```
+**解决办法，加上--save参数，执行npm install -g hexo-cli hexo --save成功。**
+<!-- endtimeline -->
+
 <!-- timeline  12-08 -->
 🎯 HTTP协议的演进：从1.0到3.0的飞跃
   📚 HTTP 1.0：每个请求都需要独立的TCP连接。
