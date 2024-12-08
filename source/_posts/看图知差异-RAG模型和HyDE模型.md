@@ -1,10 +1,12 @@
 ---
-title: 看图知差异-RAG模型和HyDE模型之大语言模型优化技术
+title: 大语言模型优化技术之-RAG模型和HyDE模型
 date: 2024-11-27T21:21:39+00:00
 tags:
  - RAG
  - HyDE
- - 模型
+ - 大模型
+ - LLM
+ - 大语言模型
 description: " "
 categories:
  - AI-X开发
@@ -13,6 +15,10 @@ swiper_index:
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
+# 👋大型语言模型（LLMs）的基本工作原理
+
+![alt text](看图知差异-RAG模型和HyDE模型/llm_1796_1500.webp)
+
 # 1、RAG模型:
 - 接收用户查询后，会编码查询信息。
 - 然后在向量数据库中检索相关的文档。
