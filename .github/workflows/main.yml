@@ -38,7 +38,7 @@ jobs:
       - name: Generate pages
         run: |
           export TZ='UTC'
-          npm install -g hexo-cli hexo
+          npm install -g hexo-cli hexo --save
           npm install
           npm install hexo-renderer-pug hexo-renderer-stylus --save
           hexo clean && hexo g
