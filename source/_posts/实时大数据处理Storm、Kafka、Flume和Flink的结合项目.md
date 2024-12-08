@@ -323,11 +323,11 @@ localhost:9093和localhost:9094
  docker exec -it docker-compose-kafka1-1 /bin/bash
  kafka-topics.sh --zookeeper zk1:2181,zk2:2181,zk3:2181 --create --topic new-topic --partitions 9 --replication-factor 2
 ```
->--zookeeper zk1:2181,zk2:2181,zk3:2181 指定了Zookeeper的地址和端口1。
+>--zookeeper zk1:2181,zk2:2181,zk3:2181 指定了Zookeeper的地址和端口
 >--create 表示我们要创建一个新的主题。
 >--topic new-topic 指定了新主题的名称。
 >--partitions 9 指定了新主题应该有9个分区，分区数量最好是kafka集群数量的倍数。
->--replication-factor 3 指定了每个分区应该有2个副本。
+>--replication-factor 2 指定了每个分区应该有2个副本。
 
 创建成功时，会提示：Created topic my-topic。
 
@@ -622,7 +622,7 @@ agent3.sinks.kafka-sink.channel = memory-channel
 agent3.sources.avro-source.channels = memory-channel
 agent3.sinks.kafka-sink.channel = memory-channel
 ```
-```
+```flume-cluster.yaml
 version: '3'
 services:
   flume1:
