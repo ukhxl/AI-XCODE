@@ -284,8 +284,8 @@ addprinc hdfs/admin
 ```
 $ yum install krb5-devel krb5-workstation -y
 ```
-配置 krb5.conf
 
+配置 krb5.conf
 【温馨提示】/etc/krb5.conf ： 客户端根据该文件中的信息取访问KDC
 ```
 # To opt out of the system crypto-policies configuration of krb5, remove the
