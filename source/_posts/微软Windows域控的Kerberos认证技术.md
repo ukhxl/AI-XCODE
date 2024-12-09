@@ -257,14 +257,14 @@ $ kadmin.local
 常用操作：
 |操作|描述|示例|
 |---|---|---|
-|add_principal, addprinc, ank|增加 principal|add_principal -randkey `test@HADOOP.COM|
+|add_principal, addprinc, ank|增加 principal|add_principal -randkey test@HADOOP.COM|
 |cpw|修改密码|cpw test@HADOOP.COM|
-|delete_principal, delprinc|删除 principal|delete_principal `test@HADOOP.COM|
-|modify_principal, modprinc|修改 principal|modify_principal `test@HADOOP.COM|
-|rename_principal, renprinc|重命名 principal|rename_principal `test@HADOOP.COM `test2@ABC.COM|
-|get_principal, getprinc|获取 principal|get_principal `test@HADOOP.COM|
+|delete_principal, delprinc|删除 principal|delete_principal test@HADOOP.COM|
+|modify_principal, modprinc|修改 principal|modify_principal test@HADOOP.COM|
+|rename_principal, renprinc|重命名 principal|rename_principal test@HADOOP.COM test2@ABC.COM|
+|get_principal, getprinc|获取 principal|get_principal test@HADOOP.COM|
 |list_principals, listprincs, get_principals, getprincs|显示所有 principal|listprincs|
-|ktadd, xst|导出条目到 keytab|xst -k /root/test.keytab `test@HADOOP.COM|
+|ktadd, xst|导出条目到 keytab|xst -k /root/test.keytab test@HADOOP.COM|
 |?|查看帮助|?|
 
 ![alt text](微软Windows域控的Kerberos认证技术/kerberos-chw.jpeg)
