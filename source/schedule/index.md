@@ -10,7 +10,7 @@ type: timeline
 <!-- 复制的开始点
 
 <!-- timeline  12-09 -->
-zooKeeper所需的三个端口：
+Zookeeper所需的三个端口：
 2181：对客户端提供服务
 2888：集群内节点通信使用
 3888：选举leader使用
