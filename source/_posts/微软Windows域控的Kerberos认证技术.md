@@ -256,6 +256,7 @@ $ kadmin.local
 ```
 常用操作：
 |操作|描述|示例|
+|---|---|---|
 |add_principal, addprinc, ank|增加 principal|add_principal -randkey test@HADOOP.COM|
 |cpw|修改密码|cpw test@HADOOP.COM|
 |delete_principal, delprinc|删除 principal|delete_principal test@HADOOP.COM|
