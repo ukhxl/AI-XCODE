@@ -266,6 +266,7 @@ $ kadmin.local
 |list_principals, listprincs, get_principals, getprincs|显示所有 principal|listprincs|
 |ktadd, xst|导出条目到 keytab|xst -k /root/test.keytab test@HADOOP.COM|
 |?|查看帮助|?|
+
 ![alt text](微软Windows域控的Kerberos认证技术/kerberos-chw.jpeg)
 【温馨提示】-randkey是密码是随机的，-nokey密码不随机【默认】，得手动输入密码。
 【示例】
