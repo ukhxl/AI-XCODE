@@ -14,7 +14,7 @@ top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
 # nslookup命令详解：nslookup是一种网络管理命令行工具 
-## 前言
+## Nslookup命令
 ① nslookup 命令主要用来诊断域名系统 (DNS) 基础结构的信息。
 ② nslookup 命令通常用来查询DNS的记录，查询域名解析是否正常，在网络故障时用来诊断网络问题。
 ③ nslookup 命令的两种模式：
@@ -125,13 +125,13 @@ wangkongming@Vostro ~ $
 
 ⑨Format Error：表示名称服务器拒绝数据包请求因为格式不正确。
 
-**拓展1**
+**拓展1-DNS协议及抓包**
 使用 nslookup 命令向域名服务器查询某域名的IP地址产生的网络请求如下：
 ![text](常见的网络诊断工具-nslookup使用/nslookup-wireshark-1.png) 
 ![text](常见的网络诊断工具-nslookup使用/nslookup-wireshark-2.png) 
 ![text](常见的网络诊断工具-nslookup使用/nslookup-wireshark-3.png)
 
-**拓展2**
+**拓展2-Linux下的名字解析**
 Linux/Unix本地dns配置文件,文件是：/etc/resolv.conf 
 打开该文件：vi /etc/resolv.conf ：
 ![alt text](常见的网络诊断工具-nslookup使用/linux-nameserver.png)
