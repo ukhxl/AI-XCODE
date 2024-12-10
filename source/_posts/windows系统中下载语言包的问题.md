@@ -7,7 +7,7 @@ tags:
 description: " "
 categories:
  - AI-X运维
- - 微软技术
+ - 微软技术/终端技术
 swiper_index:
 top_img: /img/background.jpg
 cover: /img/cover-chinese-speech.png

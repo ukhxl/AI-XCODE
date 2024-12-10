@@ -10,7 +10,7 @@ tags:
 description: " "
 categories: 
  - AI-X运维
- - Linux/Unix
+ - Linux/Unix/开源
 swiper_index: 
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg

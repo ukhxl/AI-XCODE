@@ -8,7 +8,7 @@ tags:
 description: " "
 categories:
  - AI-X运维
- - 微软技术
+ - 微软技术/终端技术
 swiper_index: 
 sticky: 
 top_img: /img/defaultcover-top.jpeg
