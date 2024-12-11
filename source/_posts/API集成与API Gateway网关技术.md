@@ -43,7 +43,9 @@ cover: /img/defaultcover-top.jpeg
     🔸 入口防护：构筑防线，抵御攻击
     🔸 API网关：流量管理，保障畅通。
     🔸 输入验证：数据校验，防止破解
+
 ![alt text](<API集成与API Gateway网关技术/KB-API-sce.webp>)
+
 4. **支持**：
    - 查找API文档的位置，是否有代码示例和用例。
    - 了解API提供商提供的技术支持级别，是否有服务等级协议（SLA）。
@@ -68,9 +70,10 @@ cover: /img/defaultcover-top.jpeg
 
    - 🔁 『WebSocket』：实时、双向、持久连接风格，完美适用于低延迟数据交换。
    - 📨 『Webhook』：事件驱动、HTTP回调、异步风格，事件发生时通知系统。 
+
 ![alt text](<API集成与API Gateway网关技术/KB-API-STYLE.webp>)
 
-1. **API版本控制和演进过程**
+7. **API版本控制和演进过程**
    - 🎯API版本控制和演进过程中要注意的事：兼容性和稳定性。
     1️⃣定义版本策略：选择URL路径、请求头或查询参数作为版本标识。
     2️⃣向后兼容：在新版本中保持对旧版本的支持。
@@ -79,9 +82,10 @@ cover: /img/defaultcover-top.jpeg
     5️⃣版本弃用策略：制定清晰的版本弃用政策，并提前通知用户。
     6️⃣文档和示例：提供详尽的API文档和版本迁移指南。
     7️⃣监控和反馈：监控API的使用情况，收集用户反馈，并根据这些信息调整版本控制策略。
+
 ![alt text](<API集成与API Gateway网关技术/KB-API-version.webp>)
 
-1. **构建API需考虑的因素**
+8. **构建API需考虑的因素**
    - 🈴构建API考虑的因素（不限于）
    - 🎯下面以购物车API设计为例：
     1️⃣资源命名：使用名词，如`carts`。
@@ -94,10 +98,12 @@ cover: /img/defaultcover-top.jpeg
     8️⃣过滤：通过参数过滤。
     9️⃣安全访问：使用API密钥和签名。
     🔟资源交叉引用：实现资源关联。
-    11 添加项目：通过POST请求添加。
-    12 速率限制：设计基于条件的规则。
+    1️⃣1️⃣ 添加项目：通过POST请求添加。
+    1️⃣2️⃣ 速率限制：设计基于条件的规则。
+
 ![alt text](<API集成与API Gateway网关技术/KB-API-caution.webp>)
-1. **API Gateway网关技术:软件架构中的交通枢纽**
+
+9. **API Gateway网关技术:软件架构中的交通枢纽**
    - ✅API Gateway的功能：
     ▫️ 访问请求：处理对API的访问请求。
     ▫️ 路由：将请求路由到正确的后端服务。
@@ -107,6 +113,7 @@ cover: /img/defaultcover-top.jpeg
     ▫️ 基本设置管理：提供API的基本配置管理功能。
     ▫️ 监控：监控API的使用情况和性能。
     ▫️ 策略配置管理：管理API的策略和规则。
+
 ![alt text](<API集成与API Gateway网关技术/KB-API-gateway.webp>)
 
    - ✅API Gateway的层次结构：
@@ -114,13 +121,29 @@ cover: /img/defaultcover-top.jpeg
     ▫️ 管理层：提供API的基本设置管理。
     ▫️ 监控层：负责监控、日志报告和策略配置管理。
 
-1.  **API网关与负载均衡器设备**
+   - 🎯API网关作用及拓扑实现
+   1️⃣ 请求接收：客户端向API网关发送HTTP请求
+   2️⃣ 参数验证：API网关解析并验证HTTP请求中的参数
+   3️⃣ 访问控制：执行允许/拒绝列表检查。
+   4️⃣ 身份验证授权：与身份提供商对话进行身份验证和授权
+   5️⃣ 速率限制：应用速率限制规则，超过限制的请求被拒绝。
+   6️⃣ 动态路由：请求通过基本检查后，API网关通过路径匹配找到相关服务
+   7️⃣ 服务发现：API网关将请求路由到后端有效的微服务
+   8️⃣ 协议转换：将请求转换为适当的协议并发送到后端服务。
+   9️⃣ 错误处理：正确处理错误
+   🔟 熔断机制：长时间错误时处理故障
+   1️⃣1️⃣ 日志监控：利用ELK堆栈进行日志记录和监控
+   1️⃣2️⃣ 数据缓存：在API网关中缓存数据以提高效率
+
+![alt text](<API集成与API Gateway网关技术/api-gateway-step-1172_1560.webp>)
+
+10.  **API网关与负载均衡器设备**
 
    - 🔧 负载均衡器：主要负责在多个服务器间分配流量，提高系统的可用性和扩展性。分为**网络层（NLB）和应用层（ALB）**，其中ALB根据HTTP头部或URL进行更细致的流量分配。
    - 🚪 API网关：工作在应用层面，负责API请求的路由、认证、限流、缓存等，减轻后端服务的负担，但相比ALB灵活性较低。
 ![alt text](<API集成与API Gateway网关技术/KB-API-NLB-ALB.webp>)
 
-1.  **API网关应用场景**
+11.  **API网关应用场景**
    - 🎯 API网关的五大应用场景
    🔸 Caching（缓存）：🔥提升应用性能，适用于频繁请求相同数据的场景
    🔸 Aggregation（聚合）：🔧简化客户端代码，提升性能，适用于需要从多个服务获取数据的场景
@@ -129,7 +152,7 @@ cover: /img/defaultcover-top.jpeg
    🔸 Authentication and Authorization（认证和授权）：🔐保护应用免受未授权访问，验证用户凭证和权限。
 ![alt text](<API集成与API Gateway网关技术/API-GATEWAY-SCENE.gif>)
 
-1.  **监控API健康状态**
+12.  **监控API健康状态**
    - 🎯API可观测性：监控你的API健康状态
     📈 Metrics（度量）：用于监控API性能，如响应时间，确保API运行迅速。
     📢 Events（事件）：追踪系统内的重要变化，如服务中断或更新。
