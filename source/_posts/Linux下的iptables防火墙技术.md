@@ -15,6 +15,9 @@ top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
 # Linux下的iptables防火墙技术
+
+![alt text](Linux下的iptables防火墙技术/iptables-on-linux.png)
+
 # 使用 iptables 来拒绝来自特定源IP地址的流量
 以下是拒绝源IP为 1.1.1.1 访问本机 192.168.2.2 的 80 端口的具体命令：
 ```
