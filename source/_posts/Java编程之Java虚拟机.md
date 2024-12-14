@@ -10,8 +10,8 @@ categories:
  - 编程开发
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-virtual-machine.png
+cover: /img/cover-java-virtual-machine.png
 ---
 
 # 一、Java 虚拟机是什么

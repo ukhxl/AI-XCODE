@@ -10,8 +10,8 @@ categories:
  - 编程开发
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-virtual-machine-class-1001.png
+cover: /img/cover-java-virtual-machine-class-1001.png
 ---
 # 一、什么是字节码
 
