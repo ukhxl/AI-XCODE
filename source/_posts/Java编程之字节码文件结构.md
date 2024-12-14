@@ -140,7 +140,7 @@ ClassFile {
 上面表中的类型存在多种，去重以后对这些类型进行划分，可以大致划分如下:
 
 |类型	|长度	|说明|
-|----|----|----|----|
+|----|----|----|
 |u1	|1字节	|1个字节|
 |u2	|2字节	|2个字节|
 |u4	|4字节	|4个字节|
@@ -301,6 +301,7 @@ Constant pool:
 猜测2: 示例的 Test 类被 public 关键字修饰，所以 ACC_PUBLIC 值为真；
 猜测3: 示例的 Test 类是一个普通类，它并不是接口、枚举、注解，没有使用 final、abstract 修饰，所以 ACC_ENUM、ACC_ANNOTATION、ACC_SYNTHETIC、ACC_ABSTRACT、ACC_INTERFACE、ACC_FINAL 值为假；
 为了验证猜测，这里同样使用 NodePad++ 打开字节码文件，观察字节码中访问标志的这块内容，如下图所示:
+
 ![alt text](Java编程之字节码文件结构/java-class-access-flags.png)
 
 
@@ -362,7 +363,7 @@ Constant pool:
 
 根据上面的"示例字节码文件"为例，我们分析一下该示例字节码文件的接口索引集合。这里给出示例字节码对应内容的截图，如下所示:
 
-[text](Java编程之字节码文件结构/java-class-this-interfaces_count.png.crdownload)
+![text](Java编程之字节码文件结构/java-class-this-interfaces_count.png.crdownload)
 
 通过图中可知，在示例字节码文件中，接口计数器的十六进制值为 0x0000，转化为十进制后值为 0，这表明接口名索引集合为空，即当前类没有实现任何接口。
 
