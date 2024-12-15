@@ -9,10 +9,13 @@ type: timeline
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
 
+<!-- timeline  12-15 -->
+Spring Boot之所以使用Maven的工程结构，是因为它们都遵循“约定优于配置”的设计哲学。
+<!-- endtimeline -->
+
 <!-- timeline  12-14 -->
  Maven整合了所有的Jar包，Spring Boot整合了所有的框架。它的核心设计思想是∶约定优于配置，Spring Boot所有开发细节都是依据此思想进行实现的。
 <!-- endtimeline -->
-
 <!-- timeline  12-09 -->
 Zookeeper所需的三个端口：
 2181：对客户端提供服务
