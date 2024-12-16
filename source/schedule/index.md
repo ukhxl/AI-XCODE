@@ -18,15 +18,14 @@ Spring Boot之所以使用Maven的工程结构，是因为它们都遵循“约�
 <!-- timeline  12-14 -->
  Maven整合了所有的Jar包，Spring Boot整合了所有的框架。它的核心设计思想是∶约定优于配置，Spring Boot所有开发细节都是依据此思想进行实现的。
 <!-- endtimeline -->
-<!-- timeline  12-13 -->
-空胸实腹，意守脊髓
-<!-- endtimeline -->
 
+
+<!-- endtimeline -->
 <!-- timeline  12-10 -->
-```联想的LKMS特性激活网站
-https://fod.lenovo.com/lkms/angular/app/pages/index.htm#/welcome
 ```
-```IT升级网站
+联想的LKMS特性激活网站
+https://fod.lenovo.com/lkms/angular/app/pages/index.htm#/welcome
+IT硬件升级网站
 https://www.mrmemory.co.uk/
 ```
 <!-- endtimeline -->
