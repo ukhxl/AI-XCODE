@@ -39,15 +39,16 @@ nslookup domain [dns-server]
 ②非权威应答：表示非从域名的权威服务器获得结果，而是从本地DNS缓存中获取的结果；
 ③address为目标域名所对应的IP地址（域名所对应的IP地址可以有多个，用户访问的时候会按照一定规则由其中一台计算机应答）
 ## RR (Resource Records) & DNS Record
-①资源记录（RR）是包含了下列字段的4元组：(Name, Value, Type, TTL)
+**①资源记录（RR）是包含了下列字段的4元组：(Name, Value, Type, TTL)**
 
  - 主机记录（A记录）：RFC 1035 定义，A记录是用于名称解析的重要记录，提供标准的主机名到IP的地址映射。
  - 别名记录（CNAME记录）: RFC 1035 定义，向查询的主机提供主机名对应的规范主机名。
  - 域名服务器记录（NS记录） ：用来指定该域名由哪个DNS服务器来进行解析。 您注册域名时，总有默认的DNS服务器，每个注册的域名都是由一个DNS域名服务器来进行解析的，DNS服务器NS记录地址一般以以下的形式出现： http://ns1.domain.com、http://ns2.domain.com等。 简单的说，NS记录返回域中主机IP地址的权威DNS服务器的主机名。
  - 邮件交换记录（MX记录）：返回别名为Name对应的邮件服务器的规范主机名。
+
 ![alt text](常见的网络诊断工具-nslookup使用/dns-rr.png)
 
- ②DNS记录类型：
+**②DNS记录类型：**
 可以通过set type=" "的方式设置，更是可以设置set type=any
 ```
 TYPE:
@@ -127,6 +128,9 @@ wangkongming@Vostro ~ $
 Linux/Unix本地dns配置文件,文件是：/etc/resolv.conf 
 打开该文件：vi /etc/resolv.conf ：
 ![alt text](常见的网络诊断工具-nslookup使用/linux-nameserver.png)
+
+## DNS配置不对，解析不出域名对应的IP,因此会出现ping域名Ping不通的情况（实际运维遇到过）
+
 
 # 参考文献或转载相关：
 https://zhuanlan.zhihu.com/p/361451835
