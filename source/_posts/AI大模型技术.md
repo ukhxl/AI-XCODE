@@ -210,7 +210,7 @@ Transformer内部有多个编码器、解码器堆叠；
 ## 2. Transformer的内部结构
 
 基于以上的了解，我们来补全一下Transformer的内部结构如下：
-
+![alt text](AI大模型技术/transformer-inner-structure.jpeg)
 
 ### 1）编码器及其输入/出部分：
 
