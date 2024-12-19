@@ -155,17 +155,13 @@ Tools—Service Activation ,激活Cisco Extension Mobility
 
 如需取消Cisco Extension Mobility,则需要取消激活该服务。
 
- 
-
 **创建Cisco Extension Mobility 服务**
 
-在CUCM ADMIN 页面，依次选择Device àDevice Setting àPhone Services,然后输入服务名称：LOG IN/LOG OUT（任选），在URL栏输入http://<IP Address of Extension Mobility server>:8080/emapp/
+在CUCM ADMIN 页面，依次选择Device->Device Setting ->Phone Services,然后输入服务名称：LOG IN/LOG OUT（任选），在URL栏输入http://<IP Address of Extension Mobility server>:8080/emapp/
 
 EMAppServlet?device=#DEVICENAME#，即在本配置中为注意该URL为大小写敏感
 
 类型为XML ，最后选择Save。
-
- 
 
 **设置服务参数**
 
@@ -183,19 +179,15 @@ Multiple Logins Not Allowed（禁止同时登陆同一用户）
 
 Auto Logout(当用户在其他电话上登陆时，当前电话选择自动退出)
 
- 
-
 **创建Device Profiles**
 
-在CUCM ADMIN 选择页面，依次选择DeviceàDevice SettingàDevice ProfilesàAdd New
+在CUCM ADMIN 选择页面，依次选择Device->Device Setting->Device Profiles->Add New
 
 新建一个Device Profile ，输入Device Type ,协议类型，Device Pro 以及电话按键模板，选择保存。最后为该Device Profile 配置一个DN ，共用户加载该Device Profile 时，获得DN号码。
 
- 
-
 **创建终端用户帐号，并关联Device Profile**
 
-在CUCM ADMIN 页面，依次选择User ManagermentàEnd UseràAdd New
+在CUCM ADMIN 页面，依次选择User ManagermentàEnd User->Add New
 
 输入 USER ID 、PASSWORD PIN码，并为添加Device Profile至 Controlled Profiles进行关联。注意不要将该用户账号关联至物理设备，否则将在物理电话存在时，因为服务参数的Multiple Login Behavior 为not Allowed 导致用户无法登陆。
 
@@ -203,7 +195,7 @@ Auto Logout(当用户在其他电话上登陆时，当前电话选择自动退�
 
 **为电话绑定服务**
 
-在Devie-àPhone àfind ,找到注册到CUCM的电话，选择该电话后，勾选Enable Extension Mobility ，并选择 use current Configuation。在Log out profile 处，选择当用户退出后，使用的默认的Device Profiles。最后，为了绑定服务至电话，选择CUCM右上角的下拉彩电，选择Subscribe/Unsubscribe Services，为该电话绑定2.2处新建的LOGIN/LOG OUT电话服务。
+在Devie-->Phone àfind ,找到注册到CUCM的电话，选择该电话后，勾选Enable Extension Mobility ，并选择 use current Configuation。在Log out profile 处，选择当用户退出后，使用的默认的Device Profiles。最后，为了绑定服务至电话，选择CUCM右上角的下拉菜单，选择Subscribe/Unsubscribe Services，为该电话绑定2.2处新建的LOGIN/LOG OUT电话服务。
 
 为了让用户可以在登陆后，使用退出service，此时，在关联的Device Profile 处也应绑定Logg in Log out服务。
 
