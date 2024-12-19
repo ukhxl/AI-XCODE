@@ -52,7 +52,8 @@ cover: /img/defaultcover-top.jpeg
 电话类型选择相应的话机类型.然后下一页。
 ![alt text](语音电话技术之CUCM配置/CUCM-REGISTER-MANUAL-ADD-2.png)
 
-选择SCCP协议，下一页
+选择SCCP协议，注：Cisco SCCP：瘦小客户端控制协议。瘦小客户端控制协议（SCCP：Cisco Skinny Client Control Protocol）是用于思科呼叫管理器及其 VOIP 电话之间的思科专有协议。有些供应商也支持该协议。
+下一页
 
 进去后看到带*号的必选，其它不用管
 ![alt text](语音电话技术之CUCM配置/CUCM-REGISTER-MANUAL-ADD-3.png)
