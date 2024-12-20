@@ -16,6 +16,7 @@ sticky:
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
+![alt text](语音电话技术之CUCM配置/cisco-voice-video.avif)
 
 # 一、CUCM服务开启
 
@@ -343,5 +344,10 @@ CUCM默认的最大conference为4方，可以对CUCM的参数修改来修改最�
 
 然后把所有需要使用该模版的话机下的软件模版选项选成该软件模版，之后重置话机。
 
- 
+# 常见术语
+
+CUCM：Cisco Unified Communications Manager 
+CUBE：Cisco Unified Border Element
+
+
 # 参考文献或转载相关：
