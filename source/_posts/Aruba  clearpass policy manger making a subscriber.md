@@ -92,7 +92,6 @@ Table 2: Cluster make-subscriber Command Parameters
 
 |Parameter|Action/Description|
 |---------|-------------|
-
 |-i <publisher_IP_address>|The -i option specifies the Publisher server's IP address.|
 |-l|Use the -l option to restore the local log database after the Make Subscriber operation is complete.|
 |-b|Use the -b option to skip generating a backup before the Make Subscriber operation commences.|
