@@ -1,26 +1,27 @@
 ---
 title: Kubernetes容器编排及虚拟化技术
-date: 2024-11-15T06:23:40+00:00
 tags:
- - Kebernetes
- - K8s
- - 容器
- - 编排
- - 镜像
- - 虚拟化
- - container
- - vSphere
- - vCenter
- - ESXi
- - NSX
-description: " "
+  - Kebernetes
+  - K8s
+  - 容器
+  - 编排
+  - 镜像
+  - 虚拟化
+  - container
+  - vSphere
+  - vCenter
+  - ESXi
+  - NSX
+description: ' '
 sticky: 2
 categories:
- - AI-X运维
- - 容器/虚拟化/云技术
+  - AI-X运维
+  - 容器/虚拟化/云技术
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-virtual-history.png
+abbrlink: eca4c864
+date: 2024-11-15 06:23:40
 ---
 
 # 容器及虚拟化技术发展

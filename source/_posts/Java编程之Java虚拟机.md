@@ -1,17 +1,18 @@
 ---
 title: Java编程之Java虚拟机
-date: 2024-12-14T09:56:11+00:00
 tags:
- - JVM
- - Java虚拟机
-description: " "
+  - JVM
+  - Java虚拟机
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/cover-java-virtual-machine.png
 cover: /img/cover-java-virtual-machine.png
+abbrlink: 37dc559b
+date: 2024-12-14 09:56:11
+swiper_index:
+sticky:
 ---
 
 # 一、Java 虚拟机是什么

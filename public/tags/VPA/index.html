@@ -1,0 +1,505 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>&#x6807;&#x7B7E;: VPA | AI-X</title><meta name="author" content="AI-X"><meta name="copyright" content="AI-X"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="AI&#x521B;&#x9020;&#x4EF7;&#x503C;">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI-X">
+<meta property="og:url" content="https://www.ai-x.co.uk/tags/VPA/index.html">
+<meta property="og:site_name" content="AI-X">
+<meta property="og:description" content="AI&#x521B;&#x9020;&#x4EF7;&#x503C;">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://www.ai-x.co.uk/img/aixlog.png">
+<meta property="article:author" content="AI-X">
+<meta property="article:tag" content="AI-X,ai-x,K8S&#x5BB9;&#x5668;,docker,container,Hexo,butterfly,&#x8BC1;&#x4E66;,certificate,SSL,VPN,Python,&#x7B97;&#x6CD5;,&#x6570;&#x636E;&#x7ED3;&#x6784;,vCenter,&#x865A;&#x62DF;&#x5316;,ESA,&#x90AE;&#x4EF6;&#x7F51;&#x5173;,&#x7F51;&#x7EDC;&#x5B89;&#x5168;,&#x6570;&#x636E;&#x5B89;&#x5168;">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://www.ai-x.co.uk/img/aixlog.png"><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://www.ai-x.co.uk/tags/VPA/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":150,"languages":{"author":"作者: AI-X","link":"链接: ","source":"来源: AI-X","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '标签: VPA',
+  isPost: false,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: false,
+  postUpdate: '2024-12-21 08:28:45',
+  isShuoshuo: false
+}</script><link rel="stylesheet" href="/css/customall.css"><link rel="stylesheet" href="/css/modify.css"><link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css"><script src="https://npm.elemecdn.com/echarts@4.9.0/dist/echarts.min.js"></script><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.css" media="print" onload="this.media=&apos;all&apos;"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiperstyle.css" media="print" onload="this.media=&apos;all&apos;"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.3.0"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">&#x52A0;&#x8F7D;&#x4E2D;...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+  window.addEventListener('load', preloader.endLoading)
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div id="web_bg" style="background-image: url(/img/background.jpg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/aixlog.png" onerror="onerror=null;src=&apos;/img/friend_404.gif&apos;" alt="avatar"></div><div class="site-data text-center"><a href="/archives/"><div class="headline">&#x6587;&#x7AE0;</div><div class="length-num">79</div></a><a href="/tags/"><div class="headline">&#x6807;&#x7B7E;</div><div class="length-num">249</div></a><a href="/categories/"><div class="headline">&#x5206;&#x7C7B;</div><div class="length-num">30</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> &#x4E3B;&#x9875;</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> &#x535A;&#x6587;</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-archive"></i><span> &#x5206;&#x7C7B;</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> &#x6807;&#x7B7E;</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-folder-open"></i><span> &#x5F52;&#x6863;</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/charts/"><i class="fa-fw fas fa-camera-retro"></i><span> &#x7EDF;&#x8BA1;</span></a></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fas fa-link"></i><span> &#x53CB;&#x94FE;</span></a></div><div class="menus_item"><a class="site-page" href="/messageboard/"><i class="fa-fw fas fa-comments"></i><span> &#x4EA4;&#x6D41;</span></a></div><div class="menus_item"><a class="site-page" href="/schedule/"><i class="fa-fw fa fa-paper-plane"></i><span> &#x7559;&#x75D5;</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> &#x5173;&#x4E8E;</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page fixed" id="page-header" style="background-image: url(/img/defaultcover-top.jpeg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/aixlog.png" alt="Logo"><span class="site-name">AI-X</span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> &#x641C;&#x7D22;</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> &#x4E3B;&#x9875;</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> &#x535A;&#x6587;</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-archive"></i><span> &#x5206;&#x7C7B;</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> &#x6807;&#x7B7E;</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-folder-open"></i><span> &#x5F52;&#x6863;</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/charts/"><i class="fa-fw fas fa-camera-retro"></i><span> &#x7EDF;&#x8BA1;</span></a></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fas fa-link"></i><span> &#x53CB;&#x94FE;</span></a></div><div class="menus_item"><a class="site-page" href="/messageboard/"><i class="fa-fw fas fa-comments"></i><span> &#x4EA4;&#x6D41;</span></a></div><div class="menus_item"><a class="site-page" href="/schedule/"><i class="fa-fw fa fa-paper-plane"></i><span> &#x7559;&#x75D5;</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> &#x5173;&#x4E8E;</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">VPA</h1></div></header><main class="layout" id="content-inner"><div id="tag"><div class="top-img" style="background-image: url(/img/defaultcover-top.jpeg);"></div><div id="tags-chart" data-length="10" style="height: 300px; padding: 10px;"></div>
+  <script id="tagsChart">
+    var color = document.documentElement.getAttribute('data-theme') === 'light' ? '#4c4948' : 'rgba(255,255,255,0.7)'
+    var tagsChart = echarts.init(document.getElementById('tags-chart'), 'light');
+    var tagsOption = {
+      title: {
+        text: 'Top 10 标签统计图',
+        x: 'center',
+        textStyle: {
+          color: color
+        }
+      },
+      tooltip: {},
+      xAxis: {
+        name: '标签',
+        type: 'category',
+        nameTextStyle: {
+          color: color
+        },
+        axisTick: {
+          show: false
+        },
+        axisLabel: {
+          show: true,
+          color: color,
+          interval: 0
+        },
+        axisLine: {
+          show: true,
+          lineStyle: {
+            color: color
+          }
+        },
+        data: ["JAVA","运维工具","Kebernetes","K8s","VPN","大语言模型","JVM","DDoS","Linux","MVC"]
+      },
+      yAxis: {
+        name: '文章篇数',
+        type: 'value',
+        splitLine: {
+          show: false
+        },
+        nameTextStyle: {
+          color: color
+        },
+        axisTick: {
+          show: false
+        },
+        axisLabel: {
+          show: true,
+          color: color
+        },
+        axisLine: {
+          show: true,
+          lineStyle: {
+            color: color
+          }
+        }
+      },
+      series: [{
+        name: '文章篇数',
+        type: 'bar',
+        data: [{"name":"JAVA","value":5,"path":"tags/JAVA/"},{"name":"运维工具","value":4,"path":"tags/运维工具/"},{"name":"Kebernetes","value":3,"path":"tags/Kebernetes/"},{"name":"K8s","value":3,"path":"tags/K8s/"},{"name":"VPN","value":3,"path":"tags/VPN/"},{"name":"大语言模型","value":2,"path":"tags/大语言模型/"},{"name":"JVM","value":2,"path":"tags/JVM/"},{"name":"DDoS","value":2,"path":"tags/DDoS/"},{"name":"Linux","value":2,"path":"tags/Linux/"},{"name":"MVC","value":2,"path":"tags/MVC/"},{"name":"软件架构","value":2,"path":"tags/软件架构/"},{"name":"SSL证书","value":2,"path":"tags/SSL证书/"},{"name":"SpringBoot","value":2,"path":"tags/SpringBoot/"},{"name":"SpringApplication","value":2,"path":"tags/SpringApplication/"},{"name":"ApplicationContext","value":2,"path":"tags/ApplicationContext/"},{"name":"深度学习","value":2,"path":"tags/深度学习/"},{"name":"算法","value":2,"path":"tags/算法/"},{"name":"Flume","value":2,"path":"tags/Flume/"},{"name":"抓包工具","value":2,"path":"tags/抓包工具/"},{"name":"AC","value":2,"path":"tags/AC/"},{"name":"计算机英语","value":2,"path":"tags/计算机英语/"},{"name":"神经网络","value":2,"path":"tags/神经网络/"},{"name":"AI大模型","value":1,"path":"tags/AI大模型/"},{"name":"Postman","value":1,"path":"tags/Postman/"},{"name":"API测试","value":1,"path":"tags/API测试/"},{"name":"API","value":1,"path":"tags/API/"},{"name":"API网关","value":1,"path":"tags/API网关/"},{"name":"Attention","value":1,"path":"tags/Attention/"},{"name":"注意力机制","value":1,"path":"tags/注意力机制/"},{"name":"CISP","value":1,"path":"tags/CISP/"},{"name":"CISE","value":1,"path":"tags/CISE/"},{"name":"CISO","value":1,"path":"tags/CISO/"},{"name":"git","value":1,"path":"tags/git/"},{"name":"version control","value":1,"path":"tags/version-control/"},{"name":"Hexo","value":1,"path":"tags/Hexo/"},{"name":"Blog","value":1,"path":"tags/Blog/"},{"name":"博客","value":1,"path":"tags/博客/"},{"name":"Class对象","value":1,"path":"tags/Class对象/"},{"name":"Java反射","value":1,"path":"tags/Java反射/"},{"name":"JAVA注解","value":1,"path":"tags/JAVA注解/"},{"name":"Java虚拟机","value":1,"path":"tags/Java虚拟机/"},{"name":"JAVA字节码","value":1,"path":"tags/JAVA字节码/"},{"name":"class文件","value":1,"path":"tags/class文件/"},{"name":"Assert","value":1,"path":"tags/Assert/"},{"name":"断言","value":1,"path":"tags/断言/"},{"name":"Object","value":1,"path":"tags/Object/"},{"name":"Abstract","value":1,"path":"tags/Abstract/"},{"name":"Interface","value":1,"path":"tags/Interface/"},{"name":"Kali Linux","value":1,"path":"tags/Kali-Linux/"},{"name":"攻防演练","value":1,"path":"tags/攻防演练/"},{"name":"CC攻击","value":1,"path":"tags/CC攻击/"},{"name":"HPA","value":1,"path":"tags/HPA/"},{"name":"VPA","value":1,"path":"tags/VPA/"},{"name":"AutoScale","value":1,"path":"tags/AutoScale/"},{"name":"故障排除","value":1,"path":"tags/故障排除/"},{"name":"Troubleshooting","value":1,"path":"tags/Troubleshooting/"},{"name":"容器","value":1,"path":"tags/容器/"},{"name":"编排","value":1,"path":"tags/编排/"},{"name":"镜像","value":1,"path":"tags/镜像/"},{"name":"虚拟化","value":1,"path":"tags/虚拟化/"},{"name":"container","value":1,"path":"tags/container/"},{"name":"vSphere","value":1,"path":"tags/vSphere/"},{"name":"vCenter","value":1,"path":"tags/vCenter/"},{"name":"ESXi","value":1,"path":"tags/ESXi/"},{"name":"NSX","value":1,"path":"tags/NSX/"},{"name":"iptables","value":1,"path":"tags/iptables/"},{"name":"防火墙","value":1,"path":"tags/防火墙/"},{"name":"lsmod","value":1,"path":"tags/lsmod/"},{"name":"lsblk","value":1,"path":"tags/lsblk/"},{"name":"lsof","value":1,"path":"tags/lsof/"},{"name":"lsscsi","value":1,"path":"tags/lsscsi/"},{"name":"lspci","value":1,"path":"tags/lspci/"},{"name":"Unix","value":1,"path":"tags/Unix/"},{"name":"grep","value":1,"path":"tags/grep/"},{"name":"awk","value":1,"path":"tags/awk/"},{"name":"sed","value":1,"path":"tags/sed/"},{"name":"MySQL","value":1,"path":"tags/MySQL/"},{"name":"索引","value":1,"path":"tags/索引/"},{"name":"存储引擎","value":1,"path":"tags/存储引擎/"},{"name":"Nginx","value":1,"path":"tags/Nginx/"},{"name":"负载均衡","value":1,"path":"tags/负载均衡/"},{"name":"Python","value":1,"path":"tags/Python/"},{"name":"代码解析","value":1,"path":"tags/代码解析/"},{"name":"SD-WAN","value":1,"path":"tags/SD-WAN/"},{"name":"软件定义技术","value":1,"path":"tags/软件定义技术/"},{"name":"openssl","value":1,"path":"tags/openssl/"},{"name":"xca证书工具","value":1,"path":"tags/xca证书工具/"},{"name":"IoC","value":1,"path":"tags/IoC/"},{"name":"DI","value":1,"path":"tags/DI/"},{"name":"Spring","value":1,"path":"tags/Spring/"},{"name":"SEPM","value":1,"path":"tags/SEPM/"},{"name":"Symantec","value":1,"path":"tags/Symantec/"},{"name":"Tensor","value":1,"path":"tags/Tensor/"},{"name":"张量","value":1,"path":"tags/张量/"},{"name":"Tensorflow","value":1,"path":"tags/Tensorflow/"},{"name":"VxLAN","value":1,"path":"tags/VxLAN/"},{"name":"VTEP","value":1,"path":"tags/VTEP/"},{"name":"网络虚拟化","value":1,"path":"tags/网络虚拟化/"},{"name":"隧道","value":1,"path":"tags/隧道/"},{"name":"MAC-in-UDP","value":1,"path":"tags/MAC-in-UDP/"},{"name":"XCA证书管理工具","value":1,"path":"tags/XCA证书管理工具/"},{"name":"WEB性能优化","value":1,"path":"tags/WEB性能优化/"},{"name":"浏览器","value":1,"path":"tags/浏览器/"},{"name":"知识图谱","value":1,"path":"tags/知识图谱/"},{"name":"Java框架","value":1,"path":"tags/Java框架/"},{"name":"数据结构","value":1,"path":"tags/数据结构/"},{"name":"数据库","value":1,"path":"tags/数据库/"},{"name":"Redis","value":1,"path":"tags/Redis/"},{"name":"缓存技术","value":1,"path":"tags/缓存技术/"},{"name":"vscode","value":1,"path":"tags/vscode/"},{"name":"中文语言包","value":1,"path":"tags/中文语言包/"},{"name":"Speech","value":1,"path":"tags/Speech/"},{"name":"SAP","value":1,"path":"tags/SAP/"},{"name":"ERP","value":1,"path":"tags/ERP/"},{"name":"HANA","value":1,"path":"tags/HANA/"},{"name":"Segment Routing","value":1,"path":"tags/Segment-Routing/"},{"name":"分段路由","value":1,"path":"tags/分段路由/"},{"name":"事件循环","value":1,"path":"tags/事件循环/"},{"name":"Javascript","value":1,"path":"tags/Javascript/"},{"name":"前端演染","value":1,"path":"tags/前端演染/"},{"name":"render","value":1,"path":"tags/render/"},{"name":"IPSec VPN","value":1,"path":"tags/IPSec-VPN/"},{"name":"Neo4j","value":1,"path":"tags/Neo4j/"},{"name":"图数据库","value":1,"path":"tags/图数据库/"},{"name":"大数据","value":1,"path":"tags/大数据/"},{"name":"Bigdata","value":1,"path":"tags/Bigdata/"},{"name":"Pipeline","value":1,"path":"tags/Pipeline/"},{"name":"数据采集","value":1,"path":"tags/数据采集/"},{"name":"Fluentd","value":1,"path":"tags/Fluentd/"},{"name":"Logstash","value":1,"path":"tags/Logstash/"},{"name":"Chukwa","value":1,"path":"tags/Chukwa/"},{"name":"Scribe","value":1,"path":"tags/Scribe/"},{"name":"Splunk","value":1,"path":"tags/Splunk/"},{"name":"Storm","value":1,"path":"tags/Storm/"},{"name":"Kafak","value":1,"path":"tags/Kafak/"},{"name":"Zookeeper","value":1,"path":"tags/Zookeeper/"},{"name":"Flink","value":1,"path":"tags/Flink/"},{"name":"tcpdump","value":1,"path":"tags/tcpdump/"},{"name":"wireshark","value":1,"path":"tags/wireshark/"},{"name":"nslookup","value":1,"path":"tags/nslookup/"},{"name":"DNS","value":1,"path":"tags/DNS/"},{"name":"身份验证","value":1,"path":"tags/身份验证/"},{"name":"授权机制","value":1,"path":"tags/授权机制/"},{"name":"SSO","value":1,"path":"tags/SSO/"},{"name":"OAuth","value":1,"path":"tags/OAuth/"},{"name":"JWT","value":1,"path":"tags/JWT/"},{"name":"Session-cookie","value":1,"path":"tags/Session-cookie/"},{"name":"增值税","value":1,"path":"tags/增值税/"},{"name":"退税","value":1,"path":"tags/退税/"},{"name":"微软CA","value":1,"path":"tags/微软CA/"},{"name":"CERTIFICATE","value":1,"path":"tags/CERTIFICATE/"},{"name":"证书CA","value":1,"path":"tags/证书CA/"},{"name":"Exchange","value":1,"path":"tags/Exchange/"},{"name":"邮件系统","value":1,"path":"tags/邮件系统/"},{"name":"Kerberos","value":1,"path":"tags/Kerberos/"},{"name":"windows","value":1,"path":"tags/windows/"},{"name":"Authentication","value":1,"path":"tags/Authentication/"},{"name":"Authorization","value":1,"path":"tags/Authorization/"},{"name":"Accounting","value":1,"path":"tags/Accounting/"},{"name":"ISE","value":1,"path":"tags/ISE/"},{"name":"身份服务引擎","value":1,"path":"tags/身份服务引擎/"},{"name":"ESA","value":1,"path":"tags/ESA/"},{"name":"邮件网关","value":1,"path":"tags/邮件网关/"},{"name":"数学定理","value":1,"path":"tags/数学定理/"},{"name":"贝叶斯定理","value":1,"path":"tags/贝叶斯定理/"},{"name":"WIFI","value":1,"path":"tags/WIFI/"},{"name":"Wireless","value":1,"path":"tags/Wireless/"},{"name":"WLAN","value":1,"path":"tags/WLAN/"},{"name":"AP","value":1,"path":"tags/AP/"},{"name":"机器学习","value":1,"path":"tags/机器学习/"},{"name":"监督学习","value":1,"path":"tags/监督学习/"},{"name":"非监督学习","value":1,"path":"tags/非监督学习/"},{"name":"半监督学习","value":1,"path":"tags/半监督学习/"},{"name":"架构","value":1,"path":"tags/架构/"},{"name":"框架","value":1,"path":"tags/框架/"},{"name":"模型","value":1,"path":"tags/模型/"},{"name":"Computer english","value":1,"path":"tags/Computer-english/"},{"name":"PyTorch","value":1,"path":"tags/PyTorch/"},{"name":"TensorFlow","value":1,"path":"tags/TensorFlow/"},{"name":"Transformer","value":1,"path":"tags/Transformer/"},{"name":"Transformers","value":1,"path":"tags/Transformers/"},{"name":"Anaconda","value":1,"path":"tags/Anaconda/"},{"name":"conda","value":1,"path":"tags/conda/"},{"name":"CUDA","value":1,"path":"tags/CUDA/"},{"name":"GPU","value":1,"path":"tags/GPU/"},{"name":"RAG","value":1,"path":"tags/RAG/"},{"name":"HyDE","value":1,"path":"tags/HyDE/"},{"name":"大模型","value":1,"path":"tags/大模型/"},{"name":"LLM","value":1,"path":"tags/LLM/"},{"name":"前馈神经网络","value":1,"path":"tags/前馈神经网络/"},{"name":"CNN","value":1,"path":"tags/CNN/"},{"name":"卷积神经网络","value":1,"path":"tags/卷积神经网络/"},{"name":"RNN","value":1,"path":"tags/RNN/"},{"name":"循环神经网络","value":1,"path":"tags/循环神经网络/"},{"name":"DBN","value":1,"path":"tags/DBN/"},{"name":"深度信念网络","value":1,"path":"tags/深度信念网络/"},{"name":"GAN","value":1,"path":"tags/GAN/"},{"name":"生成对抗网络","value":1,"path":"tags/生成对抗网络/"},{"name":"梯度下降","value":1,"path":"tags/梯度下降/"},{"name":"损失函数","value":1,"path":"tags/损失函数/"},{"name":"激活函数","value":1,"path":"tags/激活函数/"},{"name":"优化函数","value":1,"path":"tags/优化函数/"},{"name":"均方差函数","value":1,"path":"tags/均方差函数/"},{"name":"交叉熵函数","value":1,"path":"tags/交叉熵函数/"},{"name":"Cross-Entropy","value":1,"path":"tags/Cross-Entropy/"},{"name":"Sigmoid、","value":1,"path":"tags/Sigmoid、/"},{"name":"Tanh","value":1,"path":"tags/Tanh/"},{"name":"ReLU","value":1,"path":"tags/ReLU/"},{"name":"归一化","value":1,"path":"tags/归一化/"},{"name":"优化器","value":1,"path":"tags/优化器/"},{"name":"评估指标","value":1,"path":"tags/评估指标/"},{"name":"学习率","value":1,"path":"tags/学习率/"},{"name":"时间复杂度","value":1,"path":"tags/时间复杂度/"},{"name":"网络安全","value":1,"path":"tags/网络安全/"},{"name":"Cyber Security","value":1,"path":"tags/Cyber-Security/"},{"name":"安全设备","value":1,"path":"tags/安全设备/"},{"name":"Firewall","value":1,"path":"tags/Firewall/"},{"name":"IDS","value":1,"path":"tags/IDS/"},{"name":"IPS","value":1,"path":"tags/IPS/"},{"name":"SIEM","value":1,"path":"tags/SIEM/"},{"name":"WAF","value":1,"path":"tags/WAF/"},{"name":"DLP","value":1,"path":"tags/DLP/"},{"name":"IAG","value":1,"path":"tags/IAG/"},{"name":"英语缩写","value":1,"path":"tags/英语缩写/"},{"name":"职场英语","value":1,"path":"tags/职场英语/"},{"name":"English","value":1,"path":"tags/English/"},{"name":"视频会议","value":1,"path":"tags/视频会议/"},{"name":"Polycom","value":1,"path":"tags/Polycom/"},{"name":"Zoom","value":1,"path":"tags/Zoom/"},{"name":"VooV","value":1,"path":"tags/VooV/"},{"name":"勒索软件","value":1,"path":"tags/勒索软件/"},{"name":"赎金","value":1,"path":"tags/赎金/"},{"name":"Ransomware","value":1,"path":"tags/Ransomware/"},{"name":"语音电话","value":1,"path":"tags/语音电话/"},{"name":"CUCM","value":1,"path":"tags/CUCM/"},{"name":"CISCO","value":1,"path":"tags/CISCO/"},{"name":"思科","value":1,"path":"tags/思科/"},{"name":"统一通信","value":1,"path":"tags/统一通信/"},{"name":"路由协议","value":1,"path":"tags/路由协议/"},{"name":"RIP","value":1,"path":"tags/RIP/"},{"name":"OSPF","value":1,"path":"tags/OSPF/"},{"name":"IS-IS","value":1,"path":"tags/IS-IS/"},{"name":"IGRP","value":1,"path":"tags/IGRP/"},{"name":"BGP","value":1,"path":"tags/BGP/"},{"name":"Wireshark","value":1,"path":"tags/Wireshark/"},{"name":"Zabbix","value":1,"path":"tags/Zabbix/"},{"name":"Nmap","value":1,"path":"tags/Nmap/"},{"name":"项目管理","value":1,"path":"tags/项目管理/"},{"name":"工程管理","value":1,"path":"tags/工程管理/"}],
+        itemStyle: {
+          borderRadius: [5, 5, 0, 0],
+          color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{
+            offset: 0,
+            color: 'rgba(128, 255, 165)'
+          },
+          {
+            offset: 1,
+            color: 'rgba(1, 191, 236)'
+          }])
+        },
+        emphasis: {
+          itemStyle: {
+            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{
+              offset: 0,
+              color: 'rgba(128, 255, 195)'
+            },
+            {
+              offset: 1,
+              color: 'rgba(1, 211, 255)'
+            }])
+          }
+        },
+        markLine: {
+          data: [{
+            name: '平均值',
+            type: 'average',
+            label: {
+              color: color
+            }
+          }]
+        }
+      }]
+    };
+    tagsChart.setOption(tagsOption);
+    window.addEventListener('resize', () => { 
+      tagsChart.resize();
+    });
+    tagsChart.on('click', 'series', (event) => {
+      if(event.data.path) window.location.href = '/' + event.data.path;
+    });
+  </script><div class="article-sort-title">&#x6807;&#x7B7E; - VPA</div><div class="article-sort"><div class="article-sort-item year">2024</div><div class="article-sort-item"><a class="article-sort-item-img" href="/posts/2089cfc6.html" title="Kubernetes&#x5BB9;&#x5668;&#x6269;&#x5BB9;&#x7B56;&#x7565;&#x65B9;&#x5F0F;"><img src="/img/defaultcover-top.jpeg" alt="Kubernetes&#x5BB9;&#x5668;&#x6269;&#x5BB9;&#x7B56;&#x7565;&#x65B9;&#x5F0F;" onerror="this.onerror=null;this.src=&apos;/img/404.jpg&apos;"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-12-12T21:12:24.000Z" title="&#x53D1;&#x8868;&#x4E8E; 2024-12-12 21:12:24">2024-12-12</time></div><a class="article-sort-item-title" href="/posts/2089cfc6.html" title="Kubernetes&#x5BB9;&#x5668;&#x6269;&#x5BB9;&#x7B56;&#x7565;&#x65B9;&#x5F0F;">Kubernetes&#x5BB9;&#x5668;&#x6269;&#x5BB9;&#x7B56;&#x7565;&#x65B9;&#x5F0F;</a></div></div></div><nav id="pagination"><div class="pagination"><span class="page-number current">1</span></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/aixlog.png" onerror="this.onerror=null;this.src=&apos;/img/friend_404.gif&apos;" alt="avatar"></div><div class="author-info-name">AI-X</div><div class="author-info-description">AI&#x521B;&#x9020;&#x4EF7;&#x503C;</div><div class="site-data"><a href="/archives/"><div class="headline">&#x6587;&#x7AE0;</div><div class="length-num">79</div></a><a href="/tags/"><div class="headline">&#x6807;&#x7B7E;</div><div class="length-num">249</div></a><a href="/categories/"><div class="headline">&#x5206;&#x7C7B;</div><div class="length-num">30</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/ukhxl"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/ukhxl" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="mailto:lihengxu.uk@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>&#x516C;&#x544A;</span></div><div class="announcement_content">AI-X&#xFF0C;AI&#x521B;&#x9020;&#x4EF7;&#x503C;&#xFF0C;&#x5173;&#x6CE8;&#x6210;&#x957F;&#x548C;&#x62D3;&#x5C55;&#x3002;&#x672C;&#x7AD9;&#x5185;&#x82E5;&#x5185;&#x5BB9;&#x6216;&#x56FE;&#x7247;&#x5931;&#x6548;&#xFF0C;&#x8BF7;&#x7559;&#x8A00;&#x53CD;&#x9988;&#x3002; &#x90E8;&#x5206;&#x7D20;&#x6750;&#x6765;&#x81EA;&#x7F51;&#x7EDC;&#xFF0C;&#x751A;&#x81F3;&#x672A;&#x6CE8;&#x660E;&#x51FA;&#x5904;&#xFF0C;&#x82E5;&#x4E0D;&#x5C0F;&#x5FC3;&#x5F71;&#x54CD;&#x5230;&#x60A8;&#x7684;&#x5229;&#x76CA;&#xFF0C;&#x8BF7;&#x8054;&#x7CFB;&#x6211;&#x4EEC;&#x5220;&#x9664;&#x3002;</div></div><div class="card-widget card-widget aside aside-count"><div class="item-headline"><i class="fas fa-hourglass-half"></i><span>&#x4EBA;&#x751F;&#x5012;&#x8BA1;&#x65F6;</span></div><div class="item-content"><div id="life-progress"></div> <script src="https://cdn-js.moeworld.top/gh/qxdn/life-progress@latest/autoload.min.js"></script></div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>&#x6700;&#x65B0;&#x6587;&#x7AE0;</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/posts/de813255.html" title="&#x5E38;&#x89C1;&#x7684;&#x7F51;&#x7EDC;&#x6293;&#x5305;&#x5DE5;&#x5177;-tcpdump&#x4F7F;&#x7528;"><img src="/img/defaultcover-top.jpeg" onerror="this.onerror=null;this.src=&apos;/img/404.jpg&apos;" alt="&#x5E38;&#x89C1;&#x7684;&#x7F51;&#x7EDC;&#x6293;&#x5305;&#x5DE5;&#x5177;-tcpdump&#x4F7F;&#x7528;"></a><div class="content"><a class="title" href="/posts/de813255.html" title="&#x5E38;&#x89C1;&#x7684;&#x7F51;&#x7EDC;&#x6293;&#x5305;&#x5DE5;&#x5177;-tcpdump&#x4F7F;&#x7528;">&#x5E38;&#x89C1;&#x7684;&#x7F51;&#x7EDC;&#x6293;&#x5305;&#x5DE5;&#x5177;-tcpdump&#x4F7F;&#x7528;</a><time datetime="2024-12-20T11:46:47.000Z" title="&#x53D1;&#x8868;&#x4E8E; 2024-12-20 11:46:47">2024-12-20</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/46ae3b18.html" title="MySQL&#x5B58;&#x50A8;&#x5F15;&#x64CE;&#x4E0E;&#x7D22;&#x5F15;&#x6280;&#x672F;"><img src="/img/defaultcover-top.jpeg" onerror="this.onerror=null;this.src=&apos;/img/404.jpg&apos;" alt="MySQL&#x5B58;&#x50A8;&#x5F15;&#x64CE;&#x4E0E;&#x7D22;&#x5F15;&#x6280;&#x672F;"></a><div class="content"><a class="title" href="/posts/46ae3b18.html" title="MySQL&#x5B58;&#x50A8;&#x5F15;&#x64CE;&#x4E0E;&#x7D22;&#x5F15;&#x6280;&#x672F;">MySQL&#x5B58;&#x50A8;&#x5F15;&#x64CE;&#x4E0E;&#x7D22;&#x5F15;&#x6280;&#x672F;</a><time datetime="2024-12-19T14:19:55.000Z" title="&#x53D1;&#x8868;&#x4E8E; 2024-12-19 14:19:55">2024-12-19</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/e8d6f13f.html" title="&#x3010;&#x8F6C;&#x8F7D;&#x3011;&#x667A;&#x80FD;&#x540E;&#x7AEF;&#x4E0E;&#x67B6;&#x6784;&#x77E5;&#x8BC6;&#x56FE;&#x8C31;&#x6280;&#x672F;"><img src="/img/defaultcover-top.jpeg" onerror="this.onerror=null;this.src=&apos;/img/404.jpg&apos;" alt="&#x3010;&#x8F6C;&#x8F7D;&#x3011;&#x667A;&#x80FD;&#x540E;&#x7AEF;&#x4E0E;&#x67B6;&#x6784;&#x77E5;&#x8BC6;&#x56FE;&#x8C31;&#x6280;&#x672F;"></a><div class="content"><a class="title" href="/posts/e8d6f13f.html" title="&#x3010;&#x8F6C;&#x8F7D;&#x3011;&#x667A;&#x80FD;&#x540E;&#x7AEF;&#x4E0E;&#x67B6;&#x6784;&#x77E5;&#x8BC6;&#x56FE;&#x8C31;&#x6280;&#x672F;">&#x3010;&#x8F6C;&#x8F7D;&#x3011;&#x667A;&#x80FD;&#x540E;&#x7AEF;&#x4E0E;&#x67B6;&#x6784;&#x77E5;&#x8BC6;&#x56FE;&#x8C31;&#x6280;&#x672F;</a><time datetime="2024-12-17T07:10:19.000Z" title="&#x53D1;&#x8868;&#x4E8E; 2024-12-17 07:10:19">2024-12-17</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/ee39b861.html" title="&#x82F1;&#x8BED;&#x4E2D;&#x4E0E;&#x5DE5;&#x4F5C;&#x76F8;&#x5173;&#x7684;&#x7F29;&#x5199;&#x8BF4;&#x6CD5;"><img src="/img/defaultcover-top.jpeg" onerror="this.onerror=null;this.src=&apos;/img/404.jpg&apos;" alt="&#x82F1;&#x8BED;&#x4E2D;&#x4E0E;&#x5DE5;&#x4F5C;&#x76F8;&#x5173;&#x7684;&#x7F29;&#x5199;&#x8BF4;&#x6CD5;"></a><div class="content"><a class="title" href="/posts/ee39b861.html" title="&#x82F1;&#x8BED;&#x4E2D;&#x4E0E;&#x5DE5;&#x4F5C;&#x76F8;&#x5173;&#x7684;&#x7F29;&#x5199;&#x8BF4;&#x6CD5;">&#x82F1;&#x8BED;&#x4E2D;&#x4E0E;&#x5DE5;&#x4F5C;&#x76F8;&#x5173;&#x7684;&#x7F29;&#x5199;&#x8BF4;&#x6CD5;</a><time datetime="2024-12-15T21:19:20.000Z" title="&#x53D1;&#x8868;&#x4E8E; 2024-12-15 21:19:20">2024-12-15</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/7286031d.html" title="Java&#x7F16;&#x7A0B;&#x4E4B;&#x65AD;&#x8A00;&#x7684;&#x4F5C;&#x7528;"><img src="/img/defaultcover-top.jpeg" onerror="this.onerror=null;this.src=&apos;/img/404.jpg&apos;" alt="Java&#x7F16;&#x7A0B;&#x4E4B;&#x65AD;&#x8A00;&#x7684;&#x4F5C;&#x7528;"></a><div class="content"><a class="title" href="/posts/7286031d.html" title="Java&#x7F16;&#x7A0B;&#x4E4B;&#x65AD;&#x8A00;&#x7684;&#x4F5C;&#x7528;">Java&#x7F16;&#x7A0B;&#x4E4B;&#x65AD;&#x8A00;&#x7684;&#x4F5C;&#x7528;</a><time datetime="2024-12-15T18:14:19.000Z" title="&#x53D1;&#x8868;&#x4E8E; 2024-12-15 18:14:19">2024-12-15</time></div></div></div></div><div class="card-widget" id="card-newest-comments"><div class="item-headline"><i class="fas fa-comment-dots"></i><span>&#x6700;&#x65B0;&#x8BC4;&#x8BBA;</span></div><div class="aside-list"><span>&#x52A0;&#x8F7D;&#x4E2D;...</span></div></div><div class="card-widget card-categories"><div class="item-headline">
+            <i class="fas fa-folder-open"></i>
+            <span>&#x5206;&#x7C7B;</span>
+            
+          </div>
+          <ul class="card-category-list expandBtn" id="aside-cat-list">
+            <li class="card-category-list-item parent"><a class="card-category-list-link" href="/categories/AI-X%E5%AE%89%E5%85%A8/"><span class="card-category-list-name">AI-X&#x5B89;&#x5168;</span><span class="card-category-list-count">14</span><i class="fas fa-caret-left expand"></i></a><ul class="card-category-list child"><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%AE%89%E5%85%A8/SSL%E8%AF%81%E4%B9%A6%E5%AE%89%E5%85%A8/"><span class="card-category-list-name">SSL&#x8BC1;&#x4E66;&#x5B89;&#x5168;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%AE%89%E5%85%A8/%E5%AE%89%E5%85%A8%E7%9B%B8%E5%85%B3/"><span class="card-category-list-name">&#x5B89;&#x5168;&#x76F8;&#x5173;</span><span class="card-category-list-count">6</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%AE%89%E5%85%A8/%E6%94%BB%E9%98%B2%E6%BC%94%E7%BB%83/"><span class="card-category-list-name">&#x653B;&#x9632;&#x6F14;&#x7EC3;</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%AE%89%E5%85%A8/%E9%82%AE%E4%BB%B6%E7%BD%91%E5%85%B3/"><span class="card-category-list-name">&#x90AE;&#x4EF6;&#x7F51;&#x5173;</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%AE%89%E5%85%A8/%E9%9A%A7%E9%81%93%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x96A7;&#x9053;&#x6280;&#x672F;</span><span class="card-category-list-count">2</span></a></li></ul></li><li class="card-category-list-item parent"><a class="card-category-list-link" href="/categories/AI-X%E5%BB%BA%E7%AB%99/"><span class="card-category-list-name">AI-X&#x5EFA;&#x7AD9;</span><span class="card-category-list-count">8</span><i class="fas fa-caret-left expand"></i></a><ul class="card-category-list child"><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BB%BA%E7%AB%99/Hexo%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">Hexo&#x6280;&#x672F;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BB%BA%E7%AB%99/%E5%89%8D%E7%AB%AF%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x524D;&#x7AEF;&#x6280;&#x672F;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BB%BA%E7%AB%99/%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x6D4F;&#x89C8;&#x5668;&#x6280;&#x672F;</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BB%BA%E7%AB%99/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6/"><span class="card-category-list-name">&#x7248;&#x672C;&#x63A7;&#x5236;</span><span class="card-category-list-count">1</span></a></li></ul></li><li class="card-category-list-item parent"><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/"><span class="card-category-list-name">AI-X&#x5F00;&#x53D1;</span><span class="card-category-list-count">25</span><i class="fas fa-caret-left expand"></i></a><ul class="card-category-list child"><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/AI%E5%A4%A7%E6%A8%A1%E5%9E%8B/"><span class="card-category-list-name">AI&#x5927;&#x6A21;&#x578B;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/"><span class="card-category-list-name">&#x673A;&#x5668;&#x5B66;&#x4E60;</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/%E6%9E%B6%E6%9E%84-%E6%A1%86%E6%9E%B6%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x67B6;&#x6784;/&#x6846;&#x67B6;&#x6280;&#x672F;</span><span class="card-category-list-count">4</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/"><span class="card-category-list-name">&#x6DF1;&#x5EA6;&#x5B66;&#x4E60;</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C/"><span class="card-category-list-name">&#x795E;&#x7ECF;&#x7F51;&#x7EDC;</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E5%BC%80%E5%8F%91/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91/"><span class="card-category-list-name">&#x7F16;&#x7A0B;&#x5F00;&#x53D1;</span><span class="card-category-list-count">13</span></a></li></ul></li><li class="card-category-list-item parent"><a class="card-category-list-link" href="/categories/AI-X%E6%8B%93%E5%B1%95/"><span class="card-category-list-name">AI-X&#x62D3;&#x5C55;</span><span class="card-category-list-count">7</span><i class="fas fa-caret-left expand"></i></a><ul class="card-category-list child"><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E6%8B%93%E5%B1%95/%E6%95%B0%E7%90%86%E7%9B%B8%E5%85%B3/"><span class="card-category-list-name">&#x6570;&#x7406;&#x76F8;&#x5173;</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E6%8B%93%E5%B1%95/%E8%8B%B1%E8%AF%AD%E7%9B%B8%E5%85%B3/"><span class="card-category-list-name">&#x82F1;&#x8BED;&#x76F8;&#x5173;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E6%8B%93%E5%B1%95/%E8%B4%A2%E7%A8%8E%E7%9B%B8%E5%85%B3/"><span class="card-category-list-name">&#x8D22;&#x7A0E;&#x76F8;&#x5173;</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E6%8B%93%E5%B1%95/%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86/"><span class="card-category-list-name">&#x9879;&#x76EE;&#x7BA1;&#x7406;</span><span class="card-category-list-count">1</span></a></li></ul></li><li class="card-category-list-item parent"><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/"><span class="card-category-list-name">AI-X&#x8FD0;&#x7EF4;</span><span class="card-category-list-count">25</span><i class="fas fa-caret-left expand"></i></a><ul class="card-category-list child"><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/Linux-Unix-%E5%BC%80%E6%BA%90%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">Linux/Unix/&#x5F00;&#x6E90;&#x6280;&#x672F;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/%E5%AE%B9%E5%99%A8-%E8%99%9A%E6%8B%9F%E5%8C%96-%E4%BA%91%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x5BB9;&#x5668;/&#x865A;&#x62DF;&#x5316;/&#x4E91;&#x6280;&#x672F;</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/%E5%BE%AE%E8%BD%AF%E6%8A%80%E6%9C%AF-%E7%BB%88%E7%AB%AF%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x5FAE;&#x8F6F;&#x6280;&#x672F;/&#x7EC8;&#x7AEF;&#x6280;&#x672F;</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86-%E5%AD%98%E5%82%A8%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">&#x6570;&#x636E;&#x5904;&#x7406;/&#x5B58;&#x50A8;&#x6280;&#x672F;</span><span class="card-category-list-count">6</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/%E7%BD%91%E7%BB%9C%E6%8A%80%E6%9C%AF-%E8%BD%AF%E4%BB%B6%E5%AE%9A%E4%B9%89/"><span class="card-category-list-name">&#x7F51;&#x7EDC;&#x6280;&#x672F;/&#x8F6F;&#x4EF6;&#x5B9A;&#x4E49;</span><span class="card-category-list-count">9</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-X%E8%BF%90%E7%BB%B4/%E8%AF%AD%E9%9F%B3%E7%94%B5%E8%AF%9D-%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE/"><span class="card-category-list-name">&#x8BED;&#x97F3;&#x7535;&#x8BDD;/&#x89C6;&#x9891;&#x4F1A;&#x8BAE;</span><span class="card-category-list-count">2</span></a></li></ul></li>
+          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>&#x6807;&#x7B7E;</span></div><div class="card-tag-cloud"><a href="/tags/%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4/" style="font-size: 1.1em; color: #999">&#x6545;&#x969C;&#x6392;&#x9664;</a> <a href="/tags/%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE/" style="font-size: 1.1em; color: #999">&#x89C6;&#x9891;&#x4F1A;&#x8BAE;</a> <a href="/tags/lsscsi/" style="font-size: 1.1em; color: #999">lsscsi</a> <a href="/tags/Authentication/" style="font-size: 1.1em; color: #999">Authentication</a> <a href="/tags/%E5%9D%87%E6%96%B9%E5%B7%AE%E5%87%BD%E6%95%B0/" style="font-size: 1.1em; color: #999">&#x5747;&#x65B9;&#x5DEE;&#x51FD;&#x6570;</a> <a href="/tags/Anaconda/" style="font-size: 1.1em; color: #999">Anaconda</a> <a href="/tags/awk/" style="font-size: 1.1em; color: #999">awk</a> <a href="/tags/%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0/" style="font-size: 1.1em; color: #999">&#x6FC0;&#x6D3B;&#x51FD;&#x6570;</a> <a href="/tags/%E6%B7%B1%E5%BA%A6%E4%BF%A1%E5%BF%B5%E7%BD%91%E7%BB%9C/" style="font-size: 1.1em; color: #999">&#x6DF1;&#x5EA6;&#x4FE1;&#x5FF5;&#x7F51;&#x7EDC;</a> <a href="/tags/%E5%AD%98%E5%82%A8%E5%BC%95%E6%93%8E/" style="font-size: 1.1em; color: #999">&#x5B58;&#x50A8;&#x5F15;&#x64CE;</a> <a href="/tags/%E8%AF%84%E4%BC%B0%E6%8C%87%E6%A0%87/" style="font-size: 1.1em; color: #999">&#x8BC4;&#x4F30;&#x6307;&#x6807;</a> <a href="/tags/%E5%8D%8A%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0/" style="font-size: 1.1em; color: #999">&#x534A;&#x76D1;&#x7763;&#x5B66;&#x4E60;</a> <a href="/tags/Postman/" style="font-size: 1.1em; color: #999">Postman</a> <a href="/tags/%E5%A2%9E%E5%80%BC%E7%A8%8E/" style="font-size: 1.1em; color: #999">&#x589E;&#x503C;&#x7A0E;</a> <a href="/tags/%E6%A8%A1%E5%9E%8B/" style="font-size: 1.1em; color: #999">&#x6A21;&#x578B;</a> <a href="/tags/Flink/" style="font-size: 1.1em; color: #999">Flink</a> <a href="/tags/Neo4j/" style="font-size: 1.1em; color: #999">Neo4j</a> <a href="/tags/%E5%BC%A0%E9%87%8F/" style="font-size: 1.1em; color: #999">&#x5F20;&#x91CF;</a> <a href="/tags/WLAN/" style="font-size: 1.1em; color: #999">WLAN</a> <a href="/tags/sed/" style="font-size: 1.1em; color: #999">sed</a> <a href="/tags/SSL%E8%AF%81%E4%B9%A6/" style="font-size: 1.5em; color: #99a9bf">SSL&#x8BC1;&#x4E66;</a> <a href="/tags/lspci/" style="font-size: 1.1em; color: #999">lspci</a> <a href="/tags/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/" style="font-size: 1.1em; color: #999">&#x7F51;&#x7EDC;&#x5B89;&#x5168;</a> <a href="/tags/%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1/" style="font-size: 1.1em; color: #999">&#x77E5;&#x8BC6;&#x56FE;&#x8C31;</a> <a href="/tags/conda/" style="font-size: 1.1em; color: #999">conda</a> <a href="/tags/%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86/" style="font-size: 1.1em; color: #999">&#x9879;&#x76EE;&#x7BA1;&#x7406;</a> <a href="/tags/Computer-english/" style="font-size: 1.1em; color: #999">Computer english</a> <a href="/tags/Abstract/" style="font-size: 1.1em; color: #999">Abstract</a> <a href="/tags/IGRP/" style="font-size: 1.1em; color: #999">IGRP</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" style="font-size: 1.1em; color: #999">&#x6570;&#x636E;&#x7ED3;&#x6784;</a> <a href="/tags/CERTIFICATE/" style="font-size: 1.1em; color: #999">CERTIFICATE</a> <a href="/tags/CUDA/" style="font-size: 1.1em; color: #999">CUDA</a> <a href="/tags/Kafak/" style="font-size: 1.1em; color: #999">Kafak</a> <a href="/tags/CNN/" style="font-size: 1.1em; color: #999">CNN</a> <a href="/tags/SSO/" style="font-size: 1.1em; color: #999">SSO</a> <a href="/tags/Symantec/" style="font-size: 1.1em; color: #999">Symantec</a> <a href="/tags/vCenter/" style="font-size: 1.1em; color: #999">vCenter</a> <a href="/tags/Tanh/" style="font-size: 1.1em; color: #999">Tanh</a> <a href="/tags/MAC-in-UDP/" style="font-size: 1.1em; color: #999">MAC-in-UDP</a> <a href="/tags/Object/" style="font-size: 1.1em; color: #999">Object</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline">
+      <i class="fas fa-archive"></i>
+      <span>&#x5F52;&#x6863;</span>
+      
+    </div>
+    <ul class="card-archive-list">
+  
+      <li class="card-archive-list-item">
+        <a class="card-archive-list-link" href="/archives/2024/12/">
+          <span class="card-archive-list-date">&#x5341;&#x4E8C;&#x6708; 2024</span>
+          <span class="card-archive-list-count">39</span>
+        </a>
+      </li>
+    
+      <li class="card-archive-list-item">
+        <a class="card-archive-list-link" href="/archives/2024/11/">
+          <span class="card-archive-list-date">&#x5341;&#x4E00;&#x6708; 2024</span>
+          <span class="card-archive-list-count">40</span>
+        </a>
+      </li>
+    </ul></div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>&#x7F51;&#x7AD9;&#x4FE1;&#x606F;</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">&#x6587;&#x7AE0;&#x6570;&#x76EE; :</div><div class="item-count">79</div></div><div class="webinfo-item"><div class="item-name">&#x672C;&#x7AD9;&#x603B;&#x5B57;&#x6570; :</div><div class="item-count">136.1k</div></div><div class="webinfo-item"><div class="item-name">&#x672C;&#x7AD9;&#x8BBF;&#x5BA2;&#x6570; :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">&#x672C;&#x7AD9;&#x603B;&#x6D4F;&#x89C8;&#x91CF; :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">&#x6700;&#x540E;&#x66F4;&#x65B0;&#x65F6;&#x95F4; :</div><div class="item-count" id="last-push-date" data-lastpushdate="2024-12-21T08:28:45.036Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer" style="background-image: url(/img/background.jpg);"><div id="footer-wrap"><div class="copyright">&#xA9;2019 - 2024 By AI-X</div><div class="framework-info"><span>&#x6846;&#x67B6; </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>&#x4E3B;&#x9898; </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, Welcome to AI-X! <a href="https://WWW.AI-X.CO.UK/">&#x5728;&#x79EF;&#x7D2F;&#x4E2D;&#x6210;&#x957F;</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="hide-aside-btn" type="button" title="&#x5355;&#x680F;&#x548C;&#x53CC;&#x680F;&#x5207;&#x6362;"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="go-up" type="button" title="&#x56DE;&#x5230;&#x9876;&#x90E8;"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script>(() => {
+  const panguFn = () => {
+    if (typeof pangu === 'object') pangu.autoSpacingPage()
+    else {
+      btf.getScript('https://cdn.jsdelivr.net/npm/pangu/dist/browser/pangu.min.js')
+        .then(() => {
+          pangu.autoSpacingPage()
+        })
+    }
+  }
+
+  const panguInit = () => {
+    if (false){
+      GLOBAL_CONFIG_SITE.isPost && panguFn()
+    } else {
+      panguFn()
+    }
+  }
+
+  btf.addGlobalFn('pjaxComplete', panguInit, 'pangu')
+  document.addEventListener('DOMContentLoaded', panguInit)
+})()</script><div class="js-pjax"></div><script>window.newestComments = {
+  changeContent: content => {
+    if (content === '') return content
+
+    content = content.replace(/<img.*?src="(.*?)"?[^\>]+>/ig, '[图片]') // replace image link
+    content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[链接]') // replace url
+    content = content.replace(/<pre><code>.*?<\/pre>/gi, '[代码]') // replace code
+    content = content.replace(/<code>.*?<\/code>/gi, '[代码]') // replace code      
+    content = content.replace(/<[^>]+>/g, "") // remove html tag
+
+    if (content.length > 150) {
+      content = content.substring(0, 150) + '...'
+    }
+    return content
+  },
+
+  generateHtml: (array, ele) => {
+    let result = ''
+
+    if (array.length) {
+      for (let i = 0; i < array.length; i++) {
+        result += '<div class="aside-list-item">'
+
+        if (true && array[i].avatar) {
+          const imgAttr = 'src'
+          result += `<a href="${array[i].url}" class="thumbnail"><img ${imgAttr}="${array[i].avatar}" alt="${array[i].nick}"></a>`
+        }
+
+        result += `<div class="content">
+        <a class="comment" href="${array[i].url}" title="${array[i].content}">${array[i].content}</a>
+        <div class="name"><span>${array[i].nick} / </span><time datetime="${array[i].date}">${btf.diffDate(array[i].date, true)}</time></div>
+        </div></div>`
+      }
+    } else {
+      result += '暂无评论'
+    }
+
+    ele.innerHTML = result
+    window.lazyLoadInstance && window.lazyLoadInstance.update()
+    window.pjax && window.pjax.refresh(ele)
+  },
+
+  newestCommentInit: (name, getComment) => {
+    const $dom = document.querySelector('#card-newest-comments .aside-list')
+    if ($dom) {
+      const data = btf.saveToLocal.get(name)
+      if (data) {
+        newestComments.generateHtml(JSON.parse(data), $dom)
+      } else {
+        getComment($dom)
+      }
+    }
+  },
+
+  run: (name, getComment) => {
+    newestComments.newestCommentInit(name, getComment)
+    btf.addGlobalFn('pjaxComplete', () => newestComments.newestCommentInit(name, getComment), name)
+  }
+}</script><script>window.addEventListener('load', () => {
+  const keyName = 'github-newest-comments'
+  const { changeContent, generateHtml, run } = window.newestComments
+
+  const findTrueUrl = (array, ele) => {
+    Promise.all(array.map(item =>
+      fetch(item.url).then(resp => resp.json()).then(data => {
+        let urlArray = data.body ? data.body.match(/(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?/ig) : []
+        if (!Array.isArray(urlArray) || urlArray.length === 0) {
+          urlArray = [`${data.html_url}`]
+        }
+        if (data.user.login === 'utterances-bot') {
+          return urlArray.pop()
+        } else {
+          return urlArray.shift()
+        }
+      })
+    )).then(res => {
+        array = array.map((i,index)=> {
+          return {
+            ...i,
+            url: res[index]
+          }
+        })
+
+        btf.saveToLocal.set(keyName, JSON.stringify(array), 10/(60*24))
+        generateHtml(array, ele)
+    });
+  }
+
+  const getComment = ele => {
+    fetch('https://api.github.com/repos/ukhxl/ukhxl.github.io/issues/comments?sort=updated&direction=desc&per_page=6&page=1',{
+      "headers": {
+        Accept: 'application/vnd.github.v3.html+json'
+      }
+    })
+      .then(response => response.json())
+      .then(data => {
+        const githubArray = data.map(item => {
+          return {
+            'avatar': item.user.avatar_url,
+            'content': changeContent(item.body_html || item.body),
+            'nick': item.user.login,
+            'url': item.issue_url,
+            'date': item.updated_at
+          }
+        })
+        findTrueUrl(githubArray, ele)
+      }).catch(e => {
+        console.error(e)
+        ele.textContent= "无法获取评论，请确认相关配置是否正确"
+      })
+  }
+  run(keyName, getComment)
+})</script><script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script><script src="https://ai.tianli0.top/static/public/tianli_gpt.min.js"></script><script src="/js/customall.js"></script><script id="canvas_nest" defer="defer" color="0,0,255" opacity="0.7" zindex="-1" count="99" mobile="false" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc/dist/canvas-nest.min.js"></script><script src="https://cdn.jsdelivr.net/npm/pjax/pjax.min.js"></script><script>(() => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => fn())
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      pjax.loadUrl('/404.html')
+    }
+  })
+})()</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">&#x641C;&#x7D22;</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  &#x6570;&#x636E;&#x52A0;&#x8F7D;&#x4E2D;</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="&#x641C;&#x7D22;&#x6587;&#x7AE0;" type="text"></div></div><hr><div id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div><!-- hexo injector body_end start --><script data-pjax>
+  function butterfly_swiper_injector_config(){
+    var parent_div_git = document.getElementById('recent-posts');
+    var item_html = '<div class="recent-post-item" style="height: auto;width: 100%"><div class="blog-slider swiper-container-fade swiper-container-horizontal" id="swiper_container"><div class="blog-slider__wrp swiper-wrapper" style="transition-duration: 0ms;"><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/a69933de.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-12-05</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/a69933de.html&quot;);" href="javascript:void(0);" alt="">Java编程之Java Class对象与反射技术</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/a69933de.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/cb9f8d70.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-12-01</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/cb9f8d70.html&quot;);" href="javascript:void(0);" alt="">常见WEB身份验证与授权机制</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/cb9f8d70.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/f8303065.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/VPNtypes.JPG" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-05</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/f8303065.html&quot;);" href="javascript:void(0);" alt="">华为路由器IPSecVPN配置</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/f8303065.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/e8d6f13f.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-12-17</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/e8d6f13f.html&quot;);" href="javascript:void(0);" alt="">【转载】智能后端与架构知识图谱技术</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/e8d6f13f.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/837b6442.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-12-02</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/837b6442.html&quot;);" href="javascript:void(0);" alt="">Transformers之Attention注意力机制</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/837b6442.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/ec9368c4.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-29</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/ec9368c4.html&quot;);" href="javascript:void(0);" alt="">英语单词归类记忆</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/ec9368c4.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/d94b3039.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-neuralnetwork.webp" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-16</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/d94b3039.html&quot;);" href="javascript:void(0);" alt="">神经网络技术</a><div class="blog-slider__text">这篇文章介绍了神经网络技术，包括神经网络概念与术语，感知机与神经元，前馈神经网络，卷积神经网络，循环神经网络，深度信念网络，以及生成对抗网络。</div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/d94b3039.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/e25c34b.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-23</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/e25c34b.html&quot;);" href="javascript:void(0);" alt="">标点符号的英文说法</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/e25c34b.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/47c84bfb.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-machinelearning.jpg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-16</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/47c84bfb.html&quot;);" href="javascript:void(0);" alt="">机器学习技术的关键算法</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/47c84bfb.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/1787a560.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-ciscoesa.png" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-12</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/1787a560.html&quot;);" href="javascript:void(0);" alt="">思科邮件网关ESA策略配置</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/1787a560.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/975fcf41.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/defaultcover-top.jpeg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-12-04</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/975fcf41.html&quot;);" href="javascript:void(0);" alt="">思科ISE身份服务引擎-认证与授权系统</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/975fcf41.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/5bd5b09b.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-xca.jpg" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-05</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/5bd5b09b.html&quot;);" href="javascript:void(0);" alt="">XCA密钥及证书管理工具</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/5bd5b09b.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/d48d8e79.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-tensor-graph.png" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-16</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/d48d8e79.html&quot;);" href="javascript:void(0);" alt="">TensorFlow技术</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/d48d8e79.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/bba57572.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/ssl-certificate.png" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-05</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/bba57572.html&quot;);" href="javascript:void(0);" alt="">SSL安全证书</a><div class="blog-slider__text">再怎么看我也不知道怎么描述它的啦！</div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/bba57572.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/eca4c864.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-virtual-history.png" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-15</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/eca4c864.html&quot;);" href="javascript:void(0);" alt="">Kubernetes容器编排及虚拟化技术</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/eca4c864.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div><div class="blog-slider__item swiper-slide" style="width: 750px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;"><a class="blog-slider__img" onclick="pjax.loadUrl(&quot;posts/6fad9699.html&quot;);" href="javascript:void(0);" alt=""><img width="48" height="48" src="/img/cover-gitversion.png" alt="" onerror="this.src=https://unpkg.zhimg.com/akilar-candyassets/image/loading.gif; this.onerror = null;"/></a><div class="blog-slider__content"><span class="blog-slider__code">2024-11-12</span><a class="blog-slider__title" onclick="pjax.loadUrl(&quot;posts/6fad9699.html&quot;);" href="javascript:void(0);" alt="">Git版本控制主分原理</a><div class="blog-slider__text"> </div><a class="blog-slider__button" onclick="pjax.loadUrl(&quot;posts/6fad9699.html&quot;);" href="javascript:void(0);" alt="">详情       </a></div></div></div><div class="blog-slider__pagination swiper-pagination-clickable swiper-pagination-bullets"></div></div></div>';
+    console.log('已挂载butterfly_swiper')
+    parent_div_git.insertAdjacentHTML("afterbegin",item_html)
+    }
+  var elist = 'undefined'.split(',');
+  var cpage = location.pathname;
+  var epage = 'all';
+  var flag = 0;
+
+  for (var i=0;i<elist.length;i++){
+    if (cpage.includes(elist[i])){
+      flag++;
+    }
+  }
+
+  if ((epage ==='all')&&(flag == 0)){
+    butterfly_swiper_injector_config();
+  }
+  else if (epage === cpage){
+    butterfly_swiper_injector_config();
+  }
+  </script><script defer src="https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper.min.js"></script><script defer data-pjax src="https://npm.elemecdn.com/hexo-butterfly-swiper/lib/swiper_init.js"></script>
+  <script data-pjax src="https://cdn-js.moeworld.top/gh/Zfour/hexo-github-calendar@1.16/hexo_githubcalendar.js"></script>
+  <script data-pjax>
+        function GithubCalendarConfig(){
+            var git_githubapiurl ="https://calendar.qianxu.run/api?user=ukhxl";
+            var git_color =['#ebedf0', '#fdcdec', '#fc9bd9', '#fa6ac5', '#f838b2', '#f5089f', '#c4067e', '#92055e', '#540336', '#48022f', '#30021f'];
+            var git_user ="ukhxl";
+            var parent_div_git = document.getElementById('recent-posts');
+            var git_div_html = '<div class="recent-post-item" style="width:100%;height:auto;padding:10px;"><div id="github_loading" style="width:10%;height:100%;margin:0 auto;display: block"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 50 50" style="enable-background:new 0 0 50 50" xml:space="preserve"><path fill="#d0d0d0" d="M25.251,6.461c-10.318,0-18.683,8.365-18.683,18.683h4.068c0-8.071,6.543-14.615,14.615-14.615V6.461z" transform="rotate(275.098 25 25)"><animateTransform attributeType="xml" attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="0.6s" repeatCount="indefinite"></animateTransform></path></svg></div><div id="github_container"></div></div>';
+            if(parent_div_git && location.pathname =='/'){
+                console.log("已挂载hexo-github-calendar https://github.com/Barry-Flynn/hexo-github-calendar");
+                // parent_div_git.innerHTML=git_div_html+parent_div_git.innerHTML // 无报错，但不影响使用(支持pjax跳转)
+                parent_div_git.insertAdjacentHTML("afterbegin",git_div_html) // 有报错，但不影响使用(支持pjax跳转)
+            };
+            GithubCalendar(git_githubapiurl,git_color,git_user)
+        }
+        if(document.getElementById('recent-posts')){
+            GithubCalendarConfig()
+        }
+    </script>
+    <style>#github_container{min-height:280px}@media screen and (max-width:650px) {#github_container{background-image:;min-height:0px}}</style>
+    <style></style><!-- hexo injector body_end end --></body></html>

@@ -1,17 +1,18 @@
 ---
 title: Transformers之Attention注意力机制
-date: 2024-12-02T22:29:33+00:00
 tags:
- - Attention
- - 注意力机制
-description: " "
+  - Attention
+  - 注意力机制
+description: ' '
 categories:
- - AI-X开发
- - AI大模型
+  - AI-X开发
+  - AI大模型
 swiper_index: 11
-sticky: 
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 837b6442
+date: 2024-12-02 22:29:33
+sticky:
 ---
   
 # Transformers架构的两个核心元素：自注意力机制和前馈神经网络。

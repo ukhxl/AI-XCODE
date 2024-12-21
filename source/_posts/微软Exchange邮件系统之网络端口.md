@@ -1,17 +1,18 @@
 ---
 title: 微软Exchange邮件系统之网络端口
-date: 2024-12-03T21:14:15+00:00
 tags:
- - Exchange
- - 邮件系统
-description: " "
+  - Exchange
+  - 邮件系统
+description: ' '
 categories:
- - AI-X运维
- - 微软技术/终端技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 微软技术/终端技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: ed677407
+date: 2024-12-03 21:14:15
+swiper_index:
+sticky:
 ---
 # Exchange DAG集群中，邮件服务器之间的通信端口
 

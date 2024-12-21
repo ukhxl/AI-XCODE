@@ -1,16 +1,17 @@
 ---
 title: AI大模型技术
-date: 2024-11-20T08:33:23+00:00
 tags:
- - AI大模型
- - 大语言模型
-description: " "
+  - AI大模型
+  - 大语言模型
+description: ' '
 categories:
- - AI-X开发
- - AI大模型
-swiper_index: 
+  - AI-X开发
+  - AI大模型
 top_img: /img/background.jpg
 cover: /img/cover-aibigmodels.png
+abbrlink: 6c3ead09
+date: 2024-11-20 08:33:23
+swiper_index:
 ---
 >NLP自然语言处理，是人工智能领域的一个分支，是一种学科/应用领域。而LLM大型语言模型，是NLP领域中的一种特定类型的语言模型，是指一个广泛的分类，涵盖了所有使用大量数据进行训练的、能够处理和生成自然语言的AI模型。而GPT是这一类模型中的一个特定例子，是LLM的一种实现，通过海量数据训练的深度学习模型，能够识别人的语言、执行语言类任务，并拥有大量参数。它使用Transformer架构，并通过大规模的预训练，学习语言的模式和结构；ChatGPT则是基于这些内容而实现出来供我们使用的产品。
 

@@ -1,17 +1,18 @@
 ---
 title: Java编程之Java注解技术
-date: 2024-12-04T21:42:39+00:00
 tags:
- - JAVA
- - JAVA注解
-description: " "
+  - JAVA
+  - JAVA注解
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: e8b621a5
+date: 2024-12-04 21:42:39
+swiper_index:
+sticky:
 ---
 # 什么是JAVA注解？
 我们学习注解的第一步，首先就是先从最基本的开始，看看注解到底是什么？

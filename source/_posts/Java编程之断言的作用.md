@@ -1,18 +1,19 @@
 ---
 title: Java编程之断言的作用
-date: 2024-12-15T18:14:19+00:00
 tags:
- - JAVA
- - Assert
- - 断言
-description: " "
+  - JAVA
+  - Assert
+  - 断言
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 7286031d
+date: 2024-12-15 18:14:19
+swiper_index:
+sticky:
 ---
 # 断言的作用
 断言，即「十分肯定地说」。程序运行至某处，断言一个条件 —— 如果该条件不成立，立刻抛出异常。

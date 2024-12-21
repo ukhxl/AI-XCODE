@@ -1,20 +1,21 @@
 ---
 title: 实时大数据处理Storm、Kafka、Flume和Flink的结合项目
-date: 2024-12-08T16:45:08+00:00
 tags:
- - Storm
- - Kafak
- - Zookeeper
- - Flume
- - Flink
-description: " "
+  - Storm
+  - Kafak
+  - Zookeeper
+  - Flume
+  - Flink
+description: ' '
 categories:
- - AI-X运维
- - 数据处理/存储技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 数据处理/存储技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 5d5d5dcc
+date: 2024-12-08 16:45:08
+swiper_index:
+sticky:
 ---
 # 实时计算框架概述
 

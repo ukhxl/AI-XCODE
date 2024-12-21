@@ -1,17 +1,18 @@
 ---
 title: Java编程之字节码文件结构
-date: 2024-12-14T09:29:55+00:00
 tags:
- - JAVA字节码
- - class文件
-description: " "
+  - JAVA字节码
+  - class文件
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/cover-java-virtual-machine-class-1001.png
 cover: /img/cover-java-virtual-machine-class-1001.png
+abbrlink: e730d627
+date: 2024-12-14 09:29:55
+swiper_index:
+sticky:
 ---
 # 一、什么是字节码
 

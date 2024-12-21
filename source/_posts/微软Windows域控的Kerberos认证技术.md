@@ -1,20 +1,21 @@
 ---
 title: 微软Windows域控的Kerberos认证技术
-date: 2024-12-09T19:51:34+00:00
 tags:
- - Kerberos
- - windows
- - Authentication
- - Authorization
- - Accounting
-description: " "
+  - Kerberos
+  - windows
+  - Authentication
+  - Authorization
+  - Accounting
+description: ' '
 categories:
- - AI-X安全
- - 安全相关
-swiper_index: 
-sticky: 
+  - AI-X安全
+  - 安全相关
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 59ac274e
+date: 2024-12-09 19:51:34
+swiper_index:
+sticky:
 ---
 # 一、Kerberos概述
 

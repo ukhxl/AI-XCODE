@@ -1,18 +1,19 @@
 ---
 title: 常见的网络抓包工具-tcpdump使用
-date: 2024-12-20T11:46:47+00:00
 tags:
- - 运维工具
- - tcpdump
- - 抓包工具
-description: " "
+  - 运维工具
+  - tcpdump
+  - 抓包工具
+description: ' '
 categories:
- - AI-X运维
- - 网络技术/软件定义
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 网络技术/软件定义
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: de813255
+date: 2024-12-20 11:46:47
+swiper_index:
+sticky:
 ---
 
 tcpdump 是分析网络和排查网络问题的一个很好用的工具，它通过抓取数据包，显示网络的实时情况，并将结果输出到**标准输出（STDOUT）**上，也可以**存储在文件中**。关于它的具体使用，它有很多可用的选项，本文我们介绍关于此命令常用的几个核心选项。

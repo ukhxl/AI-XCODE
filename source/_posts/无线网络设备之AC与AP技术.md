@@ -1,20 +1,21 @@
 ---
 title: 无线网络设备之AC与AP技术
-date: 2024-12-15T11:54:03+00:00
 tags:
- - WIFI
- - Wireless
- - WLAN
- - AC
- - AP
-description: " "
+  - WIFI
+  - Wireless
+  - WLAN
+  - AC
+  - AP
+description: ' '
 categories:
- - AI-X运维
- - 网络技术/软件定义
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 网络技术/软件定义
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: bb02f0f2
+date: 2024-12-15 11:54:03
+swiper_index:
+sticky:
 ---
 # 无线接入点（AP）和无线接入控制器（AC）
 

@@ -1,17 +1,18 @@
 ---
 title: Java编程之Java Class对象与反射技术
-date: 2024-12-05T20:59:46+00:00
 tags:
- - Class对象
- - Java反射
-description: " "
+  - Class对象
+  - Java反射
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
+  - AI-X开发
+  - 编程开发
 swiper_index: 12
 sticky: 1
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: a69933de
+date: 2024-12-05 20:59:46
 ---
 
 >入门java不久，看代码经常会看到类名加.class，Class这样的用法，甚是不惑。查找资料学习，总结一下自己的理解，囊括了我最近几乎所有的疑问。首先，要明确，在java的世界中，一切皆是对象，java中的对象可以分为两种对象：Class对象和实例对象。那么，我们围绕以下几方面来解读Class对象。

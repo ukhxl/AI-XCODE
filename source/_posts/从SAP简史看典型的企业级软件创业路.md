@@ -1,17 +1,18 @@
 ---
 title: 从SAP简史看典型的企业级软件创业路
-date: 2024-11-28T17:50:33.446+00:00
-tags: 
- - SAP
- - ERP
- - HANA
-description: " "
-categories: 
- - AI-X拓展
- - 财税相关
-swiper_index: 
+tags:
+  - SAP
+  - ERP
+  - HANA
+description: ' '
+categories:
+  - AI-X拓展
+  - 财税相关
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: e932af30
+date: 2024-11-28 17:50:33
+swiper_index:
 ---
 2019年以来，企业级软件及服务的创新创业就在中国市场引发了广泛关注。特别是2020年一场疫情以来，更将企业的业务流程推向了全面的在线化，这为发展新一代企业级软件提供了巨大的历史机遇。然而，在历史机遇面前又该如何正确把握企业级软件的创业过程？中国是否能诞生自己的SAP、Oracle、IBM等企业级软件巨头？
 

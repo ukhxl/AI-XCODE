@@ -1,16 +1,17 @@
 ---
 title: SD-WAN技术
-date: 2024-11-24T02:20:54+00:00
 tags:
- - SD-WAN
- - 软件定义技术
-description: " "
+  - SD-WAN
+  - 软件定义技术
+description: ' '
 categories:
- - AI-X运维
- - 网络技术/软件定义
-swiper_index: 
+  - AI-X运维
+  - 网络技术/软件定义
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: ebd27d9c
+date: 2024-11-24 02:20:54
+swiper_index:
 ---
 # SD-WAN(软件定义广域网)
 SD-WAN(软件定义广域网)是一种新型的网络架构，属于规范应用，可以通过使用云计算、虚拟化 技术等方式，为企业提供更加高效、可靠和灵活的网络连接。

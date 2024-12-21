@@ -1,18 +1,19 @@
 ---
 title: Linux 常用命令及工具技术 (3) - iptables防火墙技术
-date: 2024-12-11T20:54:27+00:00
 tags:
- - iptables
- - 防火墙
- - Linux
-description: " "
+  - iptables
+  - 防火墙
+  - Linux
+description: ' '
 categories:
- - AI-X运维
- - Linux/Unix/开源技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - Linux/Unix/开源技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: c8b1b1ad
+date: 2024-12-11 20:54:27
+swiper_index:
+sticky:
 ---
 # Linux下的iptables防火墙技术
 

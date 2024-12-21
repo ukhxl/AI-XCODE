@@ -1,16 +1,17 @@
 ---
 title: Git版本控制主分原理
-date: 2024-11-12 06:43:06
 tags:
- - git
- - version control
-description: " "
+  - git
+  - version control
+description: ' '
 categories:
- - AI-X建站
- - 版本控制
+  - AI-X建站
+  - 版本控制
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-gitversion.png
+abbrlink: 6fad9699
+date: 2024-11-12 06:43:06
 ---
 文章内容转载于git-scm. 
 

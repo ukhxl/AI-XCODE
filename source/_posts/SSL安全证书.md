@@ -1,16 +1,17 @@
 ---
 title: SSL安全证书
-date: 2024-11-05 20:10:50
 tags:
- - SSL证书
- - openssl
- - xca证书工具
+  - SSL证书
+  - openssl
+  - xca证书工具
 categories:
- - AI-X安全
- - SSL证书安全
+  - AI-X安全
+  - SSL证书安全
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/ssl-certificate.png
+abbrlink: bba57572
+date: 2024-11-05 20:10:50
 ---
 # Exchange邮件服务器证书
 

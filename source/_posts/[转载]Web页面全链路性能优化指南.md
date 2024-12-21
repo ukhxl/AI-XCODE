@@ -1,17 +1,18 @@
 ---
 title: Web页面全链路性能优化指南
-date: 2024-11-30T15:44:42+00:00
 tags:
- - WEB性能优化
- - 浏览器
-description: " "
+  - WEB性能优化
+  - 浏览器
+description: ' '
 categories:
- - AI-X建站
- - 浏览器技术
-swiper_index: 
-sticky: 
+  - AI-X建站
+  - 浏览器技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: b74a6a9
+date: 2024-11-30 15:44:42
+swiper_index:
+sticky:
 ---
 >性能优化不单指优化一个页面的打开速度，在开发环境将一个项目的启动时间缩短使开发体验更好也属于性能优化，大文件上传时为其添加分片上传、断点续传也属于性能优化。在项目开发以及用户使用的过程中，能够让任何一个链路快一点，都可以被叫做性能优化。
 

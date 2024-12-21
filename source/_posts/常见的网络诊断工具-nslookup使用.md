@@ -1,18 +1,19 @@
 ---
 title: 常见的网络诊断工具-nslookup使用
-date: 2024-12-10T11:12:49+00:00
 tags:
- - 运维工具
- - nslookup
- - DNS
-description: " "
+  - 运维工具
+  - nslookup
+  - DNS
+description: ' '
 categories:
- - AI-X运维
- - 网络技术/软件定义
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 网络技术/软件定义
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 39a31504
+date: 2024-12-10 11:12:49
+swiper_index:
+sticky:
 ---
 # nslookup命令详解：nslookup是一种网络管理命令行工具 
 ## Nslookup命令

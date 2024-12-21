@@ -2,10 +2,13 @@
 title: MacOS下安装Hexo的图形化文章管理工具
 date: 2024-11-05 20:10:50
 categories:
- - AI-X建站
- - Hexo技术
+  - AI-X建站
+  - Hexo技术
 top_img: /img/background.jpg
 cover: /img/cover-HEXON-LOGO.png
+tags:
+  - AI-X建站
+  - Hexo技术
 ---
 
 #Hexon是针对Hexo的一款图形化界面和文章管理工具

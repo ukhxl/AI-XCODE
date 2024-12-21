@@ -1,19 +1,20 @@
 ---
 title: Kubernetes容器故障排除思路分析
-date: 2024-12-09T22:10:02+00:00
 tags:
- - Kebernetes
- - K8s
- - 故障排除
- - Troubleshooting
-description: " "
+  - Kebernetes
+  - K8s
+  - 故障排除
+  - Troubleshooting
+description: ' '
 categories:
- - AI-X运维
- - 容器/虚拟化/云技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 容器/虚拟化/云技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: c0ba9542
+date: 2024-12-09 22:10:02
+swiper_index:
+sticky:
 ---
 # kubernetes(k8s) 故障排除
 

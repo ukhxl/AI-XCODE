@@ -1,19 +1,20 @@
 ---
 title: SpringBoot技术及启动过程
-date: 2024-12-12T20:59:16+00:00
 tags:
- - JAVA
- - SpringBoot
- - SpringApplication
- - ApplicationContext
-description: " "
+  - JAVA
+  - SpringBoot
+  - SpringApplication
+  - ApplicationContext
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 74ab044b
+date: 2024-12-12 20:59:16
+swiper_index:
+sticky:
 ---
 # 什么是Spring Boot?
 

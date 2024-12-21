@@ -1,17 +1,18 @@
 ---
 title: 分段路由Segment Routing技术
-date: 2024-12-03T20:46:35+00:00
 tags:
- - Segment Routing
- - 分段路由
-description: " "
+  - Segment Routing
+  - 分段路由
+description: ' '
 categories:
- - AI-X运维
- - 网络技术/软件定义
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 网络技术/软件定义
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: e5249c96
+date: 2024-12-03 20:46:35
+swiper_index:
+sticky:
 ---
 ![alt text](<分段路由Segment Routing技术/1717137974310670.png>)
 

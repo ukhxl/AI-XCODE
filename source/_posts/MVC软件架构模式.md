@@ -1,16 +1,17 @@
 ---
 title: MVC、MVP、MVVM、MVVM-C和VIPER构建应用的设计模式
-date: 2024-11-21T20:21:33+00:00
 tags:
- - MVC
- - 软件架构
-description: " "
+  - MVC
+  - 软件架构
+description: ' '
 categories:
- - AI-X开发
- - 架构/框架技术
-swiper_index: 
+  - AI-X开发
+  - 架构/框架技术
 top_img: /img/background.jpg
 cover: /img/cover-mvcarch.png
+abbrlink: b83094c1
+date: 2024-11-21 20:21:33
+swiper_index:
 ---
 # MVC、MVP、MVVM、MVVM-C和VIPER架构模式是用于构建应用程序的几种流行设计模式。
 

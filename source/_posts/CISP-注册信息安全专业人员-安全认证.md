@@ -1,17 +1,18 @@
 ---
 title: CISP-注册信息安全专业人员-安全认证
-date: 2024-11-27T21:38:35+00:00
 tags:
- - CISP
- - CISE
- - CISO
-description: " "
+  - CISP
+  - CISE
+  - CISO
+description: ' '
 categories:
- - AI-X安全
- - 安全相关
-swiper_index: 
+  - AI-X安全
+  - 安全相关
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 7d1dc8a8
+date: 2024-11-27 21:38:35
+swiper_index:
 ---
 # CISP安全认证体系
 

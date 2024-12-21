@@ -1,20 +1,21 @@
 ---
 title: Kubernetes容器扩容策略方式
-date: 2024-12-12T21:12:24+00:00
 tags:
- - Kebernetes
- - K8s
- - HPA
- - VPA
- - AutoScale
-description: " "
+  - Kebernetes
+  - K8s
+  - HPA
+  - VPA
+  - AutoScale
+description: ' '
 categories:
- - AI-X运维
- - 容器/虚拟化/云技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 容器/虚拟化/云技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 2089cfc6
+date: 2024-12-12 21:12:24
+swiper_index:
+sticky:
 ---
 
 # Kubernetes中常见的几种扩容缩容方式

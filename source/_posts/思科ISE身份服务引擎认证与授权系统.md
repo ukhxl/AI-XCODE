@@ -1,17 +1,18 @@
 ---
 title: 思科ISE身份服务引擎-认证与授权系统
-date: 2024-12-04T20:56:23+00:00
 tags:
- - ISE
- - 身份服务引擎
-description: " "
+  - ISE
+  - 身份服务引擎
+description: ' '
 categories:
- - AI-X安全
- - 安全相关
+  - AI-X安全
+  - 安全相关
 swiper_index: 10
-sticky: 
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 975fcf41
+date: 2024-12-04 20:56:23
+sticky:
 ---
 Cisco身份服务引擎（ISE）是Cisco安全产品组合的一个组成部分，是一个基于身份的网络访问控制和策略实施系统。以下是对Cisco ISE的详细介绍：
 

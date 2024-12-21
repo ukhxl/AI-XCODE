@@ -1,18 +1,19 @@
 ---
 title: Spring框架IoC注解与依赖注入技术
-date: 2024-12-15T17:53:06+00:00
 tags:
- - IoC
- - DI
- - Spring
-description: " "
+  - IoC
+  - DI
+  - Spring
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: bda79941
+date: 2024-12-15 17:53:06
+swiper_index:
+sticky:
 ---
 
 # Spring框架之IOC注解

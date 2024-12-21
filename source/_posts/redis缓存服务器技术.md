@@ -1,17 +1,18 @@
 ---
 title: redis缓存服务器技术
-date: 2024-12-11T19:52:51+00:00
 tags:
- - Redis
- - 缓存技术
-description: " "
+  - Redis
+  - 缓存技术
+description: ' '
 categories:
- - AI-X运维
- - 数据处理/存储技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 数据处理/存储技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: '92e71682'
+date: 2024-12-11 19:52:51
+swiper_index:
+sticky:
 ---
 # 🎯Redis的亮剑精神：从单兵到军团的传奇
 

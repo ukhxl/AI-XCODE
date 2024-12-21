@@ -1,20 +1,21 @@
 ---
 title: 语音电话技术之CUCM配置
-date: 2024-12-15T12:29:11+00:00
 tags:
- - 语音电话
- - CUCM
- - CISCO
- - 思科
- - 统一通信
-description: " "
+  - 语音电话
+  - CUCM
+  - CISCO
+  - 思科
+  - 统一通信
+description: ' '
 categories:
- - AI-X运维
- - 语音电话/视频会议
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 语音电话/视频会议
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: '60124993'
+date: 2024-12-15 12:29:11
+swiper_index:
+sticky:
 ---
 ![alt text](语音电话技术之CUCM配置/cisco-voice-video.avif)
 

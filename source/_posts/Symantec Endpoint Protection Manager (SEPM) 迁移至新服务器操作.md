@@ -1,17 +1,18 @@
 ---
 title: Symantec Endpoint Protection Manager (SEPM) 迁移至新服务器操作
-date: 2024-12-15T15:44:54+00:00
 tags:
- - SEPM
- - Symantec
-description: " "
+  - SEPM
+  - Symantec
+description: ' '
 categories:
- - AI-X安全
- - 安全相关
-swiper_index: 
-sticky: 
+  - AI-X安全
+  - 安全相关
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 2deec97c
+date: 2024-12-15 15:44:54
+swiper_index:
+sticky:
 ---
 >替换 SEPM 的方法将根据 SEPM 是使用 Microsoft SQL Server 数据库的站点成员还是嵌入式数据库站点而有所不同。
 >请注意，这两种方法都要求新的和现有的 SEPM 运行完全相同的 SEPM 版本。

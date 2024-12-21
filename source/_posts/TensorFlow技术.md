@@ -1,17 +1,18 @@
 ---
 title: TensorFlow技术
-date: 2024-11-16T11:21:32+00:00
 tags:
- - Tensor
- - 张量
- - Tensorflow
-description: " "
+  - Tensor
+  - 张量
+  - Tensorflow
+description: ' '
 categories:
- - AI-X开发
- - 深度学习
+  - AI-X开发
+  - 深度学习
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-tensor-graph.png
+abbrlink: d48d8e79
+date: 2024-11-16 11:21:32
 ---
 TensorFlow 是一个开源的深度学习框架，由 Google Brain 团队开发，并于 2015 年正式发布。
 TensorFlow 被广泛应用于各种深度学习任务，如图像识别、自然语言处理、语音识别等。它能够处理大规模的多维数据，并支持在多种硬件平台上运行，如 CPU、GPU 和 TPU（Tensor Processing Unit）。

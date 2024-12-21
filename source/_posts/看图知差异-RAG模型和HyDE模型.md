@@ -1,19 +1,20 @@
 ---
 title: 大语言模型优化技术之-RAG模型和HyDE模型
-date: 2024-11-27T21:21:39+00:00
 tags:
- - RAG
- - HyDE
- - 大模型
- - LLM
- - 大语言模型
-description: " "
+  - RAG
+  - HyDE
+  - 大模型
+  - LLM
+  - 大语言模型
+description: ' '
 categories:
- - AI-X开发
- - AI大模型
-swiper_index: 
+  - AI-X开发
+  - AI大模型
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: bbe00818
+date: 2024-11-27 21:21:39
+swiper_index:
 ---
 # 👋大型语言模型（LLMs）的基本工作原理
 

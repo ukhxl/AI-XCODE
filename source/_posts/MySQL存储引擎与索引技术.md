@@ -1,18 +1,19 @@
 ---
 title: MySQL存储引擎与索引技术
-date: 2024-12-19T14:19:55+00:00
 tags:
- - MySQL
- - 索引
- - 存储引擎
-description: " "
+  - MySQL
+  - 索引
+  - 存储引擎
+description: ' '
 categories:
- - AI-X运维
- - 数据处理/存储技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 数据处理/存储技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 46ae3b18
+date: 2024-12-19 14:19:55
+swiper_index:
+sticky:
 ---
 
 # 一、引言

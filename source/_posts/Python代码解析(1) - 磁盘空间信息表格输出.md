@@ -1,16 +1,17 @@
 ---
 title: Python代码解析(1) - 磁盘空间信息表格输出
-date: 2024-11-27T22:17:36+00:00
 tags:
- - Python
- - 代码解析
-description: " "
+  - Python
+  - 代码解析
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: b40778cc
+date: 2024-11-27 22:17:36
+swiper_index:
 ---
 # Linux磁盘空间信息表格输出
 这是一个获取Linux下的磁盘空间信息的脚本，通过Linux下的df命令获取到全部的磁盘空间的使用情况，然后在去掉临时空间等行的信息，只保留物理硬盘的信息。

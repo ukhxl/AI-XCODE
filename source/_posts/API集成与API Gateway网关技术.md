@@ -1,17 +1,18 @@
 ---
 title: API集成与API Gateway网关技术
-date: 2024-12-07T07:34:17+00:00
 tags:
- - API
- - API网关
-description: " "
+  - API
+  - API网关
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 602184a7
+date: 2024-12-07 07:34:17
+swiper_index:
+sticky:
 ---
 
 >关于API集成时需要考虑的关键问题清单，这些问题覆盖了技术、性能、安全性、支持和测试监控五个主要领域。

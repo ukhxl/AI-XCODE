@@ -1,16 +1,17 @@
 ---
 title: API测试工具-Postman测试与使用
-date: 2024-11-27T23:15:50+00:00
 tags:
- - Postman
- - API测试
-description: " "
+  - Postman
+  - API测试
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: '94262004'
+date: 2024-11-27 23:15:50
+swiper_index:
 ---
 
 # API测试工具POSTMAN 

@@ -1,18 +1,19 @@
 ---
 title: 大数据处理之数据管道技术-Pipeline
-date: 2024-12-07T23:05:34+00:00
 tags:
- - 大数据
- - Bigdata
- - Pipeline
-description: " "
+  - 大数据
+  - Bigdata
+  - Pipeline
+description: ' '
 categories:
- - AI-X运维
- - 数据处理/存储技术
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 数据处理/存储技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 132f47aa
+date: 2024-12-07 23:05:34
+swiper_index:
+sticky:
 ---
 # 数据管道（Data Pipeline）
 

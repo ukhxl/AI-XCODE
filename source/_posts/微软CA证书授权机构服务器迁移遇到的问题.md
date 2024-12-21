@@ -1,18 +1,19 @@
 ---
 title: 微软CA证书授权机构服务器迁移遇到的问题
-date: 2024-12-07T22:32:43+00:00
 tags:
- - 微软CA
- - CERTIFICATE
- - 证书CA
-description: " "
+  - 微软CA
+  - CERTIFICATE
+  - 证书CA
+description: ' '
 categories:
- - AI-X安全
- - SSL证书安全
-swiper_index: 
-sticky: 
+  - AI-X安全
+  - SSL证书安全
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: 6455671c
+date: 2024-12-07 22:32:43
+swiper_index:
+sticky:
 ---
 # 迁移场景
 既然迁移那么肯定有一台旧的微软CA服务器，一台新的微软CA服务器，两台服务器位于同一个微软域环境下

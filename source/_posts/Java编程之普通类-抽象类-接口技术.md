@@ -1,19 +1,20 @@
 ---
 title: Java编程之普通类-抽象类-接口技术
-date: 2024-12-15T17:35:05+00:00
 tags:
- - JAVA
- - Object
- - Abstract
- - Interface
-description: " "
+  - JAVA
+  - Object
+  - Abstract
+  - Interface
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: cec88d6c
+date: 2024-12-15 17:35:05
+swiper_index:
+sticky:
 ---
 
 >对于面向对象编程来说，抽象是它的一大特征之一。在Java中，可以通过两种形式来体现OOP的抽象：接口和抽象类。这两者有太多相似的地方，又有太多不同的地方。很多人在初学的时候会以为它们可以随意互换使用，但是实际则不然。

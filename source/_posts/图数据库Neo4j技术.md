@@ -1,16 +1,17 @@
 ---
 title: 图数据库Neo4j技术
-date: 2024-11-30T03:35:40+00:00
 tags:
- - Neo4j
- - 图数据库
-description: " "
+  - Neo4j
+  - 图数据库
+description: ' '
 categories:
- - AI-X运维
- - 数据处理/存储技术
-swiper_index: 
+  - AI-X运维
+  - 数据处理/存储技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: f79441a6
+date: 2024-11-30 03:35:40
+swiper_index:
 ---
 
 >随着互联网技术的不断发展，数据量也随之出现了爆发式增长，对于传统关系型数据库来讲在处理复杂关系数据查询的时候就会暴露出很多性能的瓶颈，而图数据库作>为一种专门用来处理各种关联数据的数据就可以很好的解决这个问题。而下面我们介绍的Neo4j数据库就是图数据库处理领域的佼佼者。  

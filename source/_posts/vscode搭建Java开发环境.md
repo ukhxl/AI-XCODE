@@ -1,20 +1,21 @@
 ---
 title: vscode搭建Java开发环境-Spring Boot项目创建、运行、调试
-date: 2024-12-14T14:09:16+00:00
 tags:
- - JAVA
- - SpringBoot
- - SpringApplication
- - ApplicationContext
- - vscode
-description: " "
+  - JAVA
+  - SpringBoot
+  - SpringApplication
+  - ApplicationContext
+  - vscode
+description: ' '
 categories:
- - AI-X开发
- - 编程开发
-swiper_index: 
-sticky: 
+  - AI-X开发
+  - 编程开发
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: f6ad1877
+date: 2024-12-14 14:09:16
+swiper_index:
+sticky:
 ---
 # VsCode搭建Java开发环境（Spring Boot项目创建、运行、调试） 
 

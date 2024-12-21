@@ -1,17 +1,18 @@
 ---
 title: Nginx特性及负载均衡模式及配置
-date: 2024-12-04T21:25:30+00:00
 tags:
- - Nginx
- - 负载均衡
-description: " "
+  - Nginx
+  - 负载均衡
+description: ' '
 categories:
- - AI-X运维
- - 网络技术/软件定义
-swiper_index: 
-sticky: 
+  - AI-X运维
+  - 网络技术/软件定义
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: a1bb3bec
+date: 2024-12-04 21:25:30
+swiper_index:
+sticky:
 ---
 # 🎯Nginx：为什么它如此受欢迎？
 

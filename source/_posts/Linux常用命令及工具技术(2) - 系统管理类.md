@@ -1,19 +1,20 @@
 ---
 title: Linux常用命令及工具技术(2) - 系统管理类
-date: 2024-11-27T22:01:44+00:00
 tags:
- - lsmod
- - lsblk
- - lsof
- - lsscsi
- - lspci
-description: " "
+  - lsmod
+  - lsblk
+  - lsof
+  - lsscsi
+  - lspci
+description: ' '
 categories:
- - AI-X运维
- - Linux/Unix/开源技术
-swiper_index: 
+  - AI-X运维
+  - Linux/Unix/开源技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
+abbrlink: a7de156e
+date: 2024-11-27 22:01:44
+swiper_index:
 ---
 # 常用的linux系统管理命令
 
