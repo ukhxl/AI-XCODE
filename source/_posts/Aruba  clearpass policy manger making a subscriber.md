@@ -45,11 +45,11 @@ An error message is displayed on the **Administration > Server Manager > Server 
  1. From the publisher, navigate to the **Administration > Server Manager > Server Configuration** page.
  The Server Configuration page opens.
  **Figure 1**  Make Subscriber Link
-![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0022.png>)
+![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0021.png>)
 
  2. Click the Make Subscriber link. The Add Subscriber Node page opens:
  **Figure 2**  Adding a Subscriber
-![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0021.png>)
+![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0022.png>)
 
  3. Specify the Add Subscriber Node parameters as described in the following table, then click Proceed.
 
@@ -57,7 +57,8 @@ An error message is displayed on the **Administration > Server Manager > Server 
  |Parameter| Action/Description|
  |--------|---------|
  |Publisher IP| Enter the publisher's IP address.|
- |Publisher Password| Specify the publisher's password. NOTE: The password specified here is the password for the CLI user appadmin.|
+ |Publisher Password| Specify the publisher's password. 
+ NOTE: The password specified here is the password for the CLI user appadmin.|
  |Restore the local log database after this operation| To restore the log database after the subscriber node has been added, select the check box.|
  |Do not backup the existing databases before this operation| If you do not require a backup to the existing databases on this node, select the check box.|
 
