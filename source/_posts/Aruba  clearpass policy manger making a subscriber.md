@@ -57,8 +57,7 @@ An error message is displayed on the **Administration > Server Manager > Server 
  |Parameter| Action/Description|
  |--------|---------|
  |Publisher IP| Enter the publisher's IP address.|
- |Publisher Password| Specify the publisher's password. 
- NOTE: The password specified here is the password for the CLI user appadmin.|
+ |Publisher Password| Specify the publisher's password. NOTE: The password specified here is the password for the CLI user appadmin.|
  |Restore the local log database after this operation| To restore the log database after the subscriber node has been added, select the check box.|
  |Do not backup the existing databases before this operation| If you do not require a backup to the existing databases on this node, select the check box.|
 
@@ -83,5 +82,25 @@ An error message is displayed on the **Administration > Server Manager > Server 
   1. Navigate to the Administration > Server Manager > Server Configuration page.
   2. Select the node you want to drop from the cluster.
   3. Click the Drop Subscriber button.
+
+# Using the CLI to Create a Subscriber
+You can perform multiple cluster-related administrative functions from the CLI. The CLI provides additional functionality that cannot be accomplished from the user interface. In addition to the WebUI, you can use the command-line interface (CLI) to make a Subscriber. To use the CLI to make a cluster server a Subscriber:
+1. Log in as the appadmin user to the Policy Manager server using SSH client software (such as PuTTY).
+2. Issue the following command:
+cluster make-subscriber –i [publisher_IP_address]
+Table 2: Cluster make-subscriber Command Parameters
+
+|Parameter|Action/Description|
+|---------|-------------|
+
+|-i <publisher_IP_address>|The -i option specifies the Publisher server's IP address.|
+|-l|Use the -l option to restore the local log database after the Make Subscriber operation is complete.|
+|-b|Use the -b option to skip generating a backup before the Make Subscriber operation commences.|
+
+After you enter the IP address of the Publisher, you will see the following warning message:
+*WARNING: Executing this command will make the current machine subscriber to the publisher host specified. Current configuration and application licenses installed (if any) on this node will be lost when the operation is complete.
+Do not close the shell or interrupt this command execution.*
+3. To confirm that you want to continue, enter y.
+4. Enter the cluster **(appadmin)** password for the Publisher. The process to downgrade the server to a Subscriber begins.
 
 # 参考文献或转载相关：
