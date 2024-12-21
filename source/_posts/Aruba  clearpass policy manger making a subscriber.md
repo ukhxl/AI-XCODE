@@ -102,4 +102,7 @@ Do not close the shell or interrupt this command execution.*
 3. To confirm that you want to continue, enter y.
 4. Enter the cluster **(appadmin)** password for the Publisher. The process to downgrade the server to a Subscriber begins.
 
+# 待解决的问题：Exchanging ca certificate failed:
+![alt text](<Aruba  clearpass policy manger making a subscriber/Troubleshooting-issue-01.png>)
+![alt text](<Aruba  clearpass policy manger making a subscriber/Troubleshooting-issue-02.png>)
 # 参考文献或转载相关：
