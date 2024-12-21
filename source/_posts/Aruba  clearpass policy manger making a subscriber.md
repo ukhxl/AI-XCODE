@@ -45,7 +45,7 @@ An error message is displayed on the **Administration > Server Manager > Server 
  1. From the publisher, navigate to the **Administration > Server Manager > Server Configuration** page.
  The Server Configuration page opens.
  **Figure 1**  Make Subscriber Link
-![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0020.png>)
+![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0022.png>)
 
  2. Click the Make Subscriber link. The Add Subscriber Node page opens:
  **Figure 2**  Adding a Subscriber
