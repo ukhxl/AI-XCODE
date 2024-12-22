@@ -45,11 +45,11 @@ An error message is displayed on the **Administration > Server Manager > Server 
  1. From the publisher, navigate to the **Administration > Server Manager > Server Configuration** page.
  The Server Configuration page opens.
  **Figure 1**  Make Subscriber Link
-![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0021.png>)
+![alt text](<Aruba_clearpass_policy_manger_making_subscriber/IMG_0021.png>)
 
  2. Click the Make Subscriber link. The Add Subscriber Node page opens:
  **Figure 2**  Adding a Subscriber
-![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0022.png>)
+![alt text](<Aruba_clearpass_policy_manger_making_subscriber/IMG_0022.png>)
 
  3. Specify the Add Subscriber Node parameters as described in the following table, then click Proceed.
 
@@ -68,7 +68,7 @@ An error message is displayed on the **Administration > Server Manager > Server 
   Certificate details are displayed in a new tab in the **Add Subscriber Node** window. If you mark the check box to accept the certificate and click the Save button, the subscriber automatically adds the root server certificate of the publisher to the subscriber's certificate trust list and then proceeds with the make-subscriber process.
 
 **Figure 3**  Automatically add a Certificate in the Add Subscriber Node Process
-![alt text](<Aruba  clearpass policy manger making a subscriber/IMG_0020.png>)
+![alt text](<Aruba_clearpass_policy_manger_making_subscriber/IMG_0020.png>)
 
 #  Dropping a Subscriber
 
@@ -103,9 +103,9 @@ Do not close the shell or interrupt this command execution.*
 4. Enter the cluster **(appadmin)** password for the Publisher. The process to downgrade the server to a Subscriber begins.
 
 # 待解决的问题：Exchanging ca certificate failed:
-![alt text](<Aruba  clearpass policy manger making a subscriber/Troubleshooting-issue-01.png>)
-![alt text](<Aruba  clearpass policy manger making a subscriber/Troubleshooting-issue-02.png>)
+![alt text](<Aruba_clearpass_policy_manger_making_subscriber/Troubleshooting-issue-01.png>)
+![alt text](<Aruba_clearpass_policy_manger_making_subscriber/Troubleshooting-issue-02.png>)
 
 # 附Aruba CPPM证书创建参考
-{% pdf ./Aruba-Certifcate-role-in-cluster.pdf %}
+{% pdf ./Aruba_clearpass_policy_manger_making_subscriber/Aruba-Certifcate-role-in-cluster.pdf %}
 # 参考文献或转载相关：
