@@ -17,7 +17,7 @@ categories:
   - AI-X安全
   - SSL证书安全
 swiper_index: 10
-top_img: /img/background.jpg
+top_img: /img/cover-ssl-certificate.png
 cover: /img/ssl-certificate.png
 abbrlink: bba57572
 date: 2024-11-05 20:10:50
