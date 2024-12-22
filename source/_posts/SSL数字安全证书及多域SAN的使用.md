@@ -3,7 +3,16 @@ title: SSL数字安全证书及多域SAN的使用
 tags:
   - SSL证书
   - openssl
-  - xca证书工具
+  - CA证书
+  - X.509证书
+  - PKCS#7
+  - PKCS#12
+  - JKS证书
+  - PEM证书
+  - DER证书
+  - CSR证书
+  - Subject Alternative Name
+  - SAN
 categories:
   - AI-X安全
   - SSL证书安全
