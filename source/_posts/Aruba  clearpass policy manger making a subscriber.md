@@ -107,5 +107,5 @@ Do not close the shell or interrupt this command execution.*
 ![alt text](<Aruba  clearpass policy manger making a subscriber/Troubleshooting-issue-02.png>)
 
 # 附Aruba CPPM证书创建参考
-Aruba-Certifcate role in cluster.pdf
+{% pdf Aruba-Certifcate-role-in-cluster.pdf %}
 # 参考文献或转载相关：
