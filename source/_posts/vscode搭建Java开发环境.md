@@ -217,6 +217,8 @@ Ps:如果要访问html页面注解必须为Controller不能为RestController。�
 
 到处基础配置结束，可以愉快的玩耍Spring Boot!
 
- 
+# 附：文件结构注释
+
+![alt text](vscode搭建Java开发环境/annotation-file-constructure.jpeg)
 
 # 参考文献或转载相关：
