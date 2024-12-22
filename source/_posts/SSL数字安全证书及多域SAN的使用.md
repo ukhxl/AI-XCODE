@@ -1,5 +1,5 @@
 ---
-title: SSL安全证书
+title: SSL数字安全证书及多域SAN的使用
 tags:
   - SSL证书
   - openssl
@@ -104,9 +104,7 @@ extendedKeyUsage=serverAuth,clientAuth
 subjectAltName=@alt_names
 ```
 注意：SAN扩展字段不仅可以配置域名，还可以配置邮箱、IP地址、URI，在任何本地的证书申请中务必考虑增加多主机名到SAN中，可以不用，但必须包含
-// Subject Alternate Name values. (Note that these values may not be valid
-// if invalid values were contained within a parsed certificate. For
-// example, an element of DNSNames may not be a valid DNS domain name.)
+>Subject Alternate Name values. (Note that these values may not be valid if invalid values were contained within a parsed certificate. For example, an element of DNSNames may not be a valid DNS domain name.)
   DNSNames       []string 
   EmailAddresses []string
   IPAddresses    []net.IP // Go 1.1
