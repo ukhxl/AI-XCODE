@@ -244,8 +244,7 @@ auto_front_matter:
     # 当存在嵌套类别时，它会选择最深的类别匹配。
     per_category:
     - Hexo: /img/defaultcover-top.jpeg
-
-# 那年今日
+#日历配置
 history_calendar:
   priority: 4
   enable: true
@@ -254,4 +253,48 @@ history_calendar:
     type: class
     name: sticky_layout
     index: 0
-  temple_html: '<div class="card-widget card-history"><div class="card-content"><div class="item-headline"><i class="fas fa-clock fa-spin"></i><span>那年今日</span></div><div id="history-baidu" style="height: 100px;overflow: hidden"><div class="history_swiper-container" id="history-container" style="width: 100%;height: 100%"><div class="swiper-wrapper" id="history_container_wrapper" style="height:20px;color: #fff"></div></div></div></div>'
+  temple_html: '<div class="card-widget card-history"><div class="card-content"><div class="item-headline"><i class="fas fa-clock fa-spin"></i><span>那年今日</span></div><div id="history-baidu" style="height: 100px;overflow: hidden"><div class="history_swiper-container" id="history-container" style="width: 100%;height: 100%"><div class="swiper-wrapper" id="history_container_wrapper" style="height:20px"></div></div></div></div>'
+# magnet的功能配置
+magnet:
+  enable: false
+  priority: 1
+  enable_page: all
+  type: categories
+  devide: 2
+  display:
+  - name: 笔记
+    display_name: 公爵の笔记
+    icon: 📚
+  - name: 专栏
+    display_name: 公爵の专栏
+    icon: 🎮
+  - name: 书籍
+    display_name: 公爵の书籍
+    icon: 🐱‍👓
+  - name: C语言
+    display_name: 公爵のC语言
+    icon: 👩‍💻
+  - name: Python
+    display_name: 公爵のPython
+    icon: 📒
+  - name: 知识
+    display_name: 公爵の知识
+    icon: 💡
+  - name: 分享
+    display_name: 公爵の分享
+    icon: 🎭
+  color_setting:
+    text_color: black
+    text_hover_color: white
+    background_color: "#f2f2f2"
+    background_hover_color: "#b30070"
+  layout:
+    type: id
+    name: recent-posts
+    index: 0
+  temple_html: '<div class="recent-post-item" style="width:100%;height: auto"><div id="catalog_magnet">${temple_html_item}</div></div>'
+  plus_style: ""
+
+#双排功能配置
+butterfly_article_double_row:
+  enable: true
