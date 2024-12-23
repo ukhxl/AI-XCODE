@@ -1108,7 +1108,7 @@ inject:
   - <script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script>
   - <script src="https://ai.tianli0.top/static/public/tianli_gpt.min.js"></script>
   - <script src="/js/customall.js"></script>
-  - <scscrip data-pjax src="/js/githubcalendar.js"></script>
+#  - <scscrip data-pjax src="/js/githubcalendar.js"></script>
 # hexo-butterfly-swiper
 # see https://akilar.top/posts/8e1264d1/
 swiper:
