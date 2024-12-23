@@ -258,23 +258,23 @@ history_calendar:
 magnet:
   enable: true
   priority: 1
-  enable_page: all
+  enable_page: /
   type: categories
   devide: 2
   display:
-  - name: 笔记
+  - name: AI-X安全
     display_name: 公爵の笔记
     icon: 📚
-  - name: 专栏
+  - name: AI-X安全
     display_name: 公爵の专栏
     icon: 🎮
-  - name: 书籍
+  - name: AI-X安全
     display_name: 公爵の书籍
     icon: 🐱‍👓
-  - name: C语言
+  - name: AI-X安全
     display_name: 公爵のC语言
     icon: 👩‍💻
-  - name: Python
+  - name: AI-X安全
     display_name: 公爵のPython
     icon: 📒
   - name: 知识
@@ -297,4 +297,4 @@ magnet:
 
 #双排功能配置
 butterfly_article_double_row:
-  enable: false
+  enable: true
