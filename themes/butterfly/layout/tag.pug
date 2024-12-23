@@ -8,10 +8,10 @@ block content
     include ./includes/mixins/article-sort.pug
     #tag
       #catalog-bar
-      i.fa-fw.fas.fa-tags
-      #catalog-list
-      !=catalog_list("tags")
-      a.catalog-more(href="/tags/")!= '更多'
+       i.fa-fw.fas.fa-tags
+       #catalog-list
+         !=catalog_list("tags")
+       a.catalog-more(href="/tags/")!= '更多'
       <div id="tags-chart" data-length="10" style="height: 300px; padding: 10px;"></div>
       .article-sort-title= _p('page.tag') + ' - ' + page.tag
       +articleSort(page.posts)
