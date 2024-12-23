@@ -163,7 +163,7 @@ symbols_count_time:
 
 # butterfly
 githubcalendar:
-  enable: false
+  enable: true
   priority: 3
   enable_page: /
   user: ukhxl
@@ -296,4 +296,4 @@ magnet:
 
 #双排功能配置
 butterfly_article_double_row:
-  enable: true
+  enable: false

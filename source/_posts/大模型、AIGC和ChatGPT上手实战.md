@@ -1,5 +1,5 @@
 ---
-title: [转载]大模型、AIGC和ChatGPT技术特点
+title: 大模型、AIGC和ChatGPT技术特点
 date: 2024-12-02T20:36:27+00:00
 tags:
  - 大模型
