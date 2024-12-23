@@ -267,9 +267,6 @@ magnet:
   - name: AI-X安全
     display_name: AI-X安全
     icon: 📚
-  - name: AI-X建站
-    display_name: AI-X建站
-    icon: 🎮
   - name: AI-X开发
     display_name: AI-X开发
     icon: 🐱
