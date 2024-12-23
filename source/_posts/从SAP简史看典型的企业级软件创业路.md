@@ -7,7 +7,7 @@ tags:
 description: ' '
 categories:
   - AI-X拓展
-  - 财税相关
+  - 业财相关
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 abbrlink: e932af30
