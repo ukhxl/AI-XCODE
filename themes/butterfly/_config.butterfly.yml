@@ -102,7 +102,7 @@ cover:
   default_cover:
     # - xxx.jpg
 
-# Replace Broken Images
+    # Replace Broken Images
 error_img:
   flink: /img/friend_404.gif
   post_page: /img/404.jpg
@@ -141,8 +141,8 @@ post_meta:
 # The top_img settings of home page
 # default: top img - full screen, site info - middle
 # The position of site info, eg: 300px/300em/300rem/10%
-index_site_info_top:
-# The height of top_img, eg: 300px/300em/300rem
+index_site_info_top: # The height of top_img, eg: 300px/300em/300rem
+
 index_top_img_height:
 
 # The subtitle on homepage
@@ -152,8 +152,8 @@ subtitle:
   effect: true
   # Customize typed.js
   # https://github.com/mattboldt/typed.js/#customization
-  typed_option:
-  # Source - Call the third-party service API (Chinese only)
+  typed_option: # Source - Call the third-party service API (Chinese only)
+
   # It will show the source first, then show the content of sub
   # Choose: false/1/2/3
   # false - disable the function
@@ -164,14 +164,14 @@ subtitle:
   # If you close the typewriter effect, the subtitle will only show the first line of sub
   sub:
 
-# Article layout on the homepage
-# 1: Cover on the left, info on the right
-# 2: Cover on the right, info on the left
-# 3: Cover and info alternate between left and right
-# 4: Cover on top, info on the bottom
-# 5: Info displayed on the cover
-# 6: Masonry layout - Cover on top, info on the bottom
-# 7: Masonry layout - Info displayed on the cover
+    # Article layout on the homepage
+    # 1: Cover on the left, info on the right
+    # 2: Cover on the right, info on the left
+    # 3: Cover and info alternate between left and right
+    # 4: Cover on top, info on the bottom
+    # 5: Info displayed on the cover
+    # 6: Masonry layout - Cover on top, info on the bottom
+    # 7: Masonry layout - Info displayed on the cover
 index_layout: 3
 
 # Display the article introduction on homepage
@@ -216,15 +216,15 @@ reward:
     #   link:
     #   text: alipay
 
-# Post edit
-# Easily browse and edit blog source code online.
+    # Post edit
+    # Easily browse and edit blog source code online.
 post_edit:
   enable: false
   # url: https://github.com/user-name/repo-name/edit/branch-name/subdirectory-name/
   # For example: https://github.com/jerryc127/butterfly.js.org/edit/main/source/
   url:
 
-# Related Articles
+    # Related Articles
 related_post:
   enable: true
   # Number of posts displayed
@@ -257,8 +257,8 @@ footer:
   owner:
     enable: true
     since: 2019
-  custom_text:
-  # Copyright of theme and framework
+  custom_text: # Copyright of theme and framework
+
   copyright: true
 
 # --------------------------------------
@@ -272,7 +272,7 @@ aside:
   button: true
   mobile: true
   # Position: left / right 内外部一直才可以
-  position: left
+  position: right
   display:
     archive: true
     tag: true
@@ -342,17 +342,17 @@ aside:
     enable: true
     post_count: true
     last_push_date: true
-    sort_order:
-    # Time difference between publish date and now
+    sort_order: # Time difference between publish date and now
+
     # Formal: Month/Day/Year Time or Year/Month/Day Time
     # Leave it empty if you don't enable this feature
     runtime_date:
 
-# --------------------------------------
-# Bottom right button
-# --------------------------------------
+      # --------------------------------------
+      # Bottom right button
+      # --------------------------------------
 
-# The distance between the bottom right button and the bottom (default unit: px)
+      # The distance between the bottom right button and the bottom (default unit: px)
 rightside_bottom:
 
 # Conversion between Traditional and Simplified Chinese
@@ -386,7 +386,7 @@ darkmode:
   start:
   end:
 
-# Show scroll percent in scroll-to-top button
+    # Show scroll percent in scroll-to-top button
 rightside_scroll_percent: false
 
 # Don't modify the following settings unless you know how they work
@@ -395,13 +395,13 @@ rightside_scroll_percent: false
 rightside_item_order:
   enable: false
   # Default: readmode,translate,darkmode,hideAside
-  hide:
-  # Default: toc,chat,comment
+  hide: # Default: toc,chat,comment
+
   show:
 
-# --------------------------------------
-# Global Settings
-# --------------------------------------
+    # --------------------------------------
+    # Global Settings
+    # --------------------------------------
 
 anchor:
   # When you scroll, the URL will update according to header id.
@@ -483,17 +483,17 @@ search:
     unescape: false
     CDN:
 
-  # Docsearch
-  # https://docsearch.algolia.com/
+      # Docsearch
+      # https://docsearch.algolia.com/
   docsearch:
     appId:
     apiKey:
     indexName:
     option:
 
-# --------------------------------------
-# Share System
-# --------------------------------------
+      # --------------------------------------
+      # Share System
+      # --------------------------------------
 
 share:
   # Choose: sharejs / addtoany
@@ -519,8 +519,8 @@ comments:
   # Leave it empty if you don't need comments
   # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo/Giscus/Remark42/Artalk
   # Format of two comments system : Disqus,Waline
-  use:
-  # Display the comment name next to the button
+  use: # Display the comment name next to the button
+
   text: true
   # Lazyload: The comment system will be load when comment element enters the browser's viewport.
   # If you set it to true, the comment count will be invalid
@@ -533,24 +533,24 @@ comments:
 # Disqus
 # https://disqus.com/
 disqus:
-  shortname:
-  # For newest comments widget
+  shortname: # For newest comments widget
+
   apikey:
 
-# Alternative Disqus - Render comments with Disqus API
-# https://github.com/SukkaW/DisqusJS
+    # Alternative Disqus - Render comments with Disqus API
+    # https://github.com/SukkaW/DisqusJS
 disqusjs:
   shortname:
   apikey:
   option:
 
-# Livere
-# https://www.livere.com/
+    # Livere
+    # https://www.livere.com/
 livere:
   uid:
 
-# Gitalk
-# https://github.com/gitalk/gitalk
+    # Gitalk
+    # https://github.com/gitalk/gitalk
 gitalk:
   client_id:
   client_secret:
@@ -559,33 +559,33 @@ gitalk:
   admin:
   option:
 
-# Valine
-# https://valine.js.org
+    # Valine
+    # https://valine.js.org
 valine:
   appId:
   appKey:
   avatar: monsterid
   # This configuration is suitable for domestic custom domain name users, overseas version will be automatically detected (no need to manually fill in)
   serverURLs:
-  bg:
-  # Use Valine visitor count as the page view count
+  bg: # Use Valine visitor count as the page view count
+
   visitor: false
   option:
 
-# Waline - A simple comment system with backend support fork from Valine
-# https://waline.js.org/
+    # Waline - A simple comment system with backend support fork from Valine
+    # https://waline.js.org/
 waline:
   serverURL:
-  bg:
-  # Use Waline pageview count as the page view count
+  bg: # Use Waline pageview count as the page view count
+
   pageview: false
   option:
 
-# Utterances
-# https://utteranc.es/
+    # Utterances
+    # https://utteranc.es/
 utterances:
-  repo:
-  # Issue Mapping: pathname/url/title/og:title
+  repo: # Issue Mapping: pathname/url/title/og:title
+
   issue_term: pathname
   # Theme: github-light/github-dark/github-dark-orange/icy-dark/dark-blue/photon-dark
   light_theme: github-light
@@ -593,11 +593,11 @@ utterances:
   js:
   option:
 
-# Facebook Comments Plugin
-# https://developers.facebook.com/docs/plugins/comments/
+    # Facebook Comments Plugin
+    # https://developers.facebook.com/docs/plugins/comments/
 facebook_comments:
-  app_id:
-  # optional
+  app_id: # optional
+
   user_id:
   pageSize: 10
   # Choose: social / time / reverse_time
@@ -608,13 +608,13 @@ facebook_comments:
 # https://github.com/imaegoo/twikoo
 twikoo:
   envId:
-  region:
-  # Use Twikoo visitor count as the page view count
+  region: # Use Twikoo visitor count as the page view count
+
   visitor: false
   option:
 
-# Giscus
-# https://giscus.app/
+    # Giscus
+    # https://giscus.app/
 giscus:
   repo:
   repo_id:
@@ -624,31 +624,31 @@ giscus:
   js:
   option:
 
-# Remark42
-# https://remark42.com/docs/configuration/frontend/
+    # Remark42
+    # https://remark42.com/docs/configuration/frontend/
 remark42:
   host:
   siteId:
   option:
 
-# Artalk
-# https://artalk.js.org/guide/frontend/config.html
+    # Artalk
+    # https://artalk.js.org/guide/frontend/config.html
 artalk:
   server:
-  site:
-  # Use Artalk visitor count as the page view count
+  site: # Use Artalk visitor count as the page view count
+
   visitor: false
   option:
 
-# --------------------------------------
-# Chat Services
-# --------------------------------------
+    # --------------------------------------
+    # Chat Services
+    # --------------------------------------
 
 chat:
   # Choose: chatra/tidio/crisp
   # Leave it empty if you don't need chat
-  use:
-  # Chat Button [recommend]
+  use: # Chat Button [recommend]
+
   # It will create a button in the bottom right corner of website, and hide the origin button
   rightside_button: false
   # The origin chat button is displayed when scrolling up, and the button is hidden when scrolling down
@@ -658,19 +658,19 @@ chat:
 chatra:
   id:
 
-# https://www.tidio.com/
+    # https://www.tidio.com/
 tidio:
   public_key:
 
-# https://crisp.chat/en/
+    # https://crisp.chat/en/
 crisp:
   website_id:
 
-# --------------------------------------
-# Analysis
-# --------------------------------------
+    # --------------------------------------
+    # Analysis
+    # --------------------------------------
 
-# https://tongji.baidu.com/web/welcome/login
+    # https://tongji.baidu.com/web/welcome/login
 baidu_analytics:
 
 # https://analytics.google.com/analytics/web/
@@ -696,11 +696,11 @@ umami_analytics:
     # Umami Cloud (API key) / self-hosted Umami (token)
     token:
 
-# --------------------------------------
-# Advertisement
-# --------------------------------------
+      # --------------------------------------
+      # Advertisement
+      # --------------------------------------
 
-# Google Adsense
+      # Google Adsense
 google_adsense:
   enable: false
   auto_ads: true
@@ -712,15 +712,15 @@ google_adsense:
 # Leave it empty if you don't need ads
 ad:
   # Insert ads in the index (every three posts)
-  index:
-  # Insert ads in aside
-  aside:
-  # Insert ads in the post (before pagination)
+  index: # Insert ads in aside
+
+  aside: # Insert ads in the post (before pagination)
+
   post:
 
-# --------------------------------------
-# Verification
-# --------------------------------------
+    # --------------------------------------
+    # Verification
+    # --------------------------------------
 
 site_verification:
   # - name: google-site-verification
@@ -780,7 +780,7 @@ preloader:
   # pace theme (see https://codebyzach.github.io/pace/)
   pace_css_url:
 
-# Page Transition
+    # Page Transition
 enter_transitions: true
 
 # Default display mode - light (default) / dark
@@ -792,32 +792,32 @@ beautify:
   # Specify the field to beautify (site or post)
   field: post
   # Specify the icon to be used as a prefix for the title, such as '\f0c1'
-  title_prefix_icon:
-  # Specify the color of the title prefix icon, such as '#F47466'
+  title_prefix_icon: # Specify the color of the title prefix icon, such as '#F47466'
+
   title_prefix_icon_color:
 
-# Global font settings
-# Don't modify the following settings unless you know how they work
+    # Global font settings
+    # Don't modify the following settings unless you know how they work
 font:
   global_font_size:
   code_font_size:
   font_family:
   code_font_family:
 
-# Font settings for the site title and site subtitle
+    # Font settings for the site title and site subtitle
 blog_title_font:
   font_link:
   font_family:
 
-# The setting of divider icon
+    # The setting of divider icon
 hr_icon:
   enable: true
   # The unicode value of Font Awesome icon, such as '\3423'
   icon:
   icon_top:
 
-# Typewriter Effect
-# https://github.com/disjukr/activate-power-mode
+    # Typewriter Effect
+    # https://github.com/disjukr/activate-power-mode
 activate_power_mode:
   enable: false
   colorful: true
@@ -964,7 +964,7 @@ pjax:
   exclude:
     # - /xxxxxx/
 
-# Inject the css and script (aplayer/meting)
+    # Inject the css and script (aplayer/meting)
 aplayerInject:
   enable: false
   per_page: true
@@ -1010,8 +1010,8 @@ pwa:
   favicon_16_16:
   mask_icon:
 
-# Open graph meta tags
-# https://hexo.io/docs/helpers#open-graph
+    # Open graph meta tags
+    # https://hexo.io/docs/helpers#open-graph
 Open_Graph_meta:
   enable: true
   option:
@@ -1023,19 +1023,18 @@ Open_Graph_meta:
     # fb_admins:
     # fb_app_id:
 
-# Add the vendor prefixes to ensure compatibility
+    # Add the vendor prefixes to ensure compatibility
 css_prefix: true
 
 # Inject
 # Insert the code to head (before '</head>' tag) and the bottom (before '</body>' tag)
 inject:
-  head:
-    # - <link rel="stylesheet" href="/xxx.css">
+  head: # - <link rel="stylesheet" href="/xxx.css">
   bottom:
     # - <script src="xxxx"></script>
 
-# CDN Settings
-# Don't modify the following settings unless you know how they work
+    # CDN Settings
+    # Don't modify the following settings unless you know how they work
 CDN:
   # The CDN provider for internal and third-party scripts
   # Options for both: local/jsdelivr/unpkg/cdnjs/custom
