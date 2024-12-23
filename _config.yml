@@ -85,7 +85,10 @@ index_generator:
 
 #archive分页每页显示文章数
 archive_generator:
+  path: ''
   per_page: 15
+  order_by: -date
+
 #tag分页每页显示文章数
 tag_generator:
   per_page: 15
