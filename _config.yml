@@ -166,7 +166,7 @@ githubcalendar:
   enable: true
   priority: 3
   enable_page: /
-  user: zfour
+  user: ukhxl
   layout:
     type: id
     name: recent-posts
