@@ -7,6 +7,11 @@ block content
   else
     include ./includes/mixins/article-sort.pug
     #category
+      #catalog-bar
+      i.fa-fw.fas.fa-shapes
+      #catalog-list
+      !=catalog_list("categories")
+      a.catalog-more(href="/categories/")!= '更多'
       <div id="categories-chart" data-parent="true" style="height: 500px; padding: 10px;"></div>
       .article-sort-title= _p('page.category') + ' - ' + page.category
       +articleSort(page.posts)
