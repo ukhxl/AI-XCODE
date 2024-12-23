@@ -265,25 +265,25 @@ magnet:
   devide: 2
   display:
   - name: AI-X安全
-    display_name: 公爵の笔记
+    display_name: AI-X安全
     icon: 📚
-  - name: AI-X安全
-    display_name: 公爵の专栏
+  - name: AI-X建站
+    display_name: AI-X建站
     icon: 🎮
-  - name: AI-X安全
-    display_name: 公爵の书籍
-    icon: 🐱‍👓
-  - name: AI-X安全
-    display_name: 公爵のC语言
+  - name: AI-X开发
+    display_name: AI-X开发
+    icon: 🐱
+  - name: AI-X运维
+    display_name: AI-X运维
     icon: 👩‍💻
-  - name: AI-X安全
-    display_name: 公爵のPython
+  - name: AI-X拓展
+    display_name: AI-X拓展
     icon: 📒
-  - name: 知识
-    display_name: 公爵の知识
+  - name: 深度学习
+    display_name: 深度学习
     icon: 💡
-  - name: 分享
-    display_name: 公爵の分享
+  - name: 编程开发
+    display_name: 编程开发
     icon: 🎭
   color_setting:
     text_color: black
