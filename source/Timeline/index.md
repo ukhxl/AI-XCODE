@@ -9,7 +9,13 @@ type: timeline
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
 <!-- timeline  12-15 -->
-
+```
+pangu:
+  enable: true
+  # Specify the field to use pangu (site or post)
+  field: post
+  ```
+如果field中修改为site会引起归档页面中的页码出现问题
 <!-- endtimeline -->
 <!-- timeline  12-15 -->
 Spring Boot之所以使用Maven的工程结构，是因为它们都遵循“约定优于配置”的设计哲学。
