@@ -1057,7 +1057,7 @@ instantpage: false
 pangu:
   enable: true
   # Specify the field to use pangu (site or post)
-  field: site
+  field: post
 
 # Lazyload
 # https://github.com/verlok/vanilla-lazyload
