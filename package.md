@@ -38,5 +38,8 @@
     "hexo-auto-front-matter": "^0.1.3",
     "hexo-butterfly-envelope": "^1.0.15",
     "hexo-butterfly-swiper": "^1.0.12"
+        "hexo-githubcalendar": "^1.2.3",
   }
 }
+
+
