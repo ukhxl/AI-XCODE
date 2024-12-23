@@ -163,7 +163,7 @@ symbols_count_time:
 
 # butterfly
 githubcalendar:
-  enable: true
+  enable: false
   priority: 3
   enable_page: /
   user: ukhxl
