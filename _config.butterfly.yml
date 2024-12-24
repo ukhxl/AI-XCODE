@@ -1103,6 +1103,7 @@ inject:
   - <link rel="stylesheet" href="/css/modify.css">
   - <link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css">
   - <script src="/js/echarts.min.js"></script>
+  - <script src="https://cdn.jsdelivr.net/npm/hexo-butterfly-article-double-row-anzhiyu@1.0/index.min.js"></script>
   # - <script src="https://npm.elemecdn.com/echarts@4.9.0/dist/echarts.min.js"></script>
   bottom:
   - <script>let tianliGPT_postSelector = '\#post \#article-container';let tianliGPT_key = 'XUMmGVoE8oT';</script>
