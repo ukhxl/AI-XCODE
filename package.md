@@ -61,3 +61,4 @@ githubcalendar:
   calendar_js: https://cdn.jsdelivr.net/gh/Zfour/hexo-github-calendar@1.21/hexo_githubcalendar.js
   plus_style: ""
 
+    "hexo-butterfly-article-double-row": "^1.0.1",

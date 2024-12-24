@@ -298,6 +298,6 @@ magnet:
   temple_html: '<div class="recent-post-item" style="width:100%;height: auto"><div id="catalog_magnet">${temple_html_item}</div></div>'
   plus_style: ""
 
-#双排功能配置
-butterfly_article_double_row:
+#双栏布局功能配置
+article_double_row:
    enable: true
