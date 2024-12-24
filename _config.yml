@@ -250,6 +250,12 @@ auto_front_matter:
     # 当存在嵌套类别时，它会选择最深的类别匹配。
     per_category:
     - Hexo: /img/defaultcover-top.jpeg
+
+#双栏布局功能配置
+butterfly_article_double_row:
+  enable: true
+
+
 #日历配置
 history_calendar:
   priority: 4
@@ -298,6 +304,3 @@ magnet:
   temple_html: '<div class="recent-post-item" style="width:100%;height: auto"><div id="catalog_magnet">${temple_html_item}</div></div>'
   plus_style: ""
 
-#双栏布局功能配置
-butterfly_article_double_row:
-   enable: true
