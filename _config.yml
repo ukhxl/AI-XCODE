@@ -253,7 +253,7 @@ auto_front_matter:
 
 #双栏布局功能配置
 butterfly_article_double_row:
-  enable: true
+  enable: false
 
 
 #日历配置
