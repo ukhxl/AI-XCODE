@@ -40,7 +40,7 @@ jobs:
           export TZ='UTC'
           npm install -g hexo-cli hexo --save
           npm install
-          npm install hexo-renderer-pug hexo-renderer-stylus  --save
+          npm install hexo-renderer-pug hexo-renderer-stylus hexo-githubcalendar  --save
           hexo clean && hexo g
       
       - name: Git config

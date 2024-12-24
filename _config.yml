@@ -155,15 +155,14 @@ symbols_count_time:
   awl: 2
   wpm: 275
   suffix: "mins."
-# butterfly
+
 # Ice Kano Plus_in
 # Hexo Github Canlendar
 # Author: Ice Kano
 # Modify: Lete乐特
-
 # butterfly
 githubcalendar:
-  enable: false
+  enable: true
   priority: 3
   enable_page: /
   user: ukhxl
@@ -175,11 +174,11 @@ githubcalendar:
   pc_minheight: 280px
   mobile_minheight: 0px
   color: "['#ebedf0', '#fdcdec', '#fc9bd9', '#fa6ac5', '#f838b2', '#f5089f', '#c4067e', '#92055e', '#540336', '#48022f', '#30021f']"
-  # api: https://python-github-calendar-api.vercel.app/api
+  api: https://python-github-calendar-api.vercel.app/api
   # api: https://python-gitee-calendar-api.vercel.app/api
-  api: https://github-calendar-api.meta-code.top/api
   calendar_js: https://cdn.jsdelivr.net/gh/Zfour/hexo-github-calendar@1.21/hexo_githubcalendar.js
   plus_style: ""
+
 # envelope_comment  
 # see https://akilar.top/posts/e2d3c450/  
 envelope_comment:
