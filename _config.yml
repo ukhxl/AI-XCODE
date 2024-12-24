@@ -80,7 +80,7 @@ prismjs:
 #主页每页显示文章数
 index_generator:
   path: ''
-  per_page: 20
+  per_page: 15
   order_by: -date
 
 #archive分页每页显示文章数
@@ -94,7 +94,7 @@ tag_generator:
   per_page: 25
 #category分页每页显示文章数
 category_generator:
-  per_page: 20
+  per_page: 25
 
 # Category & Tag
 default_category: uncategorized
