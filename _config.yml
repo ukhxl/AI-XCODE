@@ -299,5 +299,5 @@ magnet:
   plus_style: ""
 
 #双栏布局功能配置
-article_double_row:
+butterfly_article_double_row:
    enable: true
