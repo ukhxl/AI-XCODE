@@ -171,7 +171,7 @@ post_meta:
 # The position of site info, eg: 300px/300em/300rem/10%
 index_site_info_top: # The height of top_img, eg: 300px/300em/300rem
 
-index_top_img_height: 400px
+index_top_img_height: 300px
 
 # The subtitle on homepage
 # 首页副标题
@@ -194,7 +194,7 @@ subtitle:
   sub:
   - 专注AI,专注技术,专注拓展 #人生何需抱怨，努力就是
   - 事情先放下后拿起,或有转机 #为明天到来的事说人生，像是没有意义
-  - 纠结也是成长，但效果甚微 #没有选择会是唯一的路
+  - 纠结也是成长，但效果甚微, #没有选择会是唯一的路
 # - 这不是纠结的问题，人终归要好好去生活
 # - 要么在成长中积累，要么在积累中成长
 
@@ -206,7 +206,7 @@ subtitle:
 # 5: Info displayed on the cover
 # 6: Masonry layout - Cover on top, info on the bottom
 # 7: Masonry layout - Info displayed on the cover
-index_layout: 1
+index_layout: 3
 
 # Display the article introduction on homepage
 # 1: description
@@ -1102,7 +1102,6 @@ inject:
   - <link rel="stylesheet" href="/css/customall.css">
   - <link rel="stylesheet" href="/css/modify.css">
   - <link rel="stylesheet" href="https://ai.tianli0.top/static/public/tianli_gpt.min.css">
-  - <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Zfour/Butterfly-double-row-display@1.00/cardlistpost.css"/>
   - <script src="/js/echarts.min.js"></script>
   # - <script src="https://npm.elemecdn.com/echarts@4.9.0/dist/echarts.min.js"></script>
   bottom:
