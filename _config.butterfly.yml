@@ -344,7 +344,7 @@ aside:
     # If set 0 will show all original is 8
     limit: 0
     # Choose: none / true / false
-    expand: true
+    expand: false
     sort_order:
 
 
