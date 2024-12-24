@@ -40,6 +40,7 @@ jobs:
           export TZ='UTC'
           npm install -g hexo-cli hexo --save
           npm install
+          npm i hexo-butterfly-article-double-row --save
           npm install hexo-renderer-pug hexo-renderer-stylus --save
           hexo clean && hexo g
       
