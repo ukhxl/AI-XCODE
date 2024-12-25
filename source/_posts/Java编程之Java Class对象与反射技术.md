@@ -9,8 +9,8 @@ categories:
   - 编程开发
 swiper_index: 12
 sticky: 1
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-class.webp
+cover: /img/cover-java-class.webp
 abbrlink: a69933de
 date: 2024-12-05 20:59:46
 ---
