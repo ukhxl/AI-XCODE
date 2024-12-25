@@ -1,5 +1,5 @@
 ---
-title: API测试工具-Postman测试与使用
+title: API测试工具-Postman&Apifox测试与使用
 tags:
   - Postman
   - API测试
@@ -31,5 +31,10 @@ Postman到底有哪些功能，它们分别都能干些什么 。直观地来看
     🖥️ 用户界面测试：测试UI与API的交互，确保数据正确显示。
     🐞 模糊测试：注入无效或意外输入数据，识别API的脆弱性。
 ![alt text](API测试工具-Postman测试与使用/API-TEST.webp)
+
+# API测试工具Apifox
+
+Apifox 是一体化 API 协作平台，可以实现 API 文档、API 调试、API Mock、 API 自动化测试，是更先进的 API 设计/开发/测试工具。Apifox 提供了一种全面的 API 管理解决方案，可以在一个统一的平台上设计、调试、测试以及协作你的 API， 简化了 API 工作流，并确保了前端、后端和测试人员之间的高效协作。
+![alt text](API测试工具-Postman测试与使用/apifox.webp)
 
 # 参考文献或转载相关：
