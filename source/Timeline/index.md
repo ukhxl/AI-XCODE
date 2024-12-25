@@ -4,10 +4,14 @@ date: 2024-11-01 19:04:39
 type: timeline
 ---
 # AI-X 站点 来自于头脑风暴
-
 {% timeline 2024,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
+
+<!-- timeline  12-15 -->
+基于持续运营与项目思维
+<!-- endtimeline -->
+
 <!-- timeline  12-15 -->
 Operation is critical to your height
 <!-- endtimeline -->
