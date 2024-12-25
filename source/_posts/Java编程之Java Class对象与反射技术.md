@@ -3,7 +3,7 @@ title: Java编程之Java Class对象与反射技术
 tags:
   - Class对象
   - Java反射
-description: ' '
+description: '这篇文章介绍了 Java 编程中 Java Class 对象与反射技术的相关概念。Class 对象是 java.lang.Class 类的对象，保存着每个类型的运行时类型信息，如类名、属性、方法、父类信息等。Class 对象是在类加载的时候由 Java 虚拟机以及通过调用类加载器中的 defineClass 方法自动构造的，因此不能显式地声明一个 Class 对象。文章还介绍了获取 Class 对象的方式，如 Class.forName (“类的全限定名”)、实例对象.getClass ()、类名.class 等。同时，文章也解释了什么是反射机制以及如何实现，包括泛型 Class 引用的相关知识。'
 categories:
   - AI-X开发
   - 编程开发
