@@ -6,6 +6,16 @@ tags:
   - SpringBoot
   - Springcloud
   - 微服务
+  - Eureka
+  - Ribbon
+  - Feign
+  - Hystrix
+  - Zuul
+  - Gateway
+  - Config
+  - Bus
+  - Oauth2
+  - Sleuth
 description: ' '
 categories:
   - AI-X开发
