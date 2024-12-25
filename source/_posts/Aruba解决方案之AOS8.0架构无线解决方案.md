@@ -14,7 +14,7 @@ categories:
  - 安全相关
 swiper_index: 
 sticky: 
-top_img: /img/mobility-master-top.jpg
+top_img: /img/mobility-master-top.png
 cover: /img/cover-mobility-master.jpg
 ---
 AOS8.0新技术，Mobility Master – 下一代控制器技术
