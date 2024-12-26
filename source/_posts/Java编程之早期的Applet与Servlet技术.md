@@ -33,7 +33,7 @@ cover: /img/defaultcover-top.jpeg
 # Applet和Servelt区别
 
 |名称|Applet|Servelt|
-|-------|-------|-------|
+|----------|-------|-------|
 |定义|Applet是一个可以嵌入到网页中的动态Java程序，它在Web浏览器中运行，并在客户端工作。Applet使用APPLET或OBJECT标记嵌入在HTML页面中，并托管在Web服务器上|Servlet是在服务器端执行的小型Java程序，可以用于处理和回答客户端请求并实现servlet接口；有助于以最小的开销，维护和支持增强Web服务器功能。|
 |运行环境|客户端上执行，会利用客户端计算机的资源|服务器端上执行，利用服务器的资源|
 |使用的java包和导入|可用的包是：import java.applet.*，并导入java.awt.*|import javax.servlet.*，并导入java.servlet.http.*|
