@@ -13,8 +13,8 @@ categories:
   - Linux/Unix/开源技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-ansible.png
+cover: /img/cover-ansible.png
 ---
 
 # Ansible动化运维工具
