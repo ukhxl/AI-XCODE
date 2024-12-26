@@ -14,7 +14,7 @@ top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
 
-# Sping MV概述
+# Sping MVC概述
 
 Sping MVC 正式的名字为 Spring Web MVC，是 Spring Framework 框架中的其中一个模块，基于 Servlet API 构建，同时使用 MVC 的架构模式，主要用以简化传统的 Servlet + JSP 进行 web 开发的工作。
 
