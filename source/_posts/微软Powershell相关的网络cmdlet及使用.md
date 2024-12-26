@@ -25,7 +25,7 @@ Test-NetConnection -ComputerName “Hostname or IP”
 Test-NetConnection 这个命令能提供好多办法来测试局域网和广域网里的网络连接。你把上面说的这个命令输入进去，电脑就会执行 ping 操作，来确定本地的设备跟目标的计算机或者域之间有没有网络连接。
 
 # 2. 检查端口或服务连通性-Telnet
-``
+```
 Test-NetConnection “Hostname” -Port #
 ```
 Test-NetConnection 这个命令还有一个作用，就是能通过指定端口号来测试本地设备跟目标主机之间的连接。这在测试设备和它们用来通信的端口之间的服务时，特别有用。
