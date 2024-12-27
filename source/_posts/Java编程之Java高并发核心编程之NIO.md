@@ -313,18 +313,128 @@ Java NIO类库包含以下三个**核心组件**：
 ### Java NIO类库之缓冲区
 应用程序与通道的交互主要是进行数据的读取和写入。**为了完成NIO的非阻塞读写操作，NIO为大家准备了第三个重要的组件—— Buffer**。所谓通道的读取，就是将数据从通道读取到缓冲区中；所谓通道的写入，就是将数据从缓冲区写入通道中。缓冲区的使用是面向流进行读写操作的OIO所没有的，也是NIO非阻塞的重要前提和基础之一
 
-## 详解NIO Buffer类及其属性
+## 详解NIO Buffer类
 NIO的Buffer本质上是一个内存块，既可以写入数据，也可以从中读取数据。Java NIO中代表缓冲区的Buffer类是一个抽象类，位于java.nio包中。
 NIO的Buffer内部是一个内存块（数组），与普通的内存块（Java数组）不同的是：NIO Buffer对象提供了一组比较有效的方法，用来进行写入和读取的交替访问。
-### Buffer类
+### NIO Buffer类的重要属性
 Buffer类是一个抽象类，对应于Java的主要数据类型。在NIO中，有8种缓冲区类，分别是ByteBuffer、CharBuffer、DoubleBuffer、FloatBuffer、IntBuffer、LongBuffer、ShortBuffer、MappedByteBuffer。前7种Buffer类型覆盖了能在IO中传输的所有Java基本数据类型，第8种类型是一种专门用于内存映射的ByteBuffer类型。不同的Buffer子类可以操作的数据类型能够通过名称进行判断，比如IntBuffer只能操作Integer类型的对象。实际上，**使用最多的是ByteBuffer（二进制字节缓冲区）类型**。
 
 为了记录读写的状态和位置，Buffer类额外提供了一些重要的属性，其中有三个重要的成员属性：
-capacity（容量）属性：Buffer类的capacity属性表示内部容量的大小。一旦写入的对象数量超过了capacity，缓冲区就满了，不能再写入了。
-position（读写位置）属性：Buffer类的position属性表示当前的位置。position属性的值与缓冲区的读写模式有关。
-limit（读写的限制）属性：Buffer类的limit属性表示可以写入或者读取的数据最大上限，其属性值的具体含义也与缓冲区的读写模式有关。
+ - capacity（容量）属性：Buffer类的capacity属性表示内部容量的大小。一旦写入的对象数量超过了capacity，缓冲区就满了，不能再写入了。
+ - position（读写位置）属性：Buffer类的position属性表示当前的位置。position属性的值与缓冲区的读写模式有关。
+ - limit（读写的限制）属性：Buffer类的limit属性表示可以写入或者读取的数据最大上限，其属性值的具体含义也与缓冲区的读写模式有关。
 除了以上capacity、position、limit三个重要的成员属性之外，Buffer还有一个比较重要的标记属性：mark（标记）属性。该属性的大致作用为：在缓冲区操作过程当中，可以将当前的position值临时存入mark属性中；需要的时候，再从mark中取出暂存的标记值，恢复到position属性中，重新从position位置开始处理。
 ![alt text](Java编程之Java高并发核心编程之NIO/buffer-properties.png)
 
+### NIO Buffer类的重要方法
+allocate()、put()、get()、flip()、rewind()、mark()、reset()、clear()
+![alt text](Java编程之Java高并发核心编程之NIO/buffer-method.png)
+### 使用Buffer类的基本步骤
+总体来说，使用Java NIO Buffer类的基本步骤如下：
+（1）使用创建子类实例对象的allocate()方法创建一个Buffer类的实例对象。
+（2）调用put()方法将数据写入缓冲区中。
+（3）写入完成后，在开始读取数据前调用Buffer.flip()方法，将缓冲区转换为读模式。
+（4）调用get()方法，可以从缓冲区中读取数据。
+（5）读取完成后，调用Buffer.clear()方法或Buffer.compact()方法，将缓冲区转换为写模式，可以继续写入。
 
+## 详解NIO Channel类
+
+着重介绍Java NIO中最为重要的四种Channel：FileChannel、SocketChannel、ServerSocketChannel、DatagramChannel。
+这四种通道涵盖了文件IO、TCP网络、UDP IO三类基础IO读写操作,对于以上四种通道，说明如下：
+（1）FileChannel：文件通道，用于文件的数据读写。
+ FileChannel（文件通道）是专门操作文件的通道。通过FileChannel，既可以从一个文件中读取数据，也可以将数据写入文件中。特别申明一下，FileChannel为阻塞模式，不能设置为非阻塞模式。
+（2）SocketChannel：套接字通道，用于套接字TCP连接的数据读写。
+（3）ServerSocketChannel：服务器套接字通道（或服务器监听通道），允许我们监听TCP连接请求，为每个监听到的请求创建一个SocketChannel通道。
+在NIO中，涉及网络连接的通道有两个：一个是SocketChannel，负责连接的数据传输；另一个是ServerSocketChannel，负责连接的监听。其中，NIO中的SocketChannel传输通道与OIO中的Socket类对应，NIO中的ServerSocketChannel监听通道对应于OIO中的ServerSocket类。
+ServerSocketChannel仅应用于服务端，而SocketChannel同时处于服务端和客户端。所以，对于一个连接，两端都有一个负责传输的SocketChannel。
+无论是ServerSocketChannel还是SocketChannel，都支持阻塞和非阻塞两种模式。
+如何进行模式的设置呢？调用configureBlocking()方法，具体如下：
+```
+ - socketChannel.configureBlocking(false)设置为非阻塞模式。
+ - socketChannel.configureBlocking(true)设置为阻塞模式。
+```
+在阻塞模式下，SocketChannel的连接、读、写操作都是同步阻塞式的，在效率上与Java OIO面向流的阻塞式读写操作相同。因此，在这里不介绍阻塞模式下通道的具体操作。在非阻塞模式下，通道的操作是异步、高效的，这也是相对于传统OIO的优势所在。
+（4）DatagramChannel：数据报通道，用于UDP的数据读写。
+在Java中使用UDP传输数据比TCP更加简单。和socket的TCP不同，UDP不是面向连接的协议。使用UDP时，只要知道服务器的IP和端口就可以直接向对方发送数据。在Java NIO中，使用DatagramChannel来处理UDP的数据传输。
+
+## 详解NIO Selector类
+
+### 选择器与注册
+**选择器是什么？选择器和通道的关系又是什么？**
+简单地说，选择器的使命是完成IO的多路复用，其主要工作是通道的注册、监听、事件查询。一个通道代表一条连接通路，通过选择器可以同时监控多个通道的IO（输入输出）状况。选择器和通道的关系是监控和被监控的关系。
+选择器提供了独特的API方法，能够选出（select）所监控的通道已经发生了哪些IO事件，包括读写就绪的IO操作事件。
+在NIO编程中，一般是一个单线程处理一个选择器，一个选择器可以监控很多通道。所以，通过选择器，一个单线程可以处理数百、数千、数万甚至更多的通道。在极端情况下（数万个连接），只用一个线程就可以处理所有的通道，这样会大量地减少线程之间上下文切换的开销。
+**通道和选择器之间的关联通过register（注册）的方式完成。**调用通道的Channel.register(Selector sel，int ops)方法，可以将通道实例注册到一个选择器中。register方法有两个参数：第一个参数指定通道注册到的选择器实例；第二个参数指定选择器要监控的IO事件类型。
+可供选择器监控的通道IO事件类型包括以下四种：
+（1）可读：SelectionKey.OP_READ。
+（2）可写：SelectionKey.OP_WRITE。
+（3）连接：SelectionKey.OP_CONNECT。
+（4）接收：SelectionKey.OP_ACCEPT。
+以上事件类型常量定义在SelectionKey类中。如果选择器要监控通道的多种事件，可以用“按位或”运算符来实现。例如，同时监控可读和可写IO事件：
+```
+//监控通道的多种事件，用“按位或”运算符来实现 
+int key = SelectionKey.OP_READ | SelectionKey.OP_WRITE ;
+```
+**什么是IO事件？**
+这个概念容易混淆，这里特别说明一下。这里的IO事件不是对通道的IO操作，而是通道处于某个IO操作的就绪状态，表示通道具备执行某个IO操作的条件。例如，某个SocketChannel传输通道如果完成了和对端的三次握手过程，就会发生“连接就绪”（OP_CONNECT）事件；某个ServerSocketChannel服务器连接监听通道，在监听到一个新连接到来时，则会发生“接收就绪”（OP_ACCEPT）事件；一个SocketChannel通道有数据可读，就会发生“读就绪”（OP_READ）事件；一个SocketChannel通道等待数据写入，就会发生“写就绪”（OP_WRITE）事件。
+
+### SelectableChannel
+并不是所有的通道都是可以被选择器监控或选择的。例如，FileChannel就不能被选择器复用。判断一个通道能否被选择器监控或选择有一个前提：判断它是否继承了抽象类SelectableChannel（可选择通道），如果是，就可以被选择，否则不能被选择。
+简单地说，一个通道若能被选择，则必须继承SelectableChannel类。
+SelectableChannel类是何方神圣呢？它提供了实现通道可选择性所需要的公共方法。Java NIO中所有网络连接socket通道都继承了SelectableChannel类，都是可选择的。FileChannel并没有继承SelectableChannel，因此不是可选择通道。
+### SelectionKey
+通道和选择器的监控关系注册成功后就可以选择就绪事件，具体的选择工作可调用Selector的select()方法来完成。通过select()方法，选择器可以不断地选择通道中所发生操作的就绪状态，返回注册过的那些感兴趣的IO事件。换句话说，一旦在通道中发生了某些IO事件（就绪状态达成），并且是在选择器中注册过的IO事件，就会被选择器选中，并放入SelectionKey（选择键）的集合中。
+SelectionKey是什么呢？简单地说，**SelectionKey就是那些被选择器选中的IO事件**。前面讲到，一个IO事件发生（就绪状态达成）后，如果之前在选择器中注册过，就会被选择器选中，并放入SelectionKey中；如果之前没有注册过，那么即使发生了IO事件，也不会被选择器选中。SelectionKey和IO的关系可以简单地理解为SelectionKey就是被选中了的IO事件。
+在实际编程时，SelectionKey的功能是很强大的。通过SelectionKey，不仅可以获得通道的IO事件类型（比如SelectionKey.OP_READ），还可以获得发生IO事件所在的通道。另外，还可以获得选择器实例。
+### 选择器使用流程
+选择器的使用主要有以下三步：
+（1）获取选择器实例。选择器实例是通过调用静态工厂方法open()来获取的
+（2）将通道注册到选择器实例。要实现选择器管理通道，需要将通道注册到相应的选择器上
+（3）选出感兴趣的IO就绪事件（选择键集合）。
+
+# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper第4章鼎鼎大名的Reactor模式摘抄
+## Reactor模式的重要性
+**高性能网络编程**都绕不开Reactor模式。很多著名的服务器软件或者中间件都是基于Reactor模式实现的。例如，“全宇宙有名的、高性能”的Web服务器Nginx就是基于Reactor模式的；如雷贯耳的Redis，作为高性能的缓存服务器之一，也是基于Reactor模式的；目前热门的在开源项目中应用极为广泛的高性能通信中间件Netty，还是基于Reactor模式的。
+
+## 单线程Reactor模式介绍
+![alt text](Java编程之Java高并发核心编程之NIO/Reactor-single.png)
+**Reactor模式有点类似事件驱动模式。**
+在事件驱动模式中，当有事件触发时，事件源会将事件分发到Handler（处理器），由Handler负责事件处理。Reactor模式中的反应器角色类似于事件驱动模式中的事件分发器（Dispatcher）角色。
+**Reactor模式由Reactor线程、Handlers处理器两大角色组成**，两大角色的职责分别如下：
+（1）Reactor线程的职责：负责响应IO事件，当检测到一个IO事件时将其发送给相应的Handler处理器去处理。这里的IO事件就是NIO中选择器查询出来的通道IO事件。
+（2）Handlers处理器的职责：非阻塞的执行业务处理逻辑。与IO事件（或者选择键）绑定，负责IO事件的处理，完成真正的连接建立、通道的读取、处理业务逻辑、负责将结果写到通道等。
+### 单线程Reactor模式的缺点
+单线程Reactor模式是基于Java的NIO实现的。相对于传统的多线程OIO，Reactor模式不再需要启动成千上万条线程，避免了线程上下文的频繁切换，服务端的效率自然是大大提升了。
+在单线程Reactor模式中，Reactor和Handler都在同一条线程中执行。这样，带来了一个问题：当其中某个Handler阻塞时，会导致其他所有的Handler都得不到执行。在这种场景下，被阻塞的Handler不仅仅负责输入和输出处理的传输处理器，还包括负责新连接监听的AcceptorHandler处理器，可能导致服务器无响应。这是一个非常严重的缺陷，导致单线程反应器模型在生产场景中使用得比较少。
+除此之外，目前的服务器都是多核的，单线程Reactor模式模型不能充分利用多核资源。总之，在高性能服务器应用场景中，单线程Reactor模式实际使用的很少。
+
+## 多线程Reactor模式介绍
+Reactor和Handler挤在单个线程中会造成非常严重的性能缺陷，可以使用多线程来对基础的Reactor模式进行改造和演进。
+### 多线程版本的Reactor模式演进
+多线程Reactor的演进分为两个方面：
+（1）**升级Handler**。既要使用多线程，又要尽可能高效率，则可以考虑使用线程池。
+（2）**升级Reactor**。可以考虑引入多个Selector（选择器），提升选择大量通道的能力。
+总体来说，多线程版本的Reactor模式大致如下：
+（1）将负责数据传输处理的IOHandler处理器的执行放入独立的线程池中。这样，业务处理线程与负责新连接监听的反应器线程就能相互隔离，避免服务器的连接监听受到阻塞。
+（2）如果服务器为多核的CPU，可以将反应器线程拆分为多个子反应器（SubReactor）线程；同时，引入多个选择器，并且为每一个SubReactor引入一个线程，一个线程负责一个选择器的事件轮询。这样充分释放了系统资源的能力，也大大提升了反应器管理大量连接或者监听大量传输通道的能力。
+多线程版本反应器MultiThreadEchoServerReactor的逻辑模型如图所示
+![alt text](Java编程之Java高并发核心编程之NIO/Reactor-multithread.png)
+## Reactor模式的优缺点
+在总结Reactor模式的优点和缺点之前，先看看Reactor模式和其他模式的对比，加强一下对它的理解。
+（1）**Reactor模式和生产者消费者模式对比**
+**二者的相似之处**：在一定程度上，Reactor模式有点类似生产者消费者模式。在生产者消费者模式中，一个或多个生产者将事件加入一个队列中，一个或多个消费者主动从这个队列中拉取（Pull）事件来处理。
+**二者的不同之处**：Reactor模式是基于查询的，没有专门的队列去缓冲存储IO事件，去缓冲存储IO事件，查询到IO事件之后，反应器会根据不同IO选择键（事件）将其分发给对应的Handler来处理。
+（2）**Reactor模式和观察者模式对比**
+**二者的相似之处**：在Reactor模式中，当查询到IO事件后，服务处理程序使用单路/多路分发（Dispatch）策略，同步分发这些IO事件。观察者模式（Observer Pattern）也被称作发布/订阅模式，它定义了一种依赖关系，让多个观察者同时监听某一个主题（Topic）。这个主题对象在状态发生变化时会通知所有观察者，它们能够执行相应的处理。
+**二者的不同之处**：在Reactor模式中，Handler实例和IO事件（选择键）的订阅关系基本上是一个事件绑定到一个Handler，每一个IO事件（选择键）被查询后，反应器会将事件分发给所绑定的Handler，也就是一个事件只能被一个Handler处理；在观察者模式中，同一时刻、同一主题可以被订阅过的多个观察者处理。
+最后，总结一下Reactor模式的优点和缺点。作为高性能的IO模式，Reactor模式的优点如下：
+ - 响应快，虽然同一反应器线程本身是同步的，但是不会被单个连接的IO操作所阻塞。
+ - 编程相对简单，最大限度避免了复杂的多线程同步，也避免了多线程各个进程之间切换的开销。
+ - 可扩展，可以方便地通过增加反应器线程的个数来充分利用CPU资源。
+Reactor模式的缺点如下：
+ - Reactor模式增加了一定的复杂性，因而有一定的门槛，并且不易于调试。
+ - Reactor模式依赖于操作系统底层的IO多路复用系统调用的支持，如Linux中的epoll系统调用。如果操作系统的底层不支持IO多路复用，Reactor模式不会那么高效。
+ - 在同一个Handler业务线程中，如果出现一个长时间的数据读写，就会影响这个反应器中其他通道的IO处理。例如，在大文件传输时，IO操作就会影响其他客户端的响应时间。对于这种操作，还需要进一步对Reactor模式进行改进。
+
+<1-4章完>
 # 参考文献或转载相关：
