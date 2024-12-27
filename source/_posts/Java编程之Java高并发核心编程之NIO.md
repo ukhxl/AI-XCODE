@@ -23,7 +23,7 @@ cover: /img/defaultcover-top.jpeg
 ---
 >内容来自于《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper
 
-# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper内容介绍
+# 《Java高并发核心编程》卷1：内容介绍
 
 第1～4章从操作系统的底层原理开始，浅显易懂地揭秘高并发IO的底层原理，并介绍如何让单体Java应用支持百万级的高并发；从传统的阻塞式OIO开始，细致地解析Reactor高性能模式，介绍高性能网络开发的基础知识。这些非常底层的原理知识和基础知识非常重要，是开发过程中解决Java实际问题必不可少的。
 
@@ -37,7 +37,7 @@ cover: /img/defaultcover-top.jpeg
 
 第15章通过CrazyIM项目为大家介绍一个亿级流量的高并发IM系统模型，这个高并发架构的系统模型不仅仅限于IM系统，通过简单的调整和适配就可以应用于当前主流的Java后台系统。
 
-# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper自序摘抄
+# 《Java高并发核心编程》卷1：自序摘抄
 
 目前**学习技术的途径**大致有三种：
 （1）阅读博文；通过途径1（阅读博文）获得的知识，往往过于碎片化，难成体系。这种途径更适用于了解技术趋势、解决问题时进行资料查阅。
@@ -51,7 +51,7 @@ cover: /img/defaultcover-top.jpeg
  - （4）**《Java高并发核心编程　卷2：多线程、锁、JMM、JUC、高并发设计模式》**：聚焦Java高并发基础知识，内容包括多线程、线程池、JMM内存模型、JUC并发包、AQS同步器、高并发容器类、高并发设计模式等。
  - （5）**《Java高并发核心编程　卷3》（最终书名待定）**：覆盖Kafka、RocketMQ、ElasticSearch等重要的高并发中间件的核心原理和编程知识。
 
-# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper第1章高并发必备技能摘抄
+# 《Java高并发核心编程》卷1：第1章高并发必备技能摘抄
 
 随着5G应用、多终端应用、物联网应用、工业互联应用、大数据应用、人工智能应用的飞速发展，高并发开发时代已然到来，能够驾驭高并发和大数据的物联网架构师、高并发架构师、大数据架构师、Java高级工程师在人才市场也随之成为“香饽饽”，**Netty、Redis、ZooKeeper、高性能HTTP服务器组件（如Nginx）、高并发Java组件（JUC包）等则成为广大Java工程师所必须掌握的开发技能。**
 
@@ -133,7 +133,7 @@ Nginx是一个强大的Web服务器软件，用于处理高并发的HTTP请求�
 ![alt text](Java编程之Java高并发核心编程之NIO/microservices-rpc.png)
 **微服务Provider实例之间的RPC在Spring Cloud全家桶技术体系中是由Feign基于Ribbon完成的**，并由**Hystrix组件提供RPC的熔断、回退、限流**等保护。
 
-# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper第2章高并发IO的底层原理摘抄
+# 《Java高并发核心编程》卷1：第2章高并发IO的底层原理摘抄
 
 ## IO读写的基本原理
 ### 操作系统的内核空间与用户空间
@@ -281,7 +281,7 @@ hard nofile 1000000
 soft nofile表示软性极限，hard nofile表示硬性极限。
 举个实际例子，在使用和安装目前非常流行的分布式搜索引擎ElasticSearch时，必须修改这个文件，以增加最大的文件描述符的极限值。当然，在生产环境运行Netty时，也需要修改/etc/security/limits.conf文件来增加文件描述符数量的极限值。
 
-# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper第3章Java NIO核心详解摘抄
+# 《Java高并发核心编程》卷1：第3章Java NIO核心详解摘抄
 
 ## Java NIO组件介绍
 高性能的Java通信绝对离不开Java NIO组件，现在**主流的技术框架或中间件服务器都使用了Java NIO组件，譬如Tomcat、Jetty、Netty**。
@@ -392,7 +392,8 @@ SelectionKey是什么呢？简单地说，**SelectionKey就是那些被选择器
 （2）将通道注册到选择器实例。要实现选择器管理通道，需要将通道注册到相应的选择器上
 （3）选出感兴趣的IO就绪事件（选择键集合）。
 
-# 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper第4章鼎鼎大名的Reactor模式摘抄
+# 《Java高并发核心编程》卷1：第4章鼎鼎大名的Reactor模式摘抄
+
 ## Reactor模式的重要性
 **高性能网络编程**都绕不开Reactor模式。很多著名的服务器软件或者中间件都是基于Reactor模式实现的。例如，“全宇宙有名的、高性能”的Web服务器Nginx就是基于Reactor模式的；如雷贯耳的Redis，作为高性能的缓存服务器之一，也是基于Reactor模式的；目前热门的在开源项目中应用极为广泛的高性能通信中间件Netty，还是基于Reactor模式的。
 
