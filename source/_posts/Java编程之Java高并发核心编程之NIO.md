@@ -10,6 +10,8 @@ tags:
   - AIO
   - Feign
   - Nginx
+  - LVS
+  - 高并发编程
 description: ' '
 categories:
   - AI-X开发
@@ -280,5 +282,49 @@ soft nofile表示软性极限，hard nofile表示硬性极限。
 举个实际例子，在使用和安装目前非常流行的分布式搜索引擎ElasticSearch时，必须修改这个文件，以增加最大的文件描述符的极限值。当然，在生产环境运行Netty时，也需要修改/etc/security/limits.conf文件来增加文件描述符数量的极限值。
 
 # 《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper第3章Java NIO核心详解摘抄
+
+## Java NIO组件介绍
+高性能的Java通信绝对离不开Java NIO组件，现在**主流的技术框架或中间件服务器都使用了Java NIO组件，譬如Tomcat、Jetty、Netty**。
+在1.4版本之前，Java IO类库是阻塞IO；
+从1.4版本开始，引进了新的异步IO库，被称为Java New IO类库，简称为Java NIO。New IO类库的目标就是要让Java支持非阻塞IO，基于此，更多的人喜欢称Java NIO为非阻塞IO（Non-Blocking IO），称“老的”阻塞式Java IO为OIO（Old IO）。总体上说，NIO弥补了原来面向流的OIO同步阻塞的不
+足，为标准Java代码提供了高速、面向缓冲区的IO。
+
+Java NIO类库包含以下三个**核心组件**：
+    Channel（通道）
+    Buffer（缓冲区）
+    Selector（选择器）
+理解了第2章的四种IO模型，大家一眼就能识别出来**Java NIO属于第三种模型——IO多路复用模型**。只不过，Java NIO组件提供了统一的API，为大家屏蔽了底层的操作系统的差异。
+
+### NIO和OIO的对比
+在Java中，NIO和OIO的区别主要体现在三个方面：
+（1）OIO是面向流（Stream Oriented）的，NIO是面向缓冲区（Buffer Oriented）的。
+在一般的OIO操作中，面向字节流或字符流的IO操作总是以流式的方式顺序地从一个流（Stream）中读取一个或多个字节，因此，我们不能随意改变读取指针的位置。在NIO操作中则不同，NIO中引入了Channel和Buffer的概念。面向缓冲区的读取和写入只需要从通道读取数据到缓冲区中，或将数据从缓冲区写入通道中。NIO不像OIO那样是顺序操作，它可以随意读取Buffer中任意位置的数据。
+（2）OIO的操作是阻塞的，而NIO的操作是非阻塞的。即NIO使用了通道和通道的多路复用技术。
+（3）OIO没有选择器（Selector）的概念，而NIO有选择器的概念。NIO的实现是基于底层选择器的系统调用的，所以NIO需要底层操作系统提供支持；而OIO不需要用到选择器。
+### Java NIO类库之通道
+在OIO中，同一个网络连接会关联到两个流：一个是输入流（Input Stream），另一个是输出流（Output Stream）。Java应用程序通过这两个流不断地进行输入和输出的操作。
+在NIO中，一个网络连接使用一个通道表示，所有NIO的IO操作都是通过连接通道完成的。一个通道类似于OIO中两个流的结合体，既可以从通道读取数据，也可以向通道写入数据。
+### Java NIO类库之选择器
+在Java应用层面，**如何实现对多个文件描述符的监视呢**？需要用到一个非常重要的Java NIO组件——选择器。选择器可以理解为一个IO事件的监听与查询器。通过选择器，一个线程可以查询多个通道的IO事件的就绪状态。
+从编程实现维度来说，**IO多路复用编程的第一步是把通道注册到选择器中**，第二步是通过选择器所提供的事件查询（select）方法来查询这些注册的通道是否有已经就绪的IO事件（例如可读、可写、网络连接完成等）。
+**由于一个选择器只需要一个线程进行监控**，因此我们可以很简单地使用一个线程，通过选择器去管理多个连接通道。
+与OIO相比，**NIO使用选择器的最大优势是系统开销小**。系统不必为每一个网络连接（文件描述符）创建进程/线程，从而大大减少了系统的开销。总之，一个线程负责多个连接通道的IO处理是非常高效的，这种高效来自Java的选择器组件Selector及其底层的操作系统IO多路复用技术的支持。
+
+### Java NIO类库之缓冲区
+应用程序与通道的交互主要是进行数据的读取和写入。**为了完成NIO的非阻塞读写操作，NIO为大家准备了第三个重要的组件—— Buffer**。所谓通道的读取，就是将数据从通道读取到缓冲区中；所谓通道的写入，就是将数据从缓冲区写入通道中。缓冲区的使用是面向流进行读写操作的OIO所没有的，也是NIO非阻塞的重要前提和基础之一
+
+## 详解NIO Buffer类及其属性
+NIO的Buffer本质上是一个内存块，既可以写入数据，也可以从中读取数据。Java NIO中代表缓冲区的Buffer类是一个抽象类，位于java.nio包中。
+NIO的Buffer内部是一个内存块（数组），与普通的内存块（Java数组）不同的是：NIO Buffer对象提供了一组比较有效的方法，用来进行写入和读取的交替访问。
+### Buffer类
+Buffer类是一个抽象类，对应于Java的主要数据类型。在NIO中，有8种缓冲区类，分别是ByteBuffer、CharBuffer、DoubleBuffer、FloatBuffer、IntBuffer、LongBuffer、ShortBuffer、MappedByteBuffer。前7种Buffer类型覆盖了能在IO中传输的所有Java基本数据类型，第8种类型是一种专门用于内存映射的ByteBuffer类型。不同的Buffer子类可以操作的数据类型能够通过名称进行判断，比如IntBuffer只能操作Integer类型的对象。实际上，**使用最多的是ByteBuffer（二进制字节缓冲区）类型**。
+
+为了记录读写的状态和位置，Buffer类额外提供了一些重要的属性，其中有三个重要的成员属性：
+capacity（容量）属性：Buffer类的capacity属性表示内部容量的大小。一旦写入的对象数量超过了capacity，缓冲区就满了，不能再写入了。
+position（读写位置）属性：Buffer类的position属性表示当前的位置。position属性的值与缓冲区的读写模式有关。
+limit（读写的限制）属性：Buffer类的limit属性表示可以写入或者读取的数据最大上限，其属性值的具体含义也与缓冲区的读写模式有关。
+除了以上capacity、position、limit三个重要的成员属性之外，Buffer还有一个比较重要的标记属性：mark（标记）属性。该属性的大致作用为：在缓冲区操作过程当中，可以将当前的position值临时存入mark属性中；需要的时候，再从mark中取出暂存的标记值，恢复到position属性中，重新从position位置开始处理。
+![alt text](Java编程之Java高并发核心编程之NIO/buffer-properties.png)
+
 
 # 参考文献或转载相关：
