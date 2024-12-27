@@ -133,7 +133,7 @@ Nginx是一个强大的Web服务器软件，用于处理高并发的HTTP请求�
 ![alt text](Java编程之Java高并发核心编程之NIO/microservices-rpc.png)
 **微服务Provider实例之间的RPC在Spring Cloud全家桶技术体系中是由Feign基于Ribbon完成的**，并由**Hystrix组件提供RPC的熔断、回退、限流**等保护。
 
-# 《Java高并发核心编程》卷1：第2章高并发IO的底层原理摘抄
+# 《Java高并发核心编程》卷1：第2章高并发IO底层原理
 
 ## IO读写的基本原理
 ### 操作系统的内核空间与用户空间
@@ -281,7 +281,7 @@ hard nofile 1000000
 soft nofile表示软性极限，hard nofile表示硬性极限。
 举个实际例子，在使用和安装目前非常流行的分布式搜索引擎ElasticSearch时，必须修改这个文件，以增加最大的文件描述符的极限值。当然，在生产环境运行Netty时，也需要修改/etc/security/limits.conf文件来增加文件描述符数量的极限值。
 
-# 《Java高并发核心编程》卷1：第3章Java NIO核心详解摘抄
+# 《Java高并发核心编程》卷1：第3章Java NIO核心详解
 
 ## Java NIO组件介绍
 高性能的Java通信绝对离不开Java NIO组件，现在**主流的技术框架或中间件服务器都使用了Java NIO组件，譬如Tomcat、Jetty、Netty**。
@@ -392,7 +392,7 @@ SelectionKey是什么呢？简单地说，**SelectionKey就是那些被选择器
 （2）将通道注册到选择器实例。要实现选择器管理通道，需要将通道注册到相应的选择器上
 （3）选出感兴趣的IO就绪事件（选择键集合）。
 
-# 《Java高并发核心编程》卷1：第4章鼎鼎大名的Reactor模式摘抄
+# 《Java高并发核心编程》卷1：第4章鼎鼎大名的Reactor模式
 
 ## Reactor模式的重要性
 **高性能网络编程**都绕不开Reactor模式。很多著名的服务器软件或者中间件都是基于Reactor模式实现的。例如，“全宇宙有名的、高性能”的Web服务器Nginx就是基于Reactor模式的；如雷贯耳的Redis，作为高性能的缓存服务器之一，也是基于Reactor模式的；目前热门的在开源项目中应用极为广泛的高性能通信中间件Netty，还是基于Reactor模式的。
