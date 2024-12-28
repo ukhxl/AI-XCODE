@@ -53,6 +53,7 @@ Reactor模式中IO事件的处理流程大致分为4步，具体如下：
 >Reactor模式的IO事件处理流程比较重要，是学习Netty的基础性和铺垫性知识。如果这里看不懂，就先回到前面有关Reactor模式详细介绍的部分内容，回头再学习一下Reactor模式原理。
 
 ### Netty中的Channel
+
 Channel组件是Netty中非常重要的组件，为什么首先要说的是Channel组件呢？原因是：Reactor模式和通道紧密相关，反应器的查询和分发的IO事件都来自Channel组件。
 Netty中不直接使用Java NIO的Channel组件，对Channel组件进行了自己的封装。Netty实现了一系列的Channel组件，为了支持多种通信协议，换句话说，对于每一种通信连接协议，Netty都实现了自己的通道。除了Java的NIO，Netty还提供了Java面向流的OIO处理通道。
 总结起来，对应到不同的协议，Netty实现了对应的通道，每一种协议基本上都有NIO和OIO两个版本。
@@ -67,7 +68,7 @@ Netty中不直接使用Java NIO的Channel组件，对Channel组件进行了自�
  - OioDatagramChannel：同步阻塞式UDP传输通道。
  - OioSctpChannel：同步阻塞式Sctp传输通道。
  - OioSctpServerChannel：同步阻塞式Sctp服务端监听通道。
- - 
+
 一般来说，服务端编程用到最多的通信协议还是TCP，对应的Netty传输通道类型为NioSocketChannel类、Netty服务器监听通道类型为NioServerSocketChannel。不论是哪种通道类型，在主要的API和使用方式上和NioSocketChannel类基本都是相同的，更多是底层的传输协议不同，而Netty帮大家极大地屏蔽了传输差异。如果没有特殊情况，本书的很多案例都将以NioSocketChannel通道为主。
 在Netty的NioSocketChannel内部封装了一个Java NIO的SelectableChannel成员，通过对该内部的Java NIO通道的封装，对Netty的NioSocketChannel通道上的所有IO操作最终都会落地到Java NIO的SelectableChannel底层通道。NioSocketChannel的继承关系图如图所示。
 ![alt text](Java编程之Java高并发核心编程学习之第5-8章Netty技术/NioSockertChannel-extends.png)
