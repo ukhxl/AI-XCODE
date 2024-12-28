@@ -101,7 +101,6 @@ DR模式也叫直接路由、三角传输模式。DR模式下需要LVS和RS集�
 
 ## Http的演进
 
-![alt text](Java编程之Java高并发核心编程学习之第9-12章Netty网络实现/http-version.png)
 
 ## 基于Netty实现简单的Web服务器
 
