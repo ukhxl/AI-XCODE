@@ -18,6 +18,7 @@ categories:
   - AI-X开发
   - 编程开发
 swiper_index: 
+abbrlink: d1ee0423
 sticky: 
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
