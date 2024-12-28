@@ -98,9 +98,9 @@ DR模式也叫直接路由、三角传输模式。DR模式下需要LVS和RS集�
 在十万级甚至千万级QPS的Web应用架构过程中，如何提高平台内部的接入层Nginx到服务层Tomcat（或者其他Java容器）之间的HTTP通信能力涉及高并发HTTP通信以及TCP、HTTP等基础的知识。接下来，本书从HTTP应用层协议开始为大家解读这些作为Java核心工程师、架构师所必备的基础知识。
 
 ## 详解HTTP应用层协议
-
-## 'Http'的演进
 ![alt text](Java编程之Java高并发核心编程学习之第9-12章Netty网络实现/http-version.png)
+## 'Http'的演进
+
 ## 基于Netty实现简单的Web服务器
 
 ### 基于Netty的HTTP请求的处理流程
