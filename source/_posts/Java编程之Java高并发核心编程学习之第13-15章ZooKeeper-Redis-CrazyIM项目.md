@@ -1,5 +1,5 @@
 ---
-title: Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM项目
+title: Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM
 date: 2024-12-28T10:23:31+00:00
 tags:
   - JAVA
@@ -99,10 +99,10 @@ ZooKeeper官方的客户端API提供了基本的操作，比如创建会话、�
 （2）号排在前面的可以先取水。
 （3）先到的排在前面，后到的一个一个挨着在井边排成一队。
 取水示意图如图所示。
-source/_posts/Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM项目/queue-water.png
+![alt text](Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM项目/queue-water.png)
 这种排队取水模型就是一种锁的模型。排在最前面的号拥有取水权，就是一种典型的独占锁。另外，先到先得，号排在前面的人先取到水，取水之后就轮到下一个号取水，挺公平的，说明它是一种公平锁。
 什么是可重入锁？假定取水时以家庭为单位，家庭的某人拿到号，其他的家庭成员过来打水，这时不用再取号，如图所示。
-![alt text](Java编程之Java高并发核心编程学习之第9-12章Netty网络实现/queue-water-2.png)
+![alt text](Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM项目/queue-water-2.png)
 在图中，排在1号的家庭，老公取号，假设其老婆来了，直接排第一个。再看2号，父亲正在打水，假设其儿子和女儿也到井边了，直接排第二个。总之，如果取水时以家庭为单位，则同一个家庭可以直接复用排号，不用从后面排起重新取号。
 在上面这个故事模型中，取号一次，可以多次取水，其原理为可重入锁的模型。在重入锁模型中，一把独占锁可以被多次锁定，这就叫作可重入锁。
 ### ZooKeeper分布式锁的原理
@@ -110,7 +110,7 @@ source/_posts/Java编程之Java高并发核心编程学习之第13-15章ZooKeepe
 （1）ZooKeeper的每一个节点都是一个天然的顺序发号器。
 在每一个节点下面创建临时顺序节点（EPHEMERAL_SEQUENTIAL）类型，新的子节点后面会加上一个次序编号，而这个生成的次序编号是上一个生成的次序编号加一。
 例如，有一个用于发号的节点“/test/lock”为父节点，可以在这个父节点下面创建相同前缀的临时顺序子节点，假定相同的前缀为“/test/lock/seq-”。第一个创建的子节点基本上应该为/test/lock/seq-0000000000，下一个节点则为/test/lock/seq-0000000001，以此类推，如图所示。
-![alt text](Java编程之Java高并发核心编程学习之第9-12章Netty网络实现/zookeeper-test-lock.png)
+![alt text](Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM项目/zookeeper-test-lock.png)
 
 （2）ZooKeeper节点的递增有序性可以确保锁的公平。
 一个ZooKeeper分布式锁需要创建一个父节点，尽量是持久节点（PERSISTENT类型），然后每个要获得锁的线程都在这个节点下创建一个临时顺序节点，因为ZooKeeper节点是按照创建的次序依次递增的。
@@ -162,7 +162,7 @@ SpEL（Spring Expression Language，Spring表达式语言）。提供一种强�
 本章结合分布式缓存Redis、分布式协调ZooKeeper、高性能通信Netty，从架构的维度设计一套亿级IM的高并发架构方案，并从学习和实战的角度出发，联合“疯狂创客圈”社群的高性能发烧友一起持续进行一个支持亿级流量的IM项目开发与迭代，该项目暂时被命名为CrazyIM。
 ## 支撑亿级流量的高并发IM架构的理论基础
 支撑亿级流量的高并发IM通信需要用到Netty集群、ZooKeeper集 群、Redis集群、MySQL集群、Spring Cloud Web服务集群、RocketMQ 消息队列集群等，具体如图所示
-![alt text](Java编程之Java高并发核心编程学习之第9-12章Netty网络实现/high-concurrent-im.png)
+![alt text](Java编程之Java高并发核心编程学习之第13-15章ZooKeeper-Redis-CrazyIM项目/high-concurrent-im.png)
 ## 分布式IM的命名服务的实战案例
 ## Worker集群的负载均衡的实战案例
 ## 即时通信消息的路由和转发的实战案例
