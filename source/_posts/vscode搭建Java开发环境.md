@@ -34,6 +34,8 @@ sticky:
     5、找到并安装 “Spring Boot Extension Pack”。安装过程中可能会比较慢，耐心等待即可。
 
 **配置Maven：**
+>POM（Project Object Model，项目对象模型）是我们使用Maven的核心。pom文件使用XML语言编写，定义了项目的基本信息，用于描述项目如何构建，声明项目依赖等。
+>Maven中的坐标由以下3部分构成：groupId代表组信息，通常是公司或者组织；artifactId是项目在组内的唯一标识；version就很简单了，代表项目的版本。
 
 点左下角的设置图标->设置，打开设置内容筛选框，输入maven，然后点击右侧的打开json格式setting：
 
