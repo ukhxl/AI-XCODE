@@ -10,6 +10,14 @@ type: timeline
 <!-- timeline  12-18 -->
 
 <!-- endtimeline -->
+
+<!-- timeline  12-28 -->
+Maven中的坐标由以下3部分构成：
+groupId,代表组信息，通常是公司或者组织
+artifactId是项目在组内的唯一标识
+version代表项目的版本
+<!-- endtimeline -->
+
 <!-- timeline  12-29 -->
 外表决定了我是否愿意去了解你的内在，而内在决定了我会不会一票否决你的外表
 <!-- endtimeline -->

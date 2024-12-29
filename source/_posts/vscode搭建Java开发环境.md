@@ -114,11 +114,10 @@ sticky:
 ![alt text](vscode搭建Java开发环境/create-project-spring-version.png)
 
 选择需要引入的包，引入如下几个包即可满足web开发：
-
-    DevTools（代码修改热更新，无需重启）
-    Web（集成tomcat、SpringMVC）
-    Lombok（智能生成setter、getter、toString等接口，无需手动生成，代码更简介）
-    Thymeleaf （模板引擎）。
+ - DevTools（代码修改热更新，无需重启）
+ - Web（集成tomcat、SpringMVC）
+ - **Lombok（智能生成setter、getter、toString等接口，无需手动生成，代码更简介）**
+ - Thymeleaf （模板引擎）。
 
 选择好要引入的包后直接回车，在新弹出的窗口中选择项目路径，至此Spring Boot项目创建完成。
 
