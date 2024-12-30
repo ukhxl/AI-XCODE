@@ -7,18 +7,18 @@ type: timeline
 {% timeline 2024,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
-<!-- timeline  12-18 -->
-
+<!-- timeline  12-30 -->
+注册～项目~运营
 <!-- endtimeline -->
 
-<!-- timeline  12-28 -->
+<!-- timeline  12-29 -->
 Maven中的坐标由以下3部分构成：
 groupId,代表组信息，通常是公司或者组织
 artifactId是项目在组内的唯一标识
 version代表项目的版本
 <!-- endtimeline -->
 
-<!-- timeline  12-29 -->
+<!-- timeline  12-28 -->
 外表决定了我是否愿意去了解你的内在，而内在决定了我会不会一票否决你的外表
 <!-- endtimeline -->
 <!-- timeline  12-26 -->
