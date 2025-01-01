@@ -12,6 +12,10 @@ type: timeline
 mysql数据页-索引页
 <!-- endtimeline -->
 
+{% endtimeline %}
+
+{% timeline 2024,blue %}
+<!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- timeline  12-31 -->
 ```
 *&a=25指针的理解
