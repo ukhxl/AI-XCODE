@@ -5,7 +5,7 @@ type: timeline
 ---
 # AI-X 站点 来自于头脑风暴
 
-{% timeline 2025,blue %}
+{% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
 <!-- timeline  01-01 -->
@@ -14,7 +14,7 @@ mysql数据页-索引页
 
 {% endtimeline %}
 
-{% timeline 2024,blue %}
+{% timeline 2024 龙年大吉,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- timeline  12-31 -->
 ```
