@@ -4,9 +4,19 @@ date: 2024-11-01 19:04:39
 type: timeline
 ---
 # AI-X 站点 来自于头脑风暴
+{% timeline 2025,blue %}
+<!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
+<!-- 复制的开始点
+<!-- timeline  2025-01-01 -->
+mysql数据页-索引页
+<!-- endtimeline -->
+
 {% timeline 2024,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- 复制的开始点
+<!-- timeline  12-31 -->
+*&a=25指针的理解
+<!-- endtimeline -->
 <!-- timeline  12-30 -->
 注册～项目~运营
 <!-- endtimeline -->
