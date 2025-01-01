@@ -8,7 +8,7 @@ type: timeline
 {% timeline 2025,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
-<!-- timeline  2025-01-01 -->
+<!-- timeline  01-01 -->
 mysql数据页-索引页
 <!-- endtimeline -->
 
