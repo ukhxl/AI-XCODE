@@ -7,6 +7,14 @@ type: timeline
 
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
+<!-- timeline  01-04 Happy New Year -->
+|语言|开发领域|
+|--------|---------|
+|C/C++语言|系统软件/数据库软件等|
+|Java/JavaScript|企业应用级软件等|
+|Python|数据处理及系统运维等|
+|。。。|。。。|
+<!-- endtimeline -->
 <!-- timeline  01-03 Happy New Year -->
 ACL中Permit和Deny永远是一对
 <!-- endtimeline -->
