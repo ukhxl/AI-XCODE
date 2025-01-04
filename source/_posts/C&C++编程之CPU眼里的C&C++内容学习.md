@@ -11,7 +11,7 @@ categories:
   - 编程开发
 swiper_index: 
 sticky: 
-hide: true
+hide: false
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 ---
