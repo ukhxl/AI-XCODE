@@ -1,5 +1,5 @@
 ---
-title: Java编程之Java虚拟机
+title: Java编程之JDK及Java虚拟机
 tags:
   - JVM
   - Java虚拟机
