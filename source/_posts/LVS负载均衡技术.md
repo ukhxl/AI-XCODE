@@ -59,7 +59,7 @@ DNS 负载均衡可能是构建网络服务群集的最简单方法。使用域�
 
 # 三、LVS 的组成及作用
 LVS 由两部分程序组成，包括 ipvs 和 ipvsadm。
-1、 **ipvs(ip virtual server)**：LVS 是基于内核态的 netfilter 框架实现的 IPVS 功能，工作在内核态。用户配置 VIP 等相关信息并传递到 IPVS 就需要用到 ipvsadm 工具。
+1、 **ipvs**(ip virtual server)：LVS 是基于内核态的 netfilter 框架实现的 IPVS 功能，工作在内核态。用户配置 VIP 等相关信息并传递到 IPVS 就需要用到 ipvsadm 工具。
 2、 **ipvsadm**：ipvsadm 是 LVS 用户态的配套工具，可以实现 VIP 和 RS 的增删改查功能，是基于 netlink 或 raw socket 方式与内核 LVS 进行通信的，如果 LVS 类比于 netfilter，那 ipvsadm 就是类似 iptables 工具的地位。
 
 **作用：**
@@ -145,6 +145,7 @@ iptable 是用户层的工具，提供命令行接口，能够向 Netfilter 中�
  - iptables 防火墙（一）- 四表/五链、数据包匹配流程、编写 iptables 规则
  - iptables 防火墙（二）- SNAT / DNAT 策略及应用 |（附体系思维导图）
  - iptables 防火墙（三）- 规则的导出 / 导入、使用防火墙脚本程序 |（附体系思维导图）
+
 通过下图我们可以来了解下 netfilter 的工作机制：
 ![alt text](LVS负载均衡技术/LVS-8.png)
 当数据包通过网络接口进入时，经过链路层之后进入网络层到达PREROUTING，然后根据目标 IP 地址进行查找路由。
