@@ -16,6 +16,8 @@ type: timeline
 |。。。|。。。|
 <!-- endtimeline -->
 <!-- timeline  01-03 Happy New Year -->
+声明式编程 vs 命令式编程
+面向对象编程 vs 面向过程编程
 ACL中Permit和Deny永远是一对
 <!-- endtimeline -->
 <!-- timeline  01-02 Happy New Year -->
