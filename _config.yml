@@ -286,7 +286,7 @@ magnet:
   - name: AI大模型
     display_name: AI大模型
     icon: 📚
-  - name: 深度学习
+  - name: 机器/深度学习
     display_name: 深度学习
     icon: 💡
   - name: 编程开发
