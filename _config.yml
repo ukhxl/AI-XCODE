@@ -274,9 +274,6 @@ magnet:
   type: categories
   devide: 2
   display:
-  - name: AI-X安全
-    display_name: AI-X安全
-    icon: 📚
   - name: AI-X开发
     display_name: AI-X开发
     icon: 🐱
@@ -286,6 +283,9 @@ magnet:
   - name: AI-X拓展
     display_name: AI-X拓展
     icon: 📒
+  - name: AI大模型
+    display_name: AI大模型
+    icon: 📚
   - name: 深度学习
     display_name: 深度学习
     icon: 💡
