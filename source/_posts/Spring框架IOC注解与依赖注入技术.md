@@ -8,8 +8,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程开发
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-ioc-aop.png
+cover: /img/cover-ioc-aop.png
 abbrlink: bda79941
 date: 2024-12-15 17:53:06
 swiper_index:
