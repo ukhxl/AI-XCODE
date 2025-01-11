@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程开发
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-postman.jpeg
+cover: /img/cover-postman.jpeg
 abbrlink: '94262004'
 date: 2024-11-27 23:15:50
 swiper_index:
