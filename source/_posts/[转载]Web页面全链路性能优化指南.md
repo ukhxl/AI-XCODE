@@ -6,7 +6,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 浏览器技术
+  - 前端/浏览器技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 abbrlink: b74a6a9

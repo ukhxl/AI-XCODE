@@ -9,7 +9,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 前端技术
+  - 前端/浏览器技术
 swiper_index: 
 sticky: 
 top_img: /img/defaultcover-top.jpeg

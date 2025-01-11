@@ -5,7 +5,7 @@ cover: /img/cover-hello_world.png
 top_img: /img/background.jpg
 categories:
   - AI-X开发
-  - Hexo技术
+  - 前端/浏览器技术
 tags:
   - AI-X建站
   - Hexo技术

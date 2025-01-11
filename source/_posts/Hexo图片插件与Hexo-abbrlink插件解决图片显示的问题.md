@@ -4,7 +4,7 @@ abbrlink: 293412d2
 date: 2024-11-05 20:10:50
 categories:
  - AI-X开发
- - Hexo技术
+ - 前端/浏览器技术
 tags:
  - Hexo
  - Blog
