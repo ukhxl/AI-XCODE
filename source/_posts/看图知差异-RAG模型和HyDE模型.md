@@ -10,8 +10,8 @@ description: ' '
 categories:
   - AI-X开发
   - AI大模型
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-rag.png
+cover: /img/cover-rag.png
 abbrlink: bbe00818
 date: 2024-11-27 21:21:39
 swiper_index:
