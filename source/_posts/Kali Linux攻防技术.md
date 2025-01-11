@@ -11,7 +11,7 @@ description: >-
   IP 地址。而 CC 攻击则是一种流量不大，但真实的 IP 地址攻击，主要针对网页，消耗服务器的 CPU 资源。
 categories: 
  - AI-X运维
- - 安全/认证/演练
+ - 安全/认证/演练技术
 top_img: /img/background.jpg
 cover: /img/cover-kali.png
 abbrlink: 828c82db

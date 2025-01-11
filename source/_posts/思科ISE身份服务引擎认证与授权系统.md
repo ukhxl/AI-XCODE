@@ -6,7 +6,7 @@ tags:
 description: ' '
 categories: 
  - AI-X运维
- - 安全/认证/演练
+ - 安全/认证/演练技术
 swiper_index: 10
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg

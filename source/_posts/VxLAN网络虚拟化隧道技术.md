@@ -13,7 +13,7 @@ description: >-
   VXLAN 报文。此外，VXLAN 使用 24 比特的网络标识符，理论上可支持多达 16M 的 VXLAN 段。
 categories: 
  - AI-X运维
- - 安全/认证/演练
+ - 安全/认证/演练技术
 top_img: /img/cover-vxlan-new.jpeg
 cover: /img/cover-vxlan-new.jpeg
 abbrlink: 43ba2901
