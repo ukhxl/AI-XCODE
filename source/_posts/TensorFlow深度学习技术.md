@@ -8,7 +8,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 深度学习
+  - 机器/深度学习
 swiper_index: 
 sticky: 
 top_img: /img/defaultcover-top.jpeg

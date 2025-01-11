@@ -7,7 +7,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 深度学习
+  - 机器/深度学习
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-tensor-graph.png
