@@ -5,7 +5,7 @@ tags:
   - version control
 description: ' '
 categories:
-  - AI-X建站
+  - AI-X开发
   - 版本控制
 swiper_index: 10
 top_img: /img/background.jpg

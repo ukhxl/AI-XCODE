@@ -8,7 +8,7 @@ tags:
   - TypeScript
 description: ' '
 categories:
-  - AI-X建站
+  - AI-X开发
   - 前端技术
 swiper_index: 
 sticky: 

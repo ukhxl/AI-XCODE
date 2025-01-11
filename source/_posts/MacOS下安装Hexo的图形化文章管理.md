@@ -7,7 +7,7 @@ categories:
 top_img: /img/background.jpg
 cover: /img/cover-HEXON-LOGO.png
 tags:
-  - AI-X建站
+  - AI-X开发
   - Hexo技术
 ---
 

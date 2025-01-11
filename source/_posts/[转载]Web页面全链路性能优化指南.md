@@ -5,7 +5,7 @@ tags:
   - 浏览器
 description: ' '
 categories:
-  - AI-X建站
+  - AI-X开发
   - 浏览器技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
