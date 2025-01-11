@@ -8,9 +8,9 @@ tags:
  - Publisher
  - Subscriber
 description: " "
-categories:
-  - AI-X安全
-  - 安全相关
+categories: 
+ - AI-X运维
+ - 安全/认证/演练
 swiper_index: 
 sticky: 
 top_img: /img/defaultcover-top.jpeg

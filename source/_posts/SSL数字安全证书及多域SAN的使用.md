@@ -13,9 +13,9 @@ tags:
   - CSR证书
   - Subject Alternative Name
   - SAN
-categories:
-  - AI-X安全
-  - SSL证书安全
+categories: 
+ - AI-X运维
+ - 安全/认证/演练
 swiper_index: 10
 top_img: /img/cover-ssl-certificate.png
 cover: /img/ssl-certificate.png

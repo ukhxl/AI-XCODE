@@ -7,9 +7,9 @@ tags:
   - Authorization
   - Accounting
 description: ' '
-categories:
-  - AI-X安全
-  - 安全相关
+categories: 
+ - AI-X运维
+ - 安全/认证/演练
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 abbrlink: 59ac274e

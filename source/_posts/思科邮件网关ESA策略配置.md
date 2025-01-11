@@ -4,9 +4,9 @@ tags:
   - ESA
   - 邮件网关
 description: ' '
-categories:
-  - AI-X安全
-  - 邮件网关
+categories: 
+ - AI-X运维
+ - 安全/认证/演练
 swiper_index: 10
 top_img: /img/background.jpg
 cover: /img/cover-ciscoesa.png

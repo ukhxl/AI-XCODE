@@ -7,8 +7,8 @@ tags:
  - VPN
 description: " "
 categories: 
- - AI-X安全
- - 隧道技术
+ - AI-X运维
+ - 安全/认证/演练
 swiper_index: 11
 top_img: /img/background.jpg
 cover: /img/VPNtypes.JPG
