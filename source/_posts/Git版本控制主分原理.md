@@ -8,7 +8,7 @@ categories:
   - AI-X开发
   - 版本控制
 swiper_index: 10
-top_img: /img/background.jpg
+top_img: /img/cover-top-dev.jpeg
 cover: /img/cover-gitversion.png
 abbrlink: 6fad9699
 date: 2024-11-12 06:43:06
