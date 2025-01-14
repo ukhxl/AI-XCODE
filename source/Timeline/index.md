@@ -8,7 +8,7 @@ type: timeline
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- timeline  01-13 Happy New Year -->
-休息时心神要内聚，不要外放
+精气神要收敛，内聚，不外放。
 <!-- endtimeline -->
 <!-- timeline  01-04 Happy New Year -->
 |语言|开发领域|
