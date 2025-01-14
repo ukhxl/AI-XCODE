@@ -62,3 +62,8 @@ githubcalendar:
   plus_style: ""
 
     "hexo-butterfly-article-double-row": "^1.0.1",
+
+<!-- timeline  01-14 Happy New Year -->
+反者道之动：质变
+弱者道之用：量变
+<!-- endtimeline -->
