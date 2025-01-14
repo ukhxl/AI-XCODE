@@ -767,14 +767,12 @@ ad:
   # Insert ads in the index (every three posts)
   index: 
   # Insert ads in aside
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6067535447489483"
-     crossorigin="anonymous"></script>
+
   aside: 
   # Insert ads in the post (before pagination)
 
   post:
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6067535447489483"
-     crossorigin="anonymous"></script>
+
     # --------------------------------------
     # Verification
     # --------------------------------------
