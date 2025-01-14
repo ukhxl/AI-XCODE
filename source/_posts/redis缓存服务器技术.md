@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X运维
   - 数据处理/存储技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-redis.jpeg
+cover: /img/cover-redis.jpeg
 abbrlink: '92e71682'
 date: 2024-12-11 19:52:51
 swiper_index:
