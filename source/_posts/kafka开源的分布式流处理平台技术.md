@@ -1,5 +1,5 @@
 ---
-title: kafka开源的分布式流处理平台技术
+title: kafka开源分布式流处理平台技术
 date: 2025-01-16T22:35:28+00:00
 tags:
   - Kafak
@@ -13,7 +13,7 @@ categories:
 swiper_index: 
 sticky: 
 top_img: /img/cover-kafka.png
-cover: /img/cover-kafak.png
+cover: /img/cover-kafka.png
 ---
 # Kafka的常见场景案例介绍：
 
