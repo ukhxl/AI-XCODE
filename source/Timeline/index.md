@@ -9,8 +9,8 @@ type: timeline
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
 <!-- timeline  01-14 Happy New Year -->
-反者道之动：变易、改变、Change.
-弱者道之用：不易、建立、Establish.
+反者道之动：不确定性、变易、改变、Change.
+弱者道之用：有确定性、不易、建立、Establish.
 <!-- endtimeline -->
 
 <!-- timeline  01-13 Happy New Year -->
