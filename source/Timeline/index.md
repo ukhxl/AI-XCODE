@@ -8,6 +8,13 @@ type: timeline
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
+<!-- timeline  01-18 Happy New Year -->
+|Date&Time |Event-Content |DuringTime |
+|-----------|--------------|-----------|
+|2024-12-20|Install Hard Disk| 2Hours|
+|2024-12-21|Clearpass Cluster| 1Days |
+|2025-01-18|Clearpass Cluster| 1Days |
+<!-- endtimeline -->
 <!-- timeline  01-14 Happy New Year -->
 反者道之动：不确定性、变易、改变、Change.
 弱者道之用：有确定性、不易、建立、Establish.
