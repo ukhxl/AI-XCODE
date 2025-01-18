@@ -7,7 +7,9 @@ type: timeline
 
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
-
+<!-- timeline  01-19 Happy New Year -->
+心理建设
+<!-- endtimeline -->
 <!-- timeline  01-18 Happy New Year -->
 |Date&Time |Event-Content |DuringTime |
 |-----------|--------------|-----------|

@@ -63,10 +63,6 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 
-<!-- timeline  01-18 Happy New Year -->
-|Date&Time |Event-Content |DuringTime |
-|-----------|--------------|-----------|
-|2024-12-20|Install Hard Disk| 2Hours|
-|2024-12-21|Clearpass Cluster| 1Days |
-|2025-01-18|Clearpass Cluster| 1Days |
+<!-- timeline  01-19 Happy New Year -->
+心理建设
 <!-- endtimeline -->
