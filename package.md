@@ -64,5 +64,5 @@ githubcalendar:
     "hexo-butterfly-article-double-row": "^1.0.1",
 
 <!-- timeline  01-19 Happy New Year -->
-心理建设
+aruba clearpass import vm 需要扫描网卡：system network-refresh 并重新启动 VM
 <!-- endtimeline -->

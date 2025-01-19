@@ -8,14 +8,18 @@ type: timeline
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- timeline  01-19 Happy New Year -->
-心理建设
+aruba clearpass import vm 需要扫描网卡：system network-refresh 并重新启动 VM
 <!-- endtimeline -->
+
 <!-- timeline  01-18 Happy New Year -->
 |Date&Time |Event-Content |DuringTime |
 |-----------|--------------|-----------|
 |2024-12-20|Install Hard Disk| 2Hours|
 |2024-12-21|Clearpass Cluster| 1Days |
 |2025-01-18|Clearpass Cluster| 1Days |
+<!-- endtimeline -->
+<!-- timeline  01-17 Happy New Year -->
+心理建设
 <!-- endtimeline -->
 <!-- timeline  01-14 Happy New Year -->
 反者道之动：不确定性、变易、改变、Change.
