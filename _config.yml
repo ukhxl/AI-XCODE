@@ -283,7 +283,7 @@ magnet:
   - name: AI-X拓展
     display_name: AI-X拓展
     icon: 📒
-  - name: AI大模型
+  - name: 大模型/神经网络
     display_name: AI大模型
     icon: 📚
   - name: 机器/深度学习

@@ -7,7 +7,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 编程开发
+  - 编程/开发技术
 top_img: /img/cover-ioc-aop.png
 cover: /img/cover-ioc-aop.png
 abbrlink: bda79941
