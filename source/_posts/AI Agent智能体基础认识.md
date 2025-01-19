@@ -12,8 +12,8 @@ categories:
   - 大模型/神经网络
 swiper_index: 
 sticky: 
-top_img: /img/cover-aiagents.webp
-cover: /img//cover-aiagents.webp
+top_img: /img/cover-aiagents.png
+cover: /img//cover-aiagents.png
 ---
 
 在人工智能的浪潮中，AI Agent作为新一代的技术革命，正逐渐走进我们的视野。AI Agent不仅仅是工具，更是连接复杂任务的关键纽带，它们能够理解自然语言、生成响应以及执行具体行动。
