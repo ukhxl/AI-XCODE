@@ -41,26 +41,33 @@ DOM 定义一系列不同的节点类型，其中最常用的节点类型包括�
 
 ### 文档节点
 文档节点(Document Node)，代表整个 HTML 或 XML 文档本身，是 DOM 树的根节点如在浏览器中，document对象就是 DOM 树的文档节点，它提供了对整个页面的访问接口
+
 ### 文档类型节点
 文档类型节点(DocumentType Node)，表示文档类型声明，例如<!DOCTYPE html>这种节点通常在 HTML 或 XML 文档的开头
+
 ## 文档片段节点
 文档片段节点(DocumentFragment Node)，是一种轻量级的Document对象，不是文档的一部分，但可以用来存储临时的 DOM 元素通常用来批量操作 DOM，避免频繁的页面重排，提高性能
+
 ### 元素节点
-元素节点(Element Node)，表示 HTML 或 XML 中的元素标签例如：<div>,<p>,<ul>,<a>等；通过元素节点(对象)，可以修改标签的属性、添加子元素、删除元素等常见的获取方式有：
+元素节点(Element Node)，表示 HTML 或 XML 中的元素标签例如：`<div>`,`<p>`,`<ul>`,`<a>`等；通过元素节点(对象)，可以修改标签的属性、添加子元素、删除元素等常见的获取方式有：
  - 通过getElementById、querySelector等方法获取元素节点
  - 或通过createElement创建节点
- - 
+
 ### 文本节点
-文本节点(Text Node)，表示元素内的文本内容，是最常见的节点之一例如：<h1>Hello DOM</h1>中的Hello DOM就是一个文本节点
+文本节点(Text Node)，表示元素内的文本内容，是最常见的节点之一例如：`<h1>Hello DOM</h1>`中的Hello DOM就是一个文本节点
+
 ### 属性节点
 属性节点(Attribute Node)，表示 HTML 元素的属性，如class、id、href等属性节点不是直接存在于 DOM 树中，但可以通过getAttribute()、setAttribute()等方法操作，有时，也可使用Element接口中的属性(如id、className)来操作属性
+
 ### 注释节点
 注释节点(Comment Node)，表示 HTML 或 XML 文档中的注释内容例如：<!-- 注释 -->；其通常用于存储注释信息，可以通过createComment()创建
+
 ### CDATA 节点
 CDATA 节点(CDATA Node)，仅在 XML 文档中存在，用于包含不可解析的文本，主要用于防止字符被当作标签解析
 
 ## 节点树结构
 在 DOM 中，节点是树状结构的组成部分，每个节点可以有多个子节点，而每个节点又有父节点文档节点(document)作为根节点，包含所有其他节点，节点之间通过父子关系、兄弟关系进行连接
+
  - 父节点(Parent Node)：某个节点的上级节点
  - 子节点(Child Node)：某个节点的下级节点
  - 兄弟节点(Sibling Node)：同一父节点下的其他节点
