@@ -46,7 +46,7 @@ DOM 定义一系列不同的节点类型，其中最常用的节点类型包括�
 ### 文档类型节点
 文档类型节点(DocumentType Node)，表示文档类型声明，例如<!DOCTYPE html>这种节点通常在 HTML 或 XML 文档的开头
 
-## 文档片段节点
+### 文档片段节点
 文档片段节点(DocumentFragment Node)，是一种轻量级的Document对象，不是文档的一部分，但可以用来存储临时的 DOM 元素通常用来批量操作 DOM，避免频繁的页面重排，提高性能
 
 ### 元素节点
@@ -72,6 +72,7 @@ CDATA 节点(CDATA Node)，仅在 XML 文档中存在，用于包含不可解析
  - 父节点(Parent Node)：某个节点的上级节点
  - 子节点(Child Node)：某个节点的下级节点
  - 兄弟节点(Sibling Node)：同一父节点下的其他节点
+
 根据其树状结构，DOM也相关的属性、方法来获取这些相关节点，如parentNode、childNodes、nextSibling等
 例如：
 假设有如下一个 HTML 文档
@@ -88,13 +89,15 @@ CDATA 节点(CDATA Node)，仅在 XML 文档中存在，用于包含不可解析
 </html>
 ```
 其 DOM 结构可如下展示：
+```
 Document (根节点)
  └── html (文档元素节点)
      ├── head (头部元素节点)
-     │   └── title (标题元素节点)
+         └── title (标题元素节点)
      └── body (主体元素节点)
          └── div (div元素节点)
              └── p (段落元素节点)
+```
 ## document
 document是 DOM 的一个核心部分，代表浏览器中加载的整个 HTML 或 XML 文档，它是 JavaScript操作网页内容的入口点，通过document对象，我们可以访问和修改页面上的元素、结构、文本等
 简而言之，document是与页面的 DOM 树直接交互的接口
