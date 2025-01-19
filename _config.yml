@@ -289,7 +289,7 @@ magnet:
   - name: 机器/深度学习
     display_name: 深度学习
     icon: 💡
-  - name: 编程开发
+  - name: 编程/开发技术
     display_name: 编程开发
     icon: 🎭
   color_setting:
