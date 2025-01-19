@@ -12,8 +12,8 @@ categories:
   - 前端/浏览器技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-js-dom.jpg
+cover: /img/cover-js-dom.jpg
 ---
 # DOM概述
 
