@@ -6,14 +6,16 @@ tags:
   - LVS
   - F5
   - 负载均衡
+  - Netfilter
+  - Iptables
 description: ' '
 categories:
   - AI-X运维
   - 网络技术/软件定义
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-lvs.png
+cover: /img/cover-lvs.png
 ---
 ![alt text](LVS负载均衡技术/LVS-OVERALL.jpeg)
 **前言**
