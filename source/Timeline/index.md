@@ -14,9 +14,11 @@ aruba clearpass import vm 需要扫描网卡：system network-refresh 并重新�
 <!-- timeline  01-18 Happy New Year -->
 |Date&Time |Event-Content |DuringTime |
 |-----------|--------------|-----------|
-|2024-12-20|Install Hard Disk| 2Hours|
-|2024-12-21|Clearpass Cluster| 1Days |
 |2025-01-18|Clearpass Cluster| 1Days |
+|2024-12-21|Clearpass Cluster| 1Days |
+|2024-12-20|Install Hard Disk| 2Hours|
+|2024-10-25|HW Storage Pan   | 1Days|
+|2024-10-05|Clearpass  Faulty| 1Days|
 <!-- endtimeline -->
 <!-- timeline  01-17 Happy New Year -->
 心理建设
