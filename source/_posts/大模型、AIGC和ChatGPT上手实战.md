@@ -8,7 +8,7 @@ tags:
 description: " "
 categories:
  - AI-X开发
- - AI大模型
+ - 大模型/神经网络
 swiper_index: 
 sticky: 
 top_img: /img/defaultcover-top.jpeg

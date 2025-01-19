@@ -6,7 +6,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - AI大模型
+  - 大模型/神经网络
 swiper_index: 11
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg

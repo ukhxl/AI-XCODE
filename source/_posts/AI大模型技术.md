@@ -6,7 +6,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - AI大模型
+  - 大模型/神经网络
 top_img: /img/background.jpg
 cover: /img/cover-aibigmodels.png
 abbrlink: 6c3ead09

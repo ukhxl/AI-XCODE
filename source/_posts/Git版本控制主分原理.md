@@ -6,7 +6,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 版本控制
+  - 编程开发
 swiper_index: 10
 top_img: /img/cover-top-dev.jpeg
 cover: /img/cover-gitversion.png

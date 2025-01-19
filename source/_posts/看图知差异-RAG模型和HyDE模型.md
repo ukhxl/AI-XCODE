@@ -9,7 +9,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - AI大模型
+  - 大模型/神经网络
 top_img: /img/cover-rag.png
 cover: /img/cover-rag.png
 abbrlink: bbe00818
