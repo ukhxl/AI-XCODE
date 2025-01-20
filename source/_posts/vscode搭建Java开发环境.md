@@ -9,7 +9,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 编程开发
+  - 编程/开发技术
 top_img: /img/defaultcover-top.jpeg
 cover: /img/defaultcover-top.jpeg
 abbrlink: f6ad1877

@@ -283,13 +283,13 @@ magnet:
   - name: AI-X拓展
     display_name: AI-X拓展
     icon: 📒
-  - name: AI大模型
+  - name: 大模型/神经网络
     display_name: AI大模型
     icon: 📚
   - name: 机器/深度学习
     display_name: 深度学习
     icon: 💡
-  - name: 编程开发
+  - name: 编程/开发技术
     display_name: 编程开发
     icon: 🎭
   color_setting:

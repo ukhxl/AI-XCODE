@@ -16,7 +16,7 @@ tags:
 description: ' '
 categories:
   - AI-X开发
-  - 编程开发
+  - 编程/开发技术
 swiper_index: 
 abbrlink: d1ee0423
 sticky: 
