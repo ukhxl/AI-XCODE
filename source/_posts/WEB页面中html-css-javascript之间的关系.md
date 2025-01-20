@@ -52,14 +52,13 @@ cover: /img/defaultcover-top.jpeg
 超文本标记语言（第一版）——在1993年6月作为互联网工程工作小组（IETF）工作草案发布（并非标准）：
 HTML 2.0——1995年11月作为RFC 1866发布，在RFC 2854于2000年6月发布之后被宣布已经过时
 HTML 3.2——1997年1月14日，W3C推荐标准
-html 5
-html 5
 HTML 4.0——1997年12月18日，W3C推荐标准
 HTML 4.01（微小改进）——1999年12月24日，W3C推荐标准
 HTML 5——2014年10月28日，W3C推荐标准[4] 
 
-现在我们只说HTML 4.01和HTML5,因为2000年国际万维网联盟（W3C）公布发行了XHTML 1.0版本。XHTML 1.0是一种在HTML 4.0基础上优化和改进的的新语言，目的是基于XML应用。而XHTML 与 HTML 4.01 几乎是相同的，HTML从最初发展到XHTML的过程中变得更加的严谨，更加的灵活，与CSS结合的更好。原则上说现在能看到的大部分网页是使用HTML4或者HTML5这两个版本的。
-HTML5
+现在我们只说HTML 4.01和HTML5,因为2000年国际万维网联盟（W3C）公布发行了XHTML 1.0版本。
+XHTML 1.0是一种在HTML 4.0基础上优化和改进的的新语言，目的是基于XML应用。而XHTML 与 HTML 4.01 几乎是相同的，HTML从最初发展到XHTML的过程中变得更加的严谨，更加的灵活，与CSS结合的更好。原则上说现在能看到的大部分网页是使用HTML4或者HTML5这两个版本的。
+
 它是对HTML5的一次重大的修改，虽然HTML5 标准还在制定中，但不能阻碍其势不可挡的脚步，不用HTML5你就OUT了，我们经常为HTML5而HTML5,其实对于比较低端的前端（我这样的），特别是用div+CSS实现网页来说，真的改变不大。
 那么，HTML5的精髓在哪呢？这个得单独说一下，请见《HTML5的入门与深入理解》
 
@@ -77,11 +76,8 @@ JavaScript一种直译式脚本语言，它的解释器被称为JavaScript引擎
 
 但是谈到JavaScript的历史，必须提到一个公司和一个人，那就是Netscape公司及其员工Brendan Eich，网景公司在发布了Navigator之后，急于解决浏览器与用户交互这个问题，Javascript之父Brendan Eich只用了10天的时间发明了livescript(让我辈情何以堪）,由于网景高层是java的粉丝，或者说为了抱上当时热炒的java的大腿，livascript更名为javascript,Brendan Eich他的思路是：
       （1）借鉴C语言的基本语法；
-
       （2）借鉴Java语言的数据类型和内存管理；
-
       （3）借鉴Scheme语言，将函数提升到"第一等公民"（first class）的地位；
-
       （4）借鉴Self语言，使用基于原型（prototype）的继承机制。
 所以，Javascript语言实际上是两种语言风格的混合产物----（简化的）函数式编程+（简化的）面向对象编程。
 Javascript 1.0获得了巨大的成功，Netscape随后推出了1.1，之后作为竞争对手的微软在自家的 IE3 中加入了名为 JScript （名称不同是为了避免侵权）的JavaScript实现。由此JavaScript 的规范化被提上日程，1997年，以 JavaScript1.1 为蓝本的建议被提交给了 欧洲计算机制造商协会 （ECMA），ECMA牵头经过数月的努力完成了 ECMA-262 ——定义了一种名为 ECMAScript 的新脚本语言的标准。
@@ -90,9 +86,7 @@ Javascript 1.0获得了巨大的成功，Netscape随后推出了1.1，之后作�
 一个完整的 JavaScript 实现应由三个部分组成：
 
 （1）核心（ECMAScript）， 描述了该语言的语法和基本对象。
-
 （2）文档对象模型（DOM），描述处理网页内容的方法和接口。
-
 （3）浏览器对象模型（BOM），描述与浏览器进行交互的方法和接口。
 
 1995年发明了Javascript,1997年就推出了国际标准，迫切需要浏览器与用户相互的情况下，javascript发展的太快了，Javascript的规格还没来及调整，就固化了。相比之下，C语言问世将近20年之后，国际标准才颁布。
