@@ -10,8 +10,8 @@ categories:
   - 编程/开发技术
 swiper_index: 11
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-websocket-springboot.png
+cover: /img/cover-websocket-springboot.png
 ---
 # 一、WebSocket服务端搭建
 ## 1.1 SpringBoot框架介绍
