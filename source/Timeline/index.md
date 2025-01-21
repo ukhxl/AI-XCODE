@@ -24,8 +24,8 @@ aruba clearpass import vm 需要扫描网卡：system network-refresh 并重新�
 心理建设
 <!-- endtimeline -->
 <!-- timeline  01-14 Happy New Year -->
-反者道之动：动为演变、不确定性、变易、改变、Change.
-弱者道之用：用为普及、有确定性、不易、建立、Establish.
+反者道之动：动为推动/演变、不确定性、变易、改变、Change.
+弱者道之用：用为捕获/普及、有确定性、不易、建立、Establish.
 <!-- endtimeline -->
 
 <!-- timeline  01-13 Happy New Year -->
