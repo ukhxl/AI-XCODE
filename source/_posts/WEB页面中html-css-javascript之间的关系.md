@@ -10,8 +10,8 @@ categories:
   - 前端/浏览器技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-html-css-js.png
+cover: /img/cover-html-css-js.png
 ---
 
 从宏观的角度入手来归纳总结一下。
