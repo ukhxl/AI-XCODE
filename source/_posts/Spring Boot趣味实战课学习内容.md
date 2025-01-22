@@ -11,8 +11,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-spring-interest.jpeg
+cover: /img/cover-spring-interest.jpeg
 ---
 # Spring Boot趣味实战课内容简介
 计算机里的世界是现实世界的映射，或者是基于现实世界的演化。技术都是为了解决生活中的问题而诞生的，可以说一切技术都来源于生活。因此，学好技术要从生活入手。本书始终秉持着「技术来源于生活，更要归于生活」的理念，让书中每一项技术都有生活中原型与之对应。用非常接地气的方式让读者更容易理解书中所讲述的技术。
