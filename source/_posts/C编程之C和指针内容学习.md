@@ -11,8 +11,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-pointer.png
+cover: /img/cover-pointer.png
 ---
 # 第1章 快速上手
 ## 1.1 简介
