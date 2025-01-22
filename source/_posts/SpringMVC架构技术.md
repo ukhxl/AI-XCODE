@@ -10,8 +10,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-springmvc.png
+cover: /img/cover-springmvc.png
 ---
 
 # Sping MVC概述
