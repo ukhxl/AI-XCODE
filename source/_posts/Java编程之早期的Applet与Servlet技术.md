@@ -11,8 +11,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-applet-servlet.png
+cover: /img/cover-applet-servlet.png
 ---
 
 # Applet的工作原理
