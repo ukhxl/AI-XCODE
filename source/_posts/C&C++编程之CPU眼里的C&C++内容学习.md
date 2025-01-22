@@ -12,8 +12,8 @@ categories:
 swiper_index: 
 sticky: 
 hide: false
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-cpu-c.png
+cover: /img/cover-cpu-c.png
 ---
 
 **C&C++编程之CPU眼里的C&C++内容简介**
