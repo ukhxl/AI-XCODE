@@ -10,8 +10,8 @@ description: ' '
 categories:
   - AI-X运维
   - 语音电话/视频会议
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-cucm.webp
+cover: /img/cover-cucm.webp
 abbrlink: '60124993'
 date: 2024-12-15 12:29:11
 swiper_index:
