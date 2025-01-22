@@ -22,8 +22,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-springcloud.png
+cover: /img/cover-springcloud.png
 ---
 # 一、SpringCloud概览
 Spring Cloud 作为 Java 语言的微服务框架，它依赖于 Spring Boot ，有快速开发、持续交付和容易部署等特点。 Spring Cloud 的组件非常多，涉及微服务的方方面面，井在开源社区 Spring、Netflix Pivotal 两大公司的推动下越来越完善。
