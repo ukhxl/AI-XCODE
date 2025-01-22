@@ -20,8 +20,8 @@ categories:
 swiper_index: 
 abbrlink: d1ee0423
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-high-concurrent.jpg
+cover: /img/cover-java-high-concurrent.jpg
 ---
 # 《Java高并发核心编程》卷1：内容介绍
 

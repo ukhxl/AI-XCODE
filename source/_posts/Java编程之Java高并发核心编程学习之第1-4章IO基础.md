@@ -18,8 +18,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-high-concurrent.jpg
+cover: /img/cover-java-high-concurrent.jpg
 ---
 >内容来自于《Java高并发核心编程》卷1：NIO、Netty、Redis、ZooKeeper
 
