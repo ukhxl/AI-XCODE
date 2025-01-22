@@ -8,8 +8,9 @@ description: ' '
 categories:
   - AI-X开发
   - 机器/深度学习
-swiper_index: 10
-top_img: /img/background.jpg
+swiper_index: 
+swiper_index: 
+top_img: /img/cover-TensorFlow.jpg
 cover: /img/cover-tensor-graph.png
 abbrlink: d48d8e79
 date: 2024-11-16 11:21:32

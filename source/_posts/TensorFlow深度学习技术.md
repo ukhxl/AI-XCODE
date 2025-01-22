@@ -11,8 +11,8 @@ categories:
   - 机器/深度学习
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-TensorFlow.jpg
+cover: /img/cover-TensorFlow.jpg
 ---
 # 第1章 人工智能绪论 
 ## 1.1 人工智能
