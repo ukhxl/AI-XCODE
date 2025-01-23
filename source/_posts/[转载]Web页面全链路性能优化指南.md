@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X开发
   - 前端/浏览器技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-webperform.webp
+cover: /img/cover-webperform.webp
 abbrlink: b74a6a9
 date: 2024-11-30 15:44:42
 swiper_index:
