@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X运维
   - 网络技术/软件定义
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-sdwan.webp
+cover: /img/cover-sdwan.webp
 abbrlink: ebd27d9c
 date: 2024-11-24 02:20:54
 swiper_index:

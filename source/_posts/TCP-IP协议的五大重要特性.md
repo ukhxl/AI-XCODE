@@ -11,8 +11,8 @@ categories:
   - 网络技术/软件定义
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-tcpip.webp
+cover: /img/cover-tcpip.webp
 ---
 TCP/IP协议中五大重要特性相关的知识，希望对大家深入了解该协议提供一些帮助！
 
