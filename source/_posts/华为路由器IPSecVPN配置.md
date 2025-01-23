@@ -10,8 +10,8 @@ categories:
  - AI-X运维
  - 安全/认证/演练技术
 swiper_index: 11
-top_img: /img/background.jpg
-cover: /img/VPNtypes.JPG
+top_img: /img/cover-ipsec-top.png
+cover: /img/cover-ipsec.jpg
 ---
 # IPSec VPN配置流程
 
