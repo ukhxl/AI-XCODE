@@ -8,7 +8,7 @@ categories:
   - AI-X运维
   - 微软技术/终端技术
 top_img: /img/cover-exchange.png
-cover: /img/cover-exchange.png
+cover: /img/cover-exchange-cover.png
 abbrlink: ed677407
 date: 2024-12-03 21:14:15
 swiper_index:
