@@ -17,9 +17,9 @@ sticky: 2
 categories:
   - AI-X运维
   - 容器/虚拟化/云技术
-swiper_index: 10
-top_img: /img/background.jpg
+swiper_index:
 cover: /img/cover-virtual-history.png
+top_img: /img/cover-k8s.png
 abbrlink: eca4c864
 date: 2024-11-15 06:23:40
 ---

@@ -10,8 +10,8 @@ categories:
   - 容器/虚拟化/云技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-k8s.png
+cover: /img/cover-k8s.png
 ---
 # 一图总结kubernetes的生态工具大全！
 图中汇总了k8s最常用的各类工具，包括:

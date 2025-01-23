@@ -10,8 +10,8 @@ description: ' '
 categories:
   - AI-X运维
   - 容器/虚拟化/云技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-k8s.png
+cover: /img/cover-k8s.png
 abbrlink: 2089cfc6
 date: 2024-12-12 21:12:24
 swiper_index:
