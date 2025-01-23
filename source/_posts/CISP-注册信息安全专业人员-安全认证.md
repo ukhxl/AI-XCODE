@@ -8,8 +8,8 @@ description: ' '
 categories: 
  - AI-X运维
  - 安全/认证/演练技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-cisp.png
+cover: /img/cover-cisp.png
 abbrlink: 7d1dc8a8
 date: 2024-11-27 21:38:35
 swiper_index:

@@ -13,8 +13,8 @@ categories:
  - 安全/认证/演练技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-cppm.png
+cover: /img/cover-cppm.png
 ---
 
 # Making a Subscriber
