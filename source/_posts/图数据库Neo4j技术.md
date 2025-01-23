@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X运维
   - 数据处理/存储技术
-top_img: /img/cover-neo4j.png
-cover: /img/cover-neo4j.png
+top_img: /img/cover-neo4j.jpg
+cover: /img/cover-neo4j.jpg
 abbrlink: f79441a6
 date: 2024-11-30 03:35:40
 swiper_index:

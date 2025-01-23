@@ -8,7 +8,7 @@ categories:
   - AI-X运维
   - 网络技术/软件定义
 top_img: /img/cover-segment-routing.webp
-cover: /cover-segment-routing.webp
+cover: /img/cover-segment-routing.webp
 abbrlink: e5249c96
 date: 2024-12-03 20:46:35
 swiper_index:
