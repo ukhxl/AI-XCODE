@@ -10,8 +10,8 @@ description: ' '
 categories:
   - AI-X运维
   - Linux/Unix/开源技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-linux.jpg
+cover: /img/cover-linux.jpg
 abbrlink: f0fd0c58
 date: 2024-11-27 04:20:22
 swiper_index:
