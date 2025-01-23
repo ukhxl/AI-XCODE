@@ -11,8 +11,8 @@ categories:
  - 大模型/神经网络
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-llm-rag.jpg
+cover: /img/cover-llm-rag.jpg
 ---
 作者从三阶魔方的三个面来展开，层层阐述。
 魔方第一个面是产品生态体系的三个断面，ChatGPT、AIGC和大模型；

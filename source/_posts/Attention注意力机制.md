@@ -8,8 +8,8 @@ categories:
   - AI-X开发
   - 大模型/神经网络
 swiper_index: 11
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-attention.png
+cover: /img/cover-attention.png
 abbrlink: 837b6442
 date: 2024-12-02 22:29:33
 sticky:
