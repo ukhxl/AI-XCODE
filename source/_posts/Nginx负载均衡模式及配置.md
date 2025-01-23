@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X运维
   - 网络技术/软件定义
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-nginx.webp
+cover: /img/cover-nginx.webp
 abbrlink: a1bb3bec
 date: 2024-12-04 21:25:30
 swiper_index:
