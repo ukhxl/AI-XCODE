@@ -9,8 +9,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-springboot.png
+cover: /img/cover-springboot.png
 abbrlink: 74ab044b
 date: 2024-12-12 20:59:16
 swiper_index:

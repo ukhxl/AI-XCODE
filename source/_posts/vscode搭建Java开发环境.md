@@ -10,8 +10,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-vscode-java.webp
+cover: /img/cover-vscode-java.webp
 abbrlink: f6ad1877
 date: 2024-12-14 14:09:16
 swiper_index:
