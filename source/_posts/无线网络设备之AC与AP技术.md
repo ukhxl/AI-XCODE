@@ -10,8 +10,8 @@ description: ' '
 categories:
   - AI-X运维
   - 网络技术/软件定义
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-wlan-acap.png
+cover: /img/cover-wlan-acap.png
 abbrlink: bb02f0f2
 date: 2024-12-15 11:54:03
 swiper_index:
