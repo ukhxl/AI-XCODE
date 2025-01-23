@@ -8,8 +8,8 @@ description: ' '
 categories:
   - AI-X运维
   - 网络技术/软件定义
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-tcpdump.webp
+cover: /img/cover-tcpdump.webp
 abbrlink: de813255
 date: 2024-12-20 11:46:47
 swiper_index:

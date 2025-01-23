@@ -8,8 +8,8 @@ description: ' '
 categories:
   - AI-X运维
   - 网络技术/软件定义
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-wireshark.jpg
+cover: /img/cover-wireshark.jpg
 abbrlink: 3795084d
 date: 2024-12-11 03:09:41
 swiper_index:
