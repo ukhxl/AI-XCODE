@@ -7,8 +7,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-annot.webp
+cover: /img/cover-java-annot.webp
 abbrlink: e8b621a5
 date: 2024-12-04 21:42:39
 swiper_index:

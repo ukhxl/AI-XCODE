@@ -8,8 +8,8 @@ description: ' '
 categories:
   - AI-X拓展
   - 业财相关
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-sap.jpg
+cover: /img/cover-sap.jpg
 abbrlink: e932af30
 date: 2024-11-28 17:50:33
 swiper_index:

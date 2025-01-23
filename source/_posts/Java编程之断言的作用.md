@@ -8,8 +8,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-java-assert.png
+cover: /img/cover-java-assert.png
 abbrlink: 7286031d
 date: 2024-12-15 18:14:19
 swiper_index:
