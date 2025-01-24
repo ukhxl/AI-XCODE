@@ -11,7 +11,7 @@ categories:
 swiper_index: 
 sticky: 
 top_img: /img/cover-springmvc.png
-cover: /img/cover-springmvc.png
+cover: /img/cover-springmvc-cover.webp
 ---
 
 # Sping MVC概述
