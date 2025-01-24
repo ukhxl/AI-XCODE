@@ -8,7 +8,7 @@ categories:
  - AI-X运维
  - 安全/认证/演练技术
 swiper_index: 10
-top_img: /img/background.jpg
+top_img: /img/cover-xca-top.jpg
 cover: /img/cover-xca.jpg
 abbrlink: 5bd5b09b
 date: 2024-11-05 20:10:50
