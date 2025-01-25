@@ -8,8 +8,8 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-top_img: /img/cover-analyse.webp
-cover: /img/cover-analyse.webp
+top_img: /img/cover-python-oop.png
+cover: /img/cover-python-oop.png
 swiper_index: 
 sticky: 
 
