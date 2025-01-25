@@ -9,7 +9,7 @@ categories:
   - AI-X运维
   - 数据处理/存储技术
 top_img: /img/cover-pipeline.png
-cover: /img/cover-pipeline.png
+cover: /img/cover-pipeline-cover.png
 abbrlink: 132f47aa
 date: 2024-12-07 23:05:34
 swiper_index:

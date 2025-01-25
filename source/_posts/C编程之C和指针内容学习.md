@@ -12,7 +12,7 @@ categories:
 swiper_index: 
 sticky: 
 top_img: /img/cover-pointer.png
-cover: /img/cover-pointer.png
+cover: /img/cover-pointer-cover.png
 ---
 # 第1章 快速上手
 ## 1.1 简介
