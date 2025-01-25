@@ -63,6 +63,6 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 
-<!-- timeline  01-24 Happy New Year -->
-起局、断局、破局
+<!-- timeline  01-25 Happy New Year -->
+思想上的融合与变通很重要
 <!-- endtimeline -->
