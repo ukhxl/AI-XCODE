@@ -11,7 +11,7 @@ categories:
  - AI-X运维
  - 安全/认证/演练技术
 top_img: /img/cover-kerberos.jpg
-cover: /img/cover-kerberos.jpg
+cover: /img/cover-kerberos-cover.jpg
 abbrlink: 59ac274e
 date: 2024-12-09 19:51:34
 swiper_index:
