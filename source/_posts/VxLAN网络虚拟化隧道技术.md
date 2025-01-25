@@ -15,7 +15,7 @@ categories:
  - AI-X运维
  - 安全/认证/演练技术
 top_img: /img/cover-vxlan-new.jpeg
-cover: /img/cover-vxlan-new.jpeg
+cover: /img/cover-vxlan-new-cover.jpeg
 abbrlink: 43ba2901
 date: 2024-11-24 01:45:45
 swiper_index:

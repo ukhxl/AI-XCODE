@@ -7,7 +7,7 @@ description: ' '
 categories: 
  - AI-X运维
  - 安全/认证/演练技术
-top_img: /img/cover-sepm.webp
+top_img: /img/cover-sepm-top.png
 cover: /img/cover-sepm.webp
 abbrlink: 2deec97c
 date: 2024-12-15 15:44:54
