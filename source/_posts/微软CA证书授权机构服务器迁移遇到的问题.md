@@ -9,7 +9,7 @@ categories:
  - AI-X运维
  - 安全/认证/演练技术
 top_img: /img/cover-msca.jpeg
-cover: /img/cover-msca.jpeg
+cover: /img/cover-msca-cover.jpeg
 abbrlink: 6455671c
 date: 2024-12-07 22:32:43
 swiper_index:
