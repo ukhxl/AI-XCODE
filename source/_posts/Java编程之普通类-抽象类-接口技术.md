@@ -10,7 +10,7 @@ categories:
   - AI-X开发
   - 编程/开发技术
 top_img: /img/cover-java-class.png
-cover: /img/cover-java-class.png
+cover: /img/cover-java-class-cover.png
 abbrlink: cec88d6c
 date: 2024-12-15 17:35:05
 swiper_index:
