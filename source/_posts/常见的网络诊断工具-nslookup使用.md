@@ -9,7 +9,7 @@ categories:
   - AI-X运维
   - 网络技术/软件定义
 top_img: /img/cover-nslookup.png
-cover: /img/cover-nslookup.png
+cover: /img/cover-nslookup-cover.png
 abbrlink: 39a31504
 date: 2024-12-10 11:12:49
 swiper_index:
