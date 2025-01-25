@@ -9,7 +9,7 @@ categories:
   - AI-X运维
   - Linux/Unix/开源技术
 top_img: /img/cover-netfilter.png
-cover: /img/cover-netfilter.png
+cover: /img/cover-netfilter-cover.png
 abbrlink: c8b1b1ad
 date: 2024-12-11 20:54:27
 swiper_index:
