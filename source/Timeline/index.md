@@ -8,6 +8,14 @@ type: timeline
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
+<!-- timeline  01-27 Happy New Year -->
+道德经是道家版的易经说明书，易传是儒家版的易经说明书
+<!-- endtimeline -->
+
+<!-- timeline  01-26 Happy New Year -->
+在 JavaScript 开发中，this、self、window、top 是四个常用的概念，它们在不同的上下文中有着不同的用途和含义
+<!-- endtimeline -->
+
 <!-- timeline  01-25 Happy New Year -->
 思想上的融合与变通很重要
 <!-- endtimeline -->

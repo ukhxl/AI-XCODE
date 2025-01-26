@@ -63,6 +63,6 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 
-<!-- timeline  01-25 Happy New Year -->
-思想上的融合与变通很重要
+<!-- timeline  01-26 Happy New Year -->
+道德经是道家版的易经说明书，易传是儒家版的易经说明书
 <!-- endtimeline -->
