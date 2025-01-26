@@ -17,7 +17,7 @@ type: timeline
 <!-- endtimeline -->
 
 <!-- timeline  01-25 Happy New Year -->
-思想上的融合与变通很重要
+思想上的融合与变通很重要，进而产生一系列的变化。
 <!-- endtimeline -->
 
 <!-- timeline  01-24 Happy New Year -->
