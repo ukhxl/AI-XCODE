@@ -8,6 +8,10 @@ type: timeline
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
+<!-- timeline  01-28 Happy New Year -->
+主动宾，方地时，用到极致
+<!-- endtimeline -->
+
 <!-- timeline  01-27 Happy New Year -->
 道德经是道家版的易经说明书，易传是儒家版的易经说明书
 <!-- endtimeline -->
