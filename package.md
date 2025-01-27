@@ -63,6 +63,8 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 
-<!-- timeline  01-26 Happy New Year -->
-道德经是道家版的易经说明书，易传是儒家版的易经说明书
+<!-- timeline  01-29 Happy New Year -->
+docker run 
+❏ -i选项表示使用交互模式，始终保持输入流开放；
+❏ -t选项表示分配一个伪终端，一般两个参数结合时使用-it，即可在容器中利用打开的伪终端进行交互操作；
 <!-- endtimeline -->

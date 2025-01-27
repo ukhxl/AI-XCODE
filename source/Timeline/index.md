@@ -7,6 +7,12 @@ type: timeline
 
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
+<!-- timeline  01-29 Happy New Year -->
+docker run 
+❏ -i选项表示使用交互模式，始终保持输入流开放；
+❏ -t选项表示分配一个伪终端，一般两个参数结合时使用-it，即可在容器中利用打开的伪终端进行交互操作；
+<!-- endtimeline -->
+
 <!-- timeline  01-28 Happy New Year -->
 docker info
 docker version
