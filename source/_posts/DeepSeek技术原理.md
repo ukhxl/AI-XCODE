@@ -13,8 +13,8 @@ categories:
   - AI-X开发
   - 大模型/神经网络
 swiper_index: 
-top_img: /img/cover-deepseekai.jpeg
-cover: /img/cover-deepseekai.jpeg
+top_img: /img/cover-deepseekAI.jpg
+cover: /img/cover-deepseekAI.jpg
 ---
 
 
