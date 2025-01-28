@@ -7,6 +7,11 @@ type: timeline
 
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
+<!-- timeline  01-30 Happy New Year -->
+丹核
+意识驱动和观察者
+
+<!-- endtimeline -->
 <!-- timeline  01-29 Happy New Year -->
 docker run 
 ❏ -i选项表示使用交互模式，始终保持输入流开放；
