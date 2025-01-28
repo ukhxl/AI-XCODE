@@ -7,10 +7,16 @@ type: timeline
 
 {% timeline 2025 有蛇有得,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
+
+<!-- timeline  01-31 Happy New Year -->
+熵（Entropy），用以度量一个系统“内在的混乱程度”
+熵增的条件有两个：封闭系统＋无外力做功。
+熵减的可应对策略：开放系统+引入外力。
+<!-- endtimeline -->
+
 <!-- timeline  01-30 Happy New Year -->
 丹核
 意识驱动和观察者
-
 <!-- endtimeline -->
 <!-- timeline  01-29 Happy New Year -->
 docker run 

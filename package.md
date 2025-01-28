@@ -63,8 +63,8 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 
-<!-- timeline  01-29 Happy New Year -->
-docker run 
-❏ -i选项表示使用交互模式，始终保持输入流开放；
-❏ -t选项表示分配一个伪终端，一般两个参数结合时使用-it，即可在容器中利用打开的伪终端进行交互操作；
+<!-- timeline  01-30 Happy New Year -->
+熵（Entropy），用以度量一个系统“内在的混乱程度”
+熵增的条件有两个：封闭系统＋无外力做功。
+熵减的可应对策略：开放系统+引入外力。
 <!-- endtimeline -->
