@@ -5,49 +5,52 @@ type: timeline
 ---
 # AI-X 站点 来自于头脑风暴
 
-{% timeline 2025 有蛇有得,blue %}
+{% timeline 2025 蛇来迎大运,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 
-<!-- timeline  01-31 Happy New Year -->
+<!-- timeline  01-31 Happy Lunar New Year -->
 熵（Entropy），用以度量一个系统“内在的混乱程度”
 熵增的条件有两个：封闭系统＋无外力做功。
 熵减的可应对策略：开放系统+引入外力。
 <!-- endtimeline -->
 
-<!-- timeline  01-30 Happy New Year -->
+<!-- timeline  01-30 Happy Lunar New Year -->
 丹核
 意识驱动和观察者
 <!-- endtimeline -->
-<!-- timeline  01-29 Happy New Year -->
+<!-- timeline  01-29 Happy Lunar New Year -->
 docker run 
 ❏ -i选项表示使用交互模式，始终保持输入流开放；
 ❏ -t选项表示分配一个伪终端，一般两个参数结合时使用-it，即可在容器中利用打开的伪终端进行交互操作；
 <!-- endtimeline -->
 
-<!-- timeline  01-28 Happy New Year -->
+<!-- timeline  01-28 Happy Lunar New Year -->
 docker info
 docker version
 结合使用
 <!-- endtimeline -->
 
-<!-- timeline  01-28 Happy New Year -->
+<!-- timeline  01-28 Happy Lunar New Year -->
 主动宾，方地时，用到极致
 <!-- endtimeline -->
 
-<!-- timeline  01-27 Happy New Year -->
+<!-- timeline  01-27 Happy Lunar New Year -->
 道德经是道家版的易经说明书，易传是儒家版的易经说明书
 <!-- endtimeline -->
 
-<!-- timeline  01-26 Happy New Year -->
+<!-- timeline  01-26 Happy Lunar New Year -->
 在 JavaScript 开发中，this、self、window、top 是四个常用的概念，它们在不同的上下文中有着不同的用途和含义
 <!-- endtimeline -->
 
-<!-- timeline  01-25 Happy New Year -->
+<!-- timeline  01-25 Happy Lunar New Year -->
 思想上的融合与变通很重要，是质变并进而引发一系列的变化。
 <!-- endtimeline -->
 
-<!-- timeline  01-24 Happy New Year -->
+<!-- timeline  01-24 Happy Lunar New Year -->
 起局、断局、破局
+<!-- endtimeline -->
+<!-- timeline  01-23 Happy Lunar New Year -->
+生命的进化就是基因的复制，可复制的基因就是进化的基本单位
 <!-- endtimeline -->
 <!-- timeline  01-19 Happy New Year -->
 aruba clearpass import vm 需要扫描网卡：system network-refresh 并重新启动 VM

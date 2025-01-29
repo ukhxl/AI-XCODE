@@ -63,8 +63,6 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 
-<!-- timeline  01-30 Happy New Year -->
-熵（Entropy），用以度量一个系统“内在的混乱程度”
-熵增的条件有两个：封闭系统＋无外力做功。
-熵减的可应对策略：开放系统+引入外力。
+<!-- timeline  01-23 Happy Lunar New Year -->
+生命的进化就是基因的复制，可复制的基因就是进化的基本单位
 <!-- endtimeline -->
