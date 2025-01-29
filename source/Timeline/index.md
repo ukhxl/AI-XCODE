@@ -52,6 +52,10 @@ docker version
 <!-- timeline  01-23 Happy Lunar New Year -->
 生命的进化就是基因的复制，可复制的基因就是进化的基本单位
 <!-- endtimeline -->
+<!-- timeline  01-22 Happy Lunar New Year -->
+虽然Django和Vue.js都是Web开发框架，但它们的重点不同。
+Django更加关注服务器端的应用程序逻辑和数据处理，而Vue.js则更加关注客户端的用户界面和交互。
+<!-- endtimeline -->
 <!-- timeline  01-19 Happy New Year -->
 aruba clearpass import vm 需要扫描网卡：system network-refresh 并重新启动 VM
 <!-- endtimeline -->
