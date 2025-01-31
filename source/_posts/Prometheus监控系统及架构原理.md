@@ -11,8 +11,8 @@ categories:
   - 容器/虚拟化/云技术
 swiper_index: 
 sticky: 
-top_img: /img/cover-prometheus-cover.png
-cover: /img/cover-prometheus.png
+top_img: /img/cover-prometheus.png
+cover: /img/cover-prometheus-cover.png
 ---
 
 # Prometheus 架构原理
