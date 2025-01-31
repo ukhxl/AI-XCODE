@@ -38,7 +38,7 @@ Prometheus 是一个用 Golang 编写的流行开源监控和警报系统，能�
 
 让我们详细看看每个组件。
 
-**Prometheus Server**
+## **Prometheus Server**
 Prometheus 服务器是基于指标的监控系统的大脑。服务器的主要工作是使用拉模型从各个目标收集指标。目标只不过是服务器、pod、端点等。使用 Prometheus 从目标收集指标的通用术语称为抓取。
 source/_posts/Prometheus监控系统及架构原理/Prometheus-arch.png
 
@@ -65,7 +65,7 @@ alerting:
     - static_configs:
         - targets: ['alertmanager:9093']
 ```
-**Time-Series Database (TSDB)**
+## **Time-Series Database (TSDB)**
 prometheus 接收到的指标数据随着时间的推移而变化（CPU、内存、网络 IO 等）。它被称为时间序列数据。因此 Prometheus 使用时间序列数据库（TSDB）来存储其所有数据。默认情况下，Prometheus 以高效的格式（块）将其所有数据存储在本地磁盘中。随着时间的推移，它会压缩所有旧数据以节省空间。它还具有删除旧数据的保留策略。TSDB 具有内置的机制来管理长期保存的数据。您可以选择以下任意数据保留策略。
 
  - 基于时间的保留：数据将保留指定的天数。默认保留期为 15 天。
@@ -73,7 +73,7 @@ prometheus 接收到的指标数据随着时间的推移而变化（CPU、内存
 
 Prometheus 还提供远程存储选项。这主要是存储可扩展性、长期存储、备份和灾难恢复等所需要的。
 
-**Prometheus Targets**
+## **Prometheus Targets**
 Target 是 Prometheus 抓取指标的来源。目标可以是服务器、服务、Kubernetes Pod、应用程序端点等。
 ![alt text](Prometheus监控系统及架构原理/Prometheus-targets.png)
 默认情况下，prometheus 会在目标的 /metrics 路径下查找指标。可以在目标配置中更改默认路径。这意味着，如果您不指定自定义指标路径，Prometheus 会在 /metrics 下查找指标。
@@ -103,7 +103,7 @@ scrape_configs:
 ```
 Prometheus 需要来自目标端点的特定文本格式的数据。每个指标都必须换行。通常，这些指标使用 Prometheus exporters 来暴露。Prometheus exporter 通常和 target 伴生在一起。
 
-**Prometheus Exporters**
+## **Prometheus Exporters**
 Exporter 就像在目标上运行的代理。它将指标从特定系统转换为普罗米修斯可以理解的格式。它可以是系统指标，如 CPU、内存等，也可以是 Java JMX 指标、MySQL 指标等。
 ![alt text](Prometheus监控系统及架构原理/Prometheus-exporters.png)
 默认情况下，这些转换后的指标由 Exporter 在目标的 /metrics 路径（HTTP 端点）上公开。例如，如果要监控服务器的 CPU 和内存，则需要在该服务器上安装 Node Exporter，并且 Node Exporter 以 prometheus 指标格式在 /metrics 上公开 CPU 和内存指标。一旦 Prometheus 提取指标，它将结合指标名称、标签、值和时间戳生成结构化数据。
@@ -127,7 +127,7 @@ scrape_configs:
       - targets: ['snmp-exporter1:9116', 'snmp-exporter2:9116']
     metrics_path: /snmp
 ```
-**Prometheus Service Discovery**
+## **Prometheus Service Discovery**
 Prometheus 使用两种方法从目标中获取指标。
 
  - 静态配置：当目标具有静态 IP 或 DNS 端点时，我们可以使用这些端点作为目标。
@@ -156,7 +156,7 @@ Kubernetes 中还有基于文件的服务发现 file_sd_configs 。它适用于�
 
 不仅这两种，还可以使用各种服务发现方法，例如 consul_sd_configs（prometheus 从 consul 获取目标详细信息）、ec2_sd_configs 等。如需了解更多配置细节，请访问官方文档。
 
-**Prometheus Pushgateway**
+## **Prometheus Pushgateway**
 Prometheus 默认使用 pull 方式来抓取指标。然而，有些场景需要将指标推送到 prometheus。让我们举一个在 Kubernetes cronjob 上运行的批处理作业的示例，该作业每天根据某些事件运行 5 分钟。在这种情况下，Prometheus 将无法使用拉机制正确抓取服务级别指标。因此，我们需要将指标推送到 prometheus，而不是等待 prometheus 拉取指标。为了推送指标，prometheus 提供了一个名为 Pushgateway 的解决方案。它是一种中间网关。
 
 Pushgateway 需要作为独立组件运行。批处理作业可以使用 HTTP API 将指标推送到 Pushgateway。然后 Pushgateway 在 /metrics 端点上公开这些指标。然后 Prometheus 从 Pushgateway 中抓取这些指标。
@@ -171,7 +171,7 @@ scrape_configs:
 ```
 要将指标发送到 Pushgateway，您需要使用 prometheus 客户端库对应用程序插桩，或使用脚本暴露指标。
 
-**Prometheus Client Libraries**
+## **Prometheus Client Libraries**
 Prometheus 客户端库是可用于检测应用程序代码的软件库，以 Prometheus 理解的方式公开指标。如果您需要自行埋点插桩或想要创建自己的Exporter，则可以使用客户端库。
 
 一个非常好的用例是需要将指标推送到 Pushgateway 的批处理作业。批处理作业使用客户端库来埋点，以 prometheus 格式暴露指标。下面是一个 Python Client Library 的示例，它公开了名为 batch_job_records_processed_total 的自定义指标。
@@ -204,7 +204,7 @@ if __name__ == '__main__':
 ```
 在使用客户端库时，prometheus_client 会在 /metrics 端点上公开指标。Prometheus 拥有几乎所有编程语言的客户端库，如果您想创建客户端库，也 OK。要了解更多创建指南和查看客户端库列表，您可以参考官方文档。
 
-**Prometheus Alert Manager**
+## **Prometheus Alert Manager**
 Alertmanager 是 Prometheus 监控系统的关键部分。它的主要工作是根据 Prometheus 警报配置中设置的指标阈值发送警报。警报由 Prometheus 触发（注意，是由 Prometheus 进程触发原始告警）并发送到 Alertmanager。Alertmanager 对告警去重、抑制、静默、分组，最后使用各类通知媒介（电子邮件、slack 等）发出告警事件。其具体功能：
 
  - Alert Deduplicating：消除重复警报
@@ -243,7 +243,7 @@ routes:
 ```
 Alertmanager 支持大多数消息和通知系统，例如 Discord、电子邮件、Slack 等，以将警报作为通知发送给接收者。
 
-**PromQL**
+## **PromQL**
 PromQL 是一种灵活的查询语言，可用于从 prometheus 查询时间序列指标。
 
 >译者注：这是 Prometheus 生态的重中之重，我之前写过一篇《PromQL 从入门到精通》，尽量融入了生产使用场景，读者可以下载学习。
@@ -257,7 +257,7 @@ Prometheus UI
 
 ![alt text](Prometheus监控系统及架构原理/Prometheus-ui-web.png)
 
-总结
+# 总结
 这解释了 Prometheus 架构的主要组件，并将给出 Prometheus 配置的基本概述，您还可以使用配置做很多事情。每个组织的需求会有所不同，并且 Prometheus 在不同环境（例如 VM 和 Kubernetes）中的实现也有所不同。如果您了解基础知识和关键配置，您就可以轻松地在任何平台上落地它。
 
 # 参考文献或转载相关：
