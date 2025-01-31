@@ -13,8 +13,8 @@ categories:
   - 数据处理/存储技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-elfkstack.png
+cover: /img/cover-elfkstack-cover.png
 ---
 # 一、什么是ELFK
 1、ELK已经成为目前最流行的集中式日志解决方案，分别表示：Elasticsearch , Logstash, Kibana , 它们都是开源软件。新增了一个FileBeat，它是一个轻量级的日志收集处理工具(Agent)，Filebeat占用资源少，适合于在各个服务器上搜集日志后传输给Logstash，官方也推荐此工具。
