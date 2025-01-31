@@ -10,8 +10,8 @@ categories:
   - 容器/虚拟化/云技术
 swiper_index: 
 sticky: 
-top_img: /img/docker-scratch.webp
-cover: /img/docker-scratch.webp
+top_img: /img/docker-scratch.png
+cover: /img/docker-scratch.png
 ---
 在 Dockerfile 中以 scratch 为基础镜像 (FROM scratch) 
  
