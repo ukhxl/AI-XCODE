@@ -24,6 +24,7 @@ cover: /img/cover-elfkstack-cover.png
 
 3、**Logstash过滤** 主要是用来日志的搜集、分析、过滤日志的工具，支持大量的数据获取方式。一般工作方式为c/s架构，client端安装在需要收集日志的主机上，server端负责将收到的各节点日志进行过滤、修改等操作在一并发往elasticsearch上去。
  - 优点
+
 **可伸缩性**
 集群应该在一组Logstash节点之间进行负载平衡。
 建议至少使用两个Logstash节点以实现高可用性。
@@ -33,6 +34,7 @@ Logstash持久队列提供跨节点故障的保护。对于Logstash中的磁盘�
 **可过滤**
 对事件字段执行常规转换。您可以重命名，删除，替换和修改事件中的字段。
  - 缺点
+
 Logstash耗资源较大，运行占用CPU和内存高。另外没有消息队列缓存，存在数据丢失隐患。
 
 4、**Kibana** 也是一个开源和免费的工具，Kibana可以为 Logstash 和 ElasticSearch 提供的日志分析友好的 Web 界面，可以帮助汇总、分析和搜索重要数据日志。
@@ -41,18 +43,21 @@ Logstash耗资源较大，运行占用CPU和内存高。另外没有消息队列
 filebeat是Beats中的一员，Beats在是一个轻量级日志采集器，其实Beats家族有6个成员，早期的ELK架构中使用Logstash收集、解析日志，但是Logstash对内存、cpu、io等资源消耗比较高。相比Logstash，Beats所占系统的CPU和内存几乎可以忽略不计。
 Filebeat是用于转发和集中日志数据的轻量级传送工具。Filebeat监视您指定的日志文件或位置，收集日志事件。
  - 优点
+
 Filebeat 只是一个二进制文件没有任何依赖。它占用资源极少。
  - 缺点
+
 Filebeat 的应用范围十分有限，因此在某些场景下咱们会碰到问题。在 5.x 版本中，它还具有过滤的能力。
+
 ![alt text](ELFK企业级日志系统架构技术/FileBeat-flow.png)
 **目前Beats包含六种工具：**
 
- 1、Packetbeat：网络数据（收集网络流量数据）
- 2、Metricbeat：指标（收集系统、进程和文件系统级别的CPU和内存使用情况等数据）
- 3、Filebeat：日志文件（收集文件数据）
- 4、Winlogbeat：windows事件日志（收集Windows事件日志数据）
- 5、Auditbeat：审计数据（收集审计日志）
- 6、Heartbeat：运行时间监控（收集系统运行时的数据）
+ - Packetbeat：网络数据（收集网络流量数据）
+ - Metricbeat：指标（收集系统、进程和文件系统级别的CPU和内存使用情况等数据）
+ - Filebeat：日志文件（收集文件数据）
+ - Winlogbeat：windows事件日志（收集Windows事件日志数据）
+ - Auditbeat：审计数据（收集审计日志）
+ - Heartbeat：运行时间监控（收集系统运行时的数据）
 
 6、**Kafka**
 
