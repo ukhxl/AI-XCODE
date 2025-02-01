@@ -7,7 +7,7 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-swiper_index: 10
+swiper_index: 
 top_img: /img/cover-top-dev.jpeg
 cover: /img/cover-gitversion.png
 abbrlink: 6fad9699

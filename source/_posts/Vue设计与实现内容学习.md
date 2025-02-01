@@ -13,8 +13,6 @@ categories:
 swiper_index: 
 sticky: 
 top_img: /img/cover-vusjs.webp
-top_img: /img/cover-vusjs.webp
-top_img: /img/cover-vusjs.webp
 cover: /img/cover-vusjs.webp
 ---
 

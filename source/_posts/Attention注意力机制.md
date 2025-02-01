@@ -7,7 +7,7 @@ description: ' '
 categories:
   - AI-X开发
   - 大模型/神经网络
-swiper_index: 11
+swiper_index: 
 top_img: /img/cover-attention.png
 cover: /img/cover-attention-cover.png
 abbrlink: 837b6442

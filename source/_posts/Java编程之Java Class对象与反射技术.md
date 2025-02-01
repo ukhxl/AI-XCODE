@@ -8,7 +8,7 @@ categories:
   - AI-X开发
   - 编程/开发技术
 swiper_index: 12
-sticky: 1
+sticky: 
 top_img: /img/cover-java-class.webp
 cover: /img/cover-java-class.webp
 abbrlink: a69933de

@@ -8,7 +8,7 @@ description: ' '
 categories:
   - AI-X开发
   - 编程/开发技术
-swiper_index: 11
+swiper_index: 
 sticky: 
 top_img: /img/cover-websocket-springboot.png
 cover: /img/cover-websocket-springboot.png
