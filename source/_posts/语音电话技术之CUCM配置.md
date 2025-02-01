@@ -349,6 +349,14 @@ CUCM默认的最大conference为4方，可以对CUCM的参数修改来修改最�
 
 CUCM：Cisco Unified Communications Manager 
 CUBE：Cisco Unified Border Element
+FXS和FXO是模拟电话线(也叫做POTS—普通老式电话业务)使用的端口的名称
+FXS—外围交换用户话机接口是将模拟线路传输到话机的埠。换句话说，就是传送拨号音，电池电流以及响铃电压。
+FXO—外围交换局接口是接受模拟线路的埠。它是电话或传真机，或模拟电话系统上的插口，用来传输挂机/摘机指示(回线闭合)。由于FXO端口附着于装置上，如传真机或电话机，所以这种装置通常被称为“FXO装置”。
+**FXO和FXS总是相辅相成的，类似插头和插座的关系。**
 
+FXS（Foreign Exchange Station）模拟用户接口
+可以理解为计算机通信中的DCE（数据通信设备）接口。用来连接具有FXO端口的端设备.FXS接口用于直接连接电话机;连接PBX的外线，用FXS接口向PBX中继外线提供馈电信号
+FXO（Foreign Exchange Office）模拟中继接口
+可以理解为计算机通信中的DTE（数据终端设备）接口。连接具有FXS端口的电话交换机设备，FXO接口用于连接PSTN，用于连接PBX分机内线，由PBX向FXO接口提供馈电信号。
 
 # 参考文献或转载相关：
