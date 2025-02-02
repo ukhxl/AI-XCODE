@@ -62,8 +62,6 @@ githubcalendar:
   plus_style: ""
 
     "hexo-butterfly-article-double-row": "^1.0.1",
-<!-- timeline  01-21 Happy Lunar New Year -->
-Spring: Spring是为Java语言设计的框架。Java是一门非常流行的编程语言，具有广泛的应用领域和良好的生态系统。
-Django: Django是为Python语言设计的框架。Python也是一门非常流行的编程语言，具有简洁易读的语法和强大的标准库。
-
+<!-- timeline  01-20 Happy Lunar New Year -->
+成阴聚阳谓之创生
 <!-- endtimeline -->
