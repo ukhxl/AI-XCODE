@@ -63,5 +63,5 @@ githubcalendar:
 
     "hexo-butterfly-article-double-row": "^1.0.1",
 <!-- timeline  01-20 Happy Lunar New Year -->
-成阴聚阳谓之创生
+成阴聚阳，谓之创生
 <!-- endtimeline -->
