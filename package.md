@@ -62,6 +62,8 @@ githubcalendar:
   plus_style: ""
 
     "hexo-butterfly-article-double-row": "^1.0.1",
-<!-- timeline  01-20 Happy Lunar New Year -->
-成阴聚阳，谓之创生
+<!-- timeline  01-19 Happy Lunar New Year -->
+对于初级程序员来说，编程最大的难点在于代码实现。
+对于经验丰富的中高级程序员(4-10年的写代码履历)，编程最大的难点在于复杂的需求梳理。
+对于国内大部分程序员来说，编程的难点不在于写代码，而在于明确需求。
 <!-- endtimeline -->
