@@ -154,3 +154,6 @@ ifconfig | awk '/netmask/{print $2}'
 echo "I am zhangsan" | awk '{$3="lisi"; print $0}'
 ```
 ![alt text](Linux常用命令及工具技术/AWK-6.png)
+
+
+转载自：https://blog.csdn.net/cnds123321/article/details/125245048
