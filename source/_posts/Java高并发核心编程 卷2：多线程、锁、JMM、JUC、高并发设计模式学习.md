@@ -18,8 +18,8 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-javacore2.jpg
+cover: /img/cover-javacore2.jpg
 ---
 
 ## 第1章 多线程原理与实战
