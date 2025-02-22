@@ -18,7 +18,7 @@ categories:
   - 编程/开发技术
 swiper_index: 
 sticky: 
-top_img: /img/cover-javacore2.jpg
+top_img: /img/cover-javacore2-top.jpg
 cover: /img/cover-javacore2.jpg
 ---
 
