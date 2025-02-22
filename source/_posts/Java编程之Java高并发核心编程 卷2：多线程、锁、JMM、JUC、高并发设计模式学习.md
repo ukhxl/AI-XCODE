@@ -65,6 +65,9 @@ JVM找到程序的main()方法，然后运行main()方法，这就产生了一�
 
 ## 1.3 创建线程的4种方法
 
+Thread类是Java中创建线程的基础。
+### 1.3.1 Thread类详解
+![alt text](<Java编程之Java高并发核心编程 卷2：多线程、锁、JMM、JUC、高并发设计模式学习/thread-class-structure.png>)
 ## 1.4 线程的核心原理
 
 ## 1.5 线程的基本操作
