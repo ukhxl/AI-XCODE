@@ -33,7 +33,7 @@ cover: /img/cover-javacore2.jpg
  
 **进程的结构：**
 一般来说，一个进程一般由程序段（代码段）、数据段和进程控制块三部分组成。
-![alt text](<Java高并发核心编程 卷2：多线程、锁、JMM、JUC、高并发设计模式学习/Processing.png>)
+![alt text](<Java编程之Java高并发核心编程 卷2：多线程、锁、JMM、JUC、高并发设计模式学习/Processing.png>)
 📌 PCB主要由四大部分组成 
    📌 (1)进程的描述信息 
    📌 (2)进程的调度信息 
@@ -50,7 +50,7 @@ Java编写的程序都运行在java虚拟机（JVM）中，每当使用java命�
  
 **线程的大致结构：**
 一个标准的线程主要有以下三部分组成：线程描述信息、程序计数器（PC）和栈内存组成。📌 程序计数器很重要，它记录着线程下一条指令的代码段内存地址。 
-![alt text](<Java高并发核心编程 卷2：多线程、锁、JMM、JUC、高并发设计模式学习/threading.png>)
+![alt text](<Java编程之Java高并发核心编程 卷2：多线程、锁、JMM、JUC、高并发设计模式学习/threading.png>)
  
 **Java程序的主线程：**
 JVM找到程序的main()方法，然后运行main()方法，这就产生了一个线程，这个线程称为主线程。当main()方法结束后，主线程运行完成。JVM进程也随机退出。
