@@ -44,7 +44,7 @@ date: 2024-11-12 21:13:17
 
 # 二、基础邮件流配置
 **1、定义邮件流策略**
-****
+
 **入站邮件**：配置Inbound Mail Flow，将ESA设为MX记录指向的设备。
 
 **出站邮件**：配置Outbound Mail Flow，将内部邮件服务器（如Exchange）的流量路由到ESA。
