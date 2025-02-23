@@ -13,7 +13,7 @@ categories:
 swiper_index: 
 sticky: 
 top_img: /img/cover-swift-top.jpg
-cover: /img/cover-swift.wbep
+cover: /img/cover-swift.webp
 ---
 今天聊聊跨境支付中绕不开的SWIFT、CIPS、CHIPS。
 
