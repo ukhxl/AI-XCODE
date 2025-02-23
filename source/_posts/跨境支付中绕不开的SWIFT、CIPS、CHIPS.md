@@ -2,16 +2,18 @@
 title: 跨境支付中绕不开的SWIFT、CIPS、CHIPS
 date: 2025-02-23T09:59:26+00:00
 tags:
-  - 
-  - 
+  - swift
+  - cips
+  - chips
+  - cls
 description: ' '
 categories:
   - AI-X拓展
   - 业财相关
 swiper_index: 
 sticky: 
-top_img: /img/defaultcover-top.jpeg
-cover: /img/defaultcover-top.jpeg
+top_img: /img/cover-swift-top.jpg
+cover: /img/cover-swift.wbep
 ---
 今天聊聊跨境支付中绕不开的SWIFT、CIPS、CHIPS。
 
