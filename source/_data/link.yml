@@ -20,7 +20,7 @@
     avatar: https://www.ai-x.co.uk/img/aixlog.png
     descr: 及时当勉励，岁月不待人。
 
-- class_name: 网站
+- class_name: 社交网站
   class_desc: 值得推荐的网站
   link_list:
   - name: Youtube
@@ -45,5 +45,9 @@
   link_list:
   - name: 智能后端和架构
     link: https://www.yijiyong.com/
+    avatar: https://www.ai-x.co.uk/img/aixlog.png
+    descr: 及时当勉励，岁月不待人。
+  - name: 墨天轮数据库社区
+    link: https://www.modb.pro/
     avatar: https://www.ai-x.co.uk/img/aixlog.png
     descr: 及时当勉励，岁月不待人。
