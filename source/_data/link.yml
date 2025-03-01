@@ -39,3 +39,11 @@
     link: https://instagram.com/
     avatar: /img/instagram_ico.png
     descr: 社交分享平台
+
+- class_name: 技术站点
+  class_desc: 值得推荐的网站
+  link_list:
+  - name: 智能后端和架构
+    link: https://www.yijiyong.com/
+    avatar: https://www.ai-x.co.uk/img/aixlog.png
+    descr: 及时当勉励，岁月不待人。
