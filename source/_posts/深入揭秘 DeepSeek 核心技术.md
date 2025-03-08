@@ -9,8 +9,8 @@ description: ' '
 categories:
   - AI-X开发
   - 大模型/神经网络
-top_img: /img/background.jpg
-cover: /img/cover-aibigmodels.png
+top_img: /img/cover-deepseekAI.jpg
+cover: /img/cover-deepseekAI.jpg
 swiper_index: 
 sticky: 
 
