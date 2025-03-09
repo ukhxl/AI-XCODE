@@ -62,9 +62,12 @@ githubcalendar:
   plus_style: ""
 
     "hexo-butterfly-article-double-row": "^1.0.1",
-<!-- timeline  03-06 -->
-既要细致入微，又要宏观把握
+<!-- timeline  03-09 -->
+**March 9**
 
+The question isn't who's going to let me; it's who is going to stop me.
+
+要问的不是谁会允许我，而是谁能阻止我。——安·兰德
 <!-- endtimeline -->
 
 https://cloud.siliconflow.cn/account/ak
