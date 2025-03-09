@@ -62,8 +62,8 @@ githubcalendar:
   plus_style: ""
 
     "hexo-butterfly-article-double-row": "^1.0.1",
-<!-- timeline  03-07  -->
-复利思维
+<!-- timeline  03-06 -->
+既要细致入微，又要宏观把握
 
 <!-- endtimeline -->
 

@@ -16,6 +16,10 @@ type: timeline
 复利思维
 
 <!-- endtimeline -->
+<!-- timeline  03-06 -->
+既要细致入微，又要宏观把握
+
+<!-- endtimeline -->
 <!-- timeline  03-02  -->
 小手段
 大权力
