@@ -13,6 +13,13 @@ You need to have a clear niche
 你需要有一个明确的定位
 <!-- endtimeline -->
 
+<!-- timeline  03-15 -->
+**March 15**
+你说的话，你的潜意识就要去证明你说的话是对的
+
+<!-- endtimeline -->
+
+
 <!-- timeline  03-09 -->
 **March 9**
 
