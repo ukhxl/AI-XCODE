@@ -12,7 +12,6 @@ type: timeline
 1) 词义同 engage 大体相同。但还有更加具体的“一次约会”、“一次战斗”、“**一件待办事项**”、“一宗应聘工作”等新添的词义。用于这些具体词义时，engagement 是可数名词。
 
 2) engagement（可数名词）与 appointment 都是“约会”。但是**engagement 是熟人或朋友之间的约会**。
-
 He had an engagement at a restaurant downtown at eight.
 他八点钟在城里一家饭馆有个约会。
 appointment 则是较为正式的“约见”，通常一方是官方或上级，或者是要安排日程的医生、律师等。
