@@ -8,9 +8,10 @@ type: timeline
 {% timeline 2025 蛇来迎大运,blue %}
 <!-- 这是可以复制的块内容，每次只需要复制增加内容即可 -->
 <!-- timeline  03-26 -->
-熵--管
-守
-谋--局
+思想体系：
+道法术器
+熵管守谋局
+财侣法地
 <!-- endtimeline -->
 <!-- timeline  03-22 -->
 **Engagement**
