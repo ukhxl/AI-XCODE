@@ -82,7 +82,7 @@ InnoDB 逻辑存储结构：
 |Full-Text(全文索引)|是一种通过建立倒排索引，快速匹配文档的方式，类似于 Lucene, Solr, ES|
 
 ## B-Tree(多路平衡查找树)
-二叉树
+
 ![alt text](MySQL存储引擎与索引技术/b-tree-1.jpeg)
 
 二叉树的缺点可以用红黑树来解决：
@@ -100,6 +100,7 @@ InnoDB 逻辑存储结构：
 ![alt text](MySQL存储引擎与索引技术/b+tree-1.jpeg)
 
 与 B-Tree 的区别如图：
+紫红色的箭头是指向被索引的数据的指针，大红色的箭头即指向下一个叶子节点的指针。
 ![alt text](MySQL存储引擎与索引技术/different_B_B+.jpg)
     • 所有的数据都会出现在叶子节点
     • 叶子节点形成一个单向链表
