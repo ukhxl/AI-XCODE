@@ -42,11 +42,11 @@ Citrix Virtual Apps and Desktops 共享统一的体系结构 FlexCast Management
 ## **Delivery Controller**
 Delivery Controller 是站点的中心管理组件。每个站点有一个或多个 Delivery Controller。至少安装在数据中心内的一个服务器上。为实现站点可靠性和可用性，将 Controller 安装在多个服务器上。如果您的部署中包括虚拟机管理程序或其他服务，Controller 服务将与其进行通信，以：
 
-- ~~分发应用程序和桌面~~
-- 对用户进行身份验证和管理用户访问
-- 代理用户与其桌面和应用程序之间的连接
-- 优化用户连接
-- 平衡这些连接的负载
+ ~~分发应用程序和桌面~~
+ 对用户进行身份验证和管理用户访问
+ 代理用户与其桌面和应用程序之间的连接
+ 优化用户连接
+ 平衡这些连接的负载
 
 Controller 的 Broker Service 跟踪登录的用户和登录位置、用户拥有的会话资源以及用户是否需要重新连接到现有应用程序。Broker Service 运行 PowerShell cmdlet 并通过 TCP 端口 80 与 VDA 上的 Broker Agent 通信。它不可以使用 TCP 端口 443。
 
@@ -95,9 +95,9 @@ Director 是一款基于 Web 的工具，IT 支持团队和技术支持团队可
 
 Director 显示：
 
-- 来自 Controller 中的 Broker Service 的实时会话数据，其中包括 Broker Service 从 VDA 中的 Broker Agent 获取的数据。
+ 来自 Controller 中的 Broker Service 的实时会话数据，其中包括 Broker Service 从 VDA 中的 Broker Agent 获取的数据。
 
-- 来自 Controller 中的 Monitor Service 的历史站点数据。
+ 来自 Controller 中的 Monitor Service 的历史站点数据。
 
 Director 使用 Citrix Gateway 设备捕获的 ICA 性能和启发数据来基于数据生成分析信息，然后将其呈现给管理员。
 
