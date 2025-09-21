@@ -42,7 +42,7 @@ Citrix Virtual Apps and Desktops 共享统一的体系结构 FlexCast Management
 ## **Delivery Controller**
 Delivery Controller 是站点的中心管理组件。每个站点有一个或多个 Delivery Controller。至少安装在数据中心内的一个服务器上。为实现站点可靠性和可用性，将 Controller 安装在多个服务器上。如果您的部署中包括虚拟机管理程序或其他服务，Controller 服务将与其进行通信，以：
 
- 分发应用程序和桌面~~
+ 分发应用程序和桌面
  对用户进行身份验证和管理用户访问
  代理用户与其桌面和应用程序之间的连接
  优化用户连接
