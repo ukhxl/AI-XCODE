@@ -42,7 +42,7 @@ Citrix Virtual Apps and Desktops 共享统一的体系结构 FlexCast Management
 ## **Delivery Controller**
 Delivery Controller 是站点的中心管理组件。每个站点有一个或多个 Delivery Controller。至少安装在数据中心内的一个服务器上。为实现站点可靠性和可用性，将 Controller 安装在多个服务器上。如果您的部署中包括虚拟机管理程序或其他服务，Controller 服务将与其进行通信，以：
 
- ~~分发应用程序和桌面~~
+ 分发应用程序和桌面~~
  对用户进行身份验证和管理用户访问
  代理用户与其桌面和应用程序之间的连接
  优化用户连接
@@ -94,7 +94,6 @@ Citrix Secure Private Access 本地解决方案能够使用 StoreFront 作为 We
 Director 是一款基于 Web 的工具，IT 支持团队和技术支持团队可以利用该工具监控环境和对问题进行故障排除，以避免这些问题危及系统，并可以为最终用户执行支持任务。可以使用一个 Director 部署连接到和监视多个 Citrix Virtual Apps 或 Citrix Virtual Desktops 站点。
 
 Director 显示：
-
  来自 Controller 中的 Broker Service 的实时会话数据，其中包括 Broker Service 从 VDA 中的 Broker Agent 获取的数据。
 
  来自 Controller 中的 Monitor Service 的历史站点数据。
