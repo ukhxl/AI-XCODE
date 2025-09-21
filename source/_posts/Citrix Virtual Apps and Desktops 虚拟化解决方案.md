@@ -36,7 +36,7 @@ Citrix Virtual Apps and Desktops 共享统一的体系结构 FlexCast Management
 如果您是 Citrix Virtual Apps and Desktops 的新用户，本文将非常有用。
 
 此图显示了典型部署（称为“站点”）中的主要组件。
-![alt text](<Citrix Virtual Apps and Desktops 虚拟化解决方案/components-new-op.png>)
+![alt text](Citrix_Virtual_Apps_and_Desktops虚拟化解决方案/components-new-op.png)
 
 
 ## **Delivery Controller**
@@ -127,7 +127,7 @@ Citrix Provisioning（以前称为 Provisioning Services）是在某些版本中
 
 # **典型部署的工作原理**
 站点由具有专用角色的计算机组成，用于实现可扩展性、高可用性和故障转移，并提供采用安全设计的解决方案。站点包括安装 VDA 的服务器和桌面计算机，以及用于管理访问权限的 Delivery Controller。
-![alt text](<Citrix Virtual Apps and Desktops 虚拟化解决方案/deployment-overview.png>)
+![alt text](Citrix_Virtual_Apps_and_Desktops虚拟化解决方案/deployment-overview.png)
 
 
 VDA 使用户能够连接到桌面和应用程序。它安装在数据中心内的虚拟机上以实现大多数交付方法，但是也可以安装在物理 PC 上以用于 Remote PC Access。
@@ -142,7 +142,7 @@ Controller 由独立的 Windows 服务组成，用于管理资源、应用程序
 用户选择所需的物理桌面、虚拟桌面或虚拟应用程序。
 
 用户的凭据按照此路径进行传递以访问 Controller，Controller 通过与 Broker Service 通信确定所需的资源。Citrix 建议管理员在 StoreFront 上放置一个 SSL 证书以加密来自 Citrix Workspace 应用程序的凭据。
-![alt text](<Citrix Virtual Apps and Desktops 虚拟化解决方案/user-connections.png>)
+![alt text](Citrix_Virtual_Apps_and_Desktops虚拟化解决方案/user-connections.png)
 
 
 Broker Service 决定允许用户访问的桌面和应用程序。
@@ -159,7 +159,7 @@ Citrix Workspace 应用程序与 VDA 之间的连接使用 Citrix Gateway 协议
 
 # **数据访问的工作方式**
 每个 Citrix Virtual Apps and Desktops 会话都将生成 IT 能够通过 Studio 或 Director 访问的数据。通过使用 Studio，管理员可以访问 Broker Agent 中的实时数据，以便管理站点。Director 访问监视数据库中存储的相同数据以及历史数据。它还从 NetScaler Gateway 访问 HDX 数据以便技术支持人员提供支持以及进行故障排除。
-![alt text](<Citrix Virtual Apps and Desktops 虚拟化解决方案/data-access.png>)
+![alt text](Citrix_Virtual_Apps_and_Desktops虚拟化解决方案/data-access.png)
 
 
 在 Controller 内部，Broker Service 报告计算机上的每个会话的会话数据，以提供实时数据。Monitor Service 还跟踪实时数据并将其作为历史数据存储在监视数据库中。
